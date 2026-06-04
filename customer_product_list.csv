@@ -1,0 +1,12 @@
+Customer_Name,Product_Category
+Alice Johnson,"['Toys', 'Home & Garden', 'Electronics', 'Sports', 'Unknown', 'Apparel', 'sport', 'electrncs']"
+Bob Smith,"['Apparel', 'sport', 'electrncs', 'Sports', 'Toys', 'Home & Garden', 'Electronics', 'Unknown']"
+Charlie Brown,"['Apparel', 'sport', 'Sports', 'Home & Garden', 'Toys', 'Electronics', 'Unknown', 'electrncs']"
+David Wilson,"['Toys', 'Apparel', 'Electronics', 'Unknown', 'electrncs', 'Sports', 'Home & Garden', 'sport']"
+Eve Online,"['Toys', 'Apparel', 'Sports', 'sport', 'electrncs', 'Electronics', 'Home & Garden', 'Unknown']"
+Frank Miller,"['Home & Garden', 'Toys', 'Apparel', 'Sports', 'Electronics', 'sport', 'Unknown', 'electrncs']"
+Grace Lee,"['Apparel', 'Home & Garden', 'Sports', 'Toys', 'Unknown', 'Electronics', 'sport', 'electrncs']"
+Henry Ford,"['Unknown', 'Toys', 'Apparel', 'Sports', 'Electronics', 'Home & Garden', 'sport', 'electrncs']"
+Ivy League,"['Electronics', 'Toys', 'Apparel', 'Home & Garden', 'Sports', 'Unknown', 'sport', 'electrncs']"
+Jack Sparrow,"['Toys', 'Unknown', 'Electronics', 'Home & Garden', 'electrncs', 'Apparel', 'Sports', 'sport']"
+Unknown,"['Toys', 'Home & Garden', 'Electronics', 'electrncs', 'Apparel', 'Sports', 'Unknown', 'sport']"

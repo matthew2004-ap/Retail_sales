@@ -1,0 +1,3161 @@
+Transaction_ID,Date,Customer_Name,Product_Category,Units_Sold,Unit_Price,Total_Revenue,Region
+2225,2026-02-16,Alice Johnson,Toys,6,90.23,541.38,South
+1769,2026-03-25,Alice Johnson,Home & Garden,8,450.78,3606.24,West
+2655,"Jan 10, 2026",Frank Miller,Home & Garden,3,118.07,354.21,West
+4006,2026-03-24,,Toys,1,164.11,164.11,North
+2483,02/17/2026,Bob Smith,Apparel,9,267.6,2408.4,East
+1156,2026-03-25,Frank Miller,Toys,10,202.35,2023.5,West
+3815,2026-03-10,Alice Johnson,Electronics,5,46.46,232.3,East
+1263,2026-02-06,Frank Miller,Apparel,2,85.84,171.68,East
+3462,2026-01-31,,Home & Garden,1,104.11,104.11,West
+2852,"Mar 27, 2026",Ivy League,Electronics,2,428.39,856.78,South
+2058,2026-03-24,Henry Ford,,5,301.33,1506.6499999999999,S
+1192,"Jan 14, 2026",Grace Lee,Apparel,3,356.52,1069.56,East
+1707,2026-03-07,David Wilson,Toys,5,999999,4999995.0,South
+3332,2026-03-11,Jack Sparrow,Toys,7,166.93,1168.51,North
+1308,2026-03-13,david wilson,Toys,9,246.68,2220.12,East
+1230,2026-03-28,David Wilson,Apparel,6,414.4,2486.3999999999996,East
+1626,2026-02-20,Alice Johnson,Sports,4,66.44,265.76,North
+2654,2026-01-26,,Toys,1,361.83,361.83,East
+3510,03/07/2026,Grace Lee,Apparel,5,429.3,2146.5,N
+2026,2026-01-06,David Wilson,Electronics,8,50.5,404.0,West
+3346,2026-02-07,Grace Lee,Home & Garden,1,168.92,168.92,East
+3756,2026-03-12,Alice Johnson,Sports,10,272.22,2722.2000000000003,North
+3585,"Jan 08, 2026",Alice Johnson,Sports,10,439.84,4398.4,East
+2874,2026-01-12,David Wilson,,5,420.48,2102.4,West
+2195,2026-03-01,Jack Sparrow,,3,261.71,785.1299999999999,North
+1281,"Jan 25, 2026",bob smith,sport,7,60.47,423.28999999999996,South
+3457,2026-02-05,Grace Lee,Sports,3,139.23,417.68999999999994,East
+2318,2026-03-29,Jack Sparrow,Electronics,3,203.81,611.4300000000001,South
+2939,2026-01-15,Ivy League,Toys,5,202.71,1013.5500000000001,West
+4038,2026-02-15,Jack Sparrow,Home & Garden,7,208.79,1461.53,north
+2861,2026-01-03,Ivy League,Toys,6,78.36,470.15999999999997,S
+1934,"Jan 13, 2026",null,Electronics,4,361.45,1445.8,North
+3252,2026-01-29,Ivy League,Apparel,3,62.61,187.82999999999998,West
+1388,01/14/2026,Jack Sparrow,electrncs,4,158.58,634.32,South
+3795,2026-02-20,David Wilson,electrncs,6,294.95,1769.6999999999998,South
+2108,2026-03-30,Bob Smith,electrncs,7,151.04,1057.28,North
+2521,2026-01-27,Eve Online,Toys,4,496.5,1986.0,South
+1132,2026-03-24,Charlie Brown,Apparel,9,212.21,1909.89,North
+2713,"Jan 24, 2026",Bob Smith,Sports,3,101.84,305.52,West
+2760,2026-02-10,Eve Online,Apparel,3,260.87,782.61,West
+1646,2026-03-05,Ivy League,Toys,3,351.91,1055.73,e
+2867,2026-01-21,Frank Miller,Toys,4,39.84,159.36,West
+2385,2026-03-30,David Wilson,,1,172.02,172.02,W
+1285,2026-03-16,Eve Online,Toys,1,278.62,278.62,South
+1023,"Mar 07, 2026",ivy league,Home & Garden,2,439.75,879.5,North
+1728,2026-01-22,Frank Miller,Sports,-1,151.04,-151.04,North
+1722,2026-03-10,David Wilson,Toys,7,33.79,236.53,West
+1296,03/04/2026,Henry Ford,Toys,1,189.51,189.51,East
+1819,02/24/2026,Grace Lee,Toys,3,211.53,634.59,South
+2352,03/29/2026,Ivy League,Electronics,1,107.86,107.86,East
+3987,2026-02-20,,Toys,3,160.02,480.06000000000006,West
+3698,2026-02-01,Ivy League,Apparel,3,282.07,846.21,South
+1190,"Mar 23, 2026",Henry Ford,Toys,3,250.31,750.9300000000001,east
+3647,2026-01-09,Jack Sparrow,electrncs,10,178.62,1786.2,North
+2396,2026-02-15,Charlie Brown,sport,8,402.63,3221.04,West
+1746,02/26/2026,Henry Ford,Apparel,9,442.0,3978.0,North
+1747,2026-01-30,Jack Sparrow,Apparel,8,390.92,3127.36,north
+1847,2026-02-13,Eve Online,Sports,1,325.93,325.93,south
+1764,2026-01-31,David Wilson,,8,135.09,1080.72,East
+2969,2026-03-13,Ivy League,Apparel,1,493.64,493.64,south
+1953,2026-03-18,Jack Sparrow,Electronics,6,163.29,979.74,South
+2218,2026-01-31,bob smith,Toys,8,190.44,1523.52,E
+3348,03/17/2026,Ivy League,Toys,5,184.88,924.4,West
+3099,"Jan 31, 2026",Grace Lee,Sports,4,44.46,177.84,W
+2735,2026-03-18,Alice Johnson,Electronics,3,460.02,1380.06,East
+2520,2026-02-08,David Wilson,Sports,4,12.13,48.52,West
+3114,2026-02-10,Eve Online,sport,3,387.1,1161.3000000000002,West
+3226,2026-03-27,Henry Ford,Sports,8,nan,,East
+2580,2026-03-13,null,Home & Garden,1,134.6,134.6,South
+3594,2026-01-08,Bob Smith,Sports,5,322.32,1611.6,West
+2153,2026-01-05,Eve Online,Toys,3,469.02,1407.06,north
+3090,2026-01-23,Frank Miller,Sports,9,332.21,2989.89,South
+1672,2026-01-15,David Wilson,Sports,1,91.72,91.72,West
+2425,01/18/2026,David Wilson,electrncs,2,491.05,982.1,East
+2120,2026-02-20,Alice Johnson,Home & Garden,8,272.14,2177.12,South
+3683,2026-03-12,Charlie Brown,Sports,9,60.6,545.4,West
+2791,2026-01-30,Eve Online,Sports,9,nan,,West
+2547,03/18/2026,Charlie Brown,Sports,9,42.72,384.48,West
+2613,2026-03-23,Ivy League,Sports,10,398.59,3985.8999999999996,N
+3286,01/31/2026,Eve Online,Sports,10,123.67,1236.7,West
+3501,2026-02-05,Jack Sparrow,Electronics,4,63.34,253.36,East
+1845,2026-02-01,,Home & Garden,10,380.68,3806.8,East
+4099,2026-03-20,null,Toys,10,999999,9999990.0,West
+3926,01/03/2026,Jack Sparrow,Electronics,8,324.55,2596.4,w
+1318,2026-01-19,Grace Lee,Home & Garden,8,91.58,732.64,East
+2188,2026-01-28,Frank Miller,Apparel,1,84.3,84.3,South
+3889,"Mar 22, 2026",Bob Smith,Home & Garden,6,314.62,1887.72,North
+2038,2026-03-11,Bob Smith,electrncs,6,485.28,2911.68,East
+1096,01/09/2026,Bob Smith,Apparel,9,153.95,1385.55,South
+2730,2026-03-12,Grace Lee,Apparel,3,442.12,1326.3600000000001,West
+3313,2026-02-11,Charlie Brown,Home & Garden,4,389.35,1557.4,south
+2273,2026-03-26,charlie brown,sport,7,493.91,3457.3700000000003,West
+1346,2026-01-08,Ivy League,Home & Garden,9,48.33,434.96999999999997,West
+3561,2026-01-11,Jack Sparrow,,7,392.72,2749.04,West
+2754,2026-02-24,Henry Ford,Electronics,7,159.12,1113.8400000000001,North
+2643,"Feb 23, 2026",Frank Miller,Home & Garden,7,235.75,1650.25,north
+2044,2026-01-10,Henry Ford,Home & Garden,8,245.15,1961.2,North
+2310,01/12/2026,David Wilson,Home & Garden,5,487.72,2438.6000000000004,North
+3171,2026-03-20,Alice Johnson,Toys,3,419.98,1259.94,East
+3404,2026-02-12,Jack Sparrow,Home & Garden,6,244.66,1467.96,south
+1001,2026-02-22,Henry Ford,Toys,1,381.82,381.82,East
+3190,2026-03-18,Charlie Brown,Toys,2,17.91,35.82,South
+3673,"Mar 06, 2026",Frank Miller,Apparel,6,344.79,2068.7400000000002,W
+3123,2026-01-21,Frank Miller,Toys,7,269.68,1887.76,South
+2161,2026-01-03,Frank Miller,Home & Garden,8,107.6,860.8,South
+2183,2026-03-01,Frank Miller,Sports,2,252.06,504.12,East
+2163,"Jan 23, 2026",Frank Miller,Toys,9,314.17,2827.53,East
+1864,2026-03-01,Henry Ford,Electronics,6,182.23,1093.3799999999999,West
+2762,2026-03-13,,electrncs,9,442.46,3982.14,South
+3474,2026-01-15,Ivy League,Home & Garden,3,201.38,604.14,West
+1080,2026-03-27,Jack Sparrow,Home & Garden,3,225.48,676.4399999999999,East
+2235,02/19/2026,Grace Lee,,4,183.08,732.32,South
+2729,02/15/2026,Jack Sparrow,Apparel,7,73.84,516.88,South
+2097,2026-03-20,Frank Miller,Electronics,8,135.65,1085.2,North
+3112,2026-03-19,Charlie Brown,Sports,1,372.73,372.73,north
+2336,02/25/2026,Alice Johnson,Sports,5,388.63,1943.15,E
+2286,2026-03-11,Bob Smith,Apparel,7,23.47,164.29,North
+2805,2026-03-09,Alice Johnson,,5,56.99,284.95,South
+1501,2026-01-20,Charlie Brown,Apparel,7,306.38,2144.66,N
+3359,03/21/2026,Jack Sparrow,Toys,10,451.71,4517.099999999999,East
+1393,2026-03-09,Bob Smith,Toys,3,16.32,48.96,East
+2376,2026-02-08,david wilson,Toys,-1,32.98,-32.98,North
+2084,2026-01-01,Alice Johnson,Apparel,3,11.72,35.160000000000004,West
+3835,03/23/2026,Jack Sparrow,Apparel,10,76.5,765.0,North
+3060,2026-02-11,Jack Sparrow,Apparel,7,23.8,166.6,East
+1311,2026-03-08,eve online,sport,1,316.64,316.64,East
+3736,"Mar 22, 2026",Eve Online,electrncs,4,321.37,1285.48,West
+2612,"Mar 03, 2026",David Wilson,Apparel,7,222.06,1554.42,West
+2917,2026-02-03,Henry Ford,Home & Garden,6,203.53,1221.18,east
+3330,2026-02-07,Alice Johnson,Sports,1,178.13,178.13,East
+3338,2026-01-26,Jack Sparrow,Apparel,6,66.3,397.79999999999995,South
+3504,"Feb 19, 2026",Bob Smith,Electronics,8,320.03,2560.24,South
+3356,2026-01-19,Alice Johnson,,9,421.04,3789.36,North
+3707,01/13/2026,Charlie Brown,Home & Garden,8,116.88,935.04,West
+3259,2026-02-17,Charlie Brown,Electronics,5,181.52,907.6,West
+2263,02/14/2026,,Toys,10,31.92,319.20000000000005,West
+3551,2026-02-07,david wilson,Apparel,10,400.43,4004.3,East
+3091,2026-03-05,Alice Johnson,Apparel,5,98.52,492.59999999999997,North
+3002,2026-02-15,David Wilson,Home & Garden,6,337.65,2025.8999999999999,North
+2620,2026-02-13,Grace Lee,Apparel,7,221.75,1552.25,E
+3676,2026-03-07,Bob Smith,Apparel,7,70.92,496.44,South
+2487,03/20/2026,Henry Ford,Sports,1,241.14,241.14,South
+2018,2026-02-24,Charlie Brown,Electronics,3,94.55,283.65,East
+3232,2026-01-23,Bob Smith,Sports,9,201.64,1814.7599999999998,North
+2274,"Jan 20, 2026",Eve Online,Apparel,5,125.09,625.45,South
+3540,2026-01-22,Jack Sparrow,Apparel,4,302.02,1208.08,south
+3253,2026-03-28,David Wilson,Electronics,10,148.12,1481.2,S
+3708,2026-01-26,Charlie Brown,Toys,5,109.66,548.3,East
+1730,2026-01-31,Henry Ford,Electronics,10,296.62,2966.2,South
+3568,2026-01-10,,Apparel,1,116.3,116.3,west
+3720,01/20/2026,David Wilson,,7,469.94,3289.58,East
+1964,2026-02-22,david wilson,sport,4,251.36,1005.44,N
+2042,2026-03-11,eve online,Toys,6,132.15,792.9000000000001,North
+1088,"Jan 14, 2026",alice johnson,Apparel,9,467.8,4210.2,East
+1361,2026-02-18,Henry Ford,Electronics,6,37.47,224.82,North
+1233,2026-03-13,Grace Lee,Toys,9,392.73,3534.57,West
+1324,2026-03-09,,Sports,10,186.49,1864.9,West
+3903,2026-02-25,Frank Miller,Home & Garden,2,143.07,286.14,West
+1208,01/16/2026,Eve Online,Electronics,1,199.42,199.42,East
+3281,2026-03-17,david wilson,Apparel,7,246.68,1726.76,East
+2893,2026-01-17,Frank Miller,Toys,10,251.51,2515.1,North
+3205,"Mar 25, 2026",david wilson,Home & Garden,3,420.31,1260.93,North
+3657,2026-02-20,Eve Online,sport,6,218.24,1309.44,West
+1432,2026-01-10,Eve Online,sport,9,413.06,3717.54,south
+2672,2026-01-16,Grace Lee,Home & Garden,10,191.68,1916.8000000000002,South
+3233,"Mar 15, 2026",Ivy League,Home & Garden,1,466.4,466.4,S
+4066,2026-01-28,Charlie Brown,,9,15.33,137.97,West
+2485,2026-01-16,null,,6,22.69,136.14000000000001,West
+3870,2026-01-02,Eve Online,Toys,10,229.98,2299.7999999999997,South
+3074,2026-02-05,Bob Smith,Apparel,3,198.33,594.99,E
+4095,2026-02-02,Frank Miller,Apparel,7,438.63,3070.41,west
+2219,2026-01-30,David Wilson,Home & Garden,6,388.46,2330.7599999999998,South
+2575,2026-01-24,Frank Miller,Electronics,9,96.1,864.9,South
+3695,2026-02-09,charlie brown,Toys,1,119.17,119.17,East
+1040,2026-02-02,Henry Ford,Home & Garden,5,122.96,614.8,East
+1622,03/04/2026,,Electronics,8,39.53,316.24,North
+3376,"Mar 10, 2026",bob smith,Toys,8,94.73,757.84,East
+2888,2026-02-11,Henry Ford,Electronics,9,242.63,2183.67,East
+3115,02/15/2026,,Sports,6,236.99,1421.94,south
+3753,2026-03-12,jack sparrow,Home & Garden,8,400.05,3200.4,North
+1704,2026-01-02,Alice Johnson,Home & Garden,7,31.52,220.64,West
+1486,2026-02-23,Eve Online,Apparel,10,457.23,4572.3,South
+2989,2026-01-22,Alice Johnson,Home & Garden,10,287.29,2872.9,West
+3024,2026-02-19,Jack Sparrow,Home & Garden,5,494.37,2471.85,north
+1547,2026-03-30,Eve Online,Sports,5,14.83,74.15,South
+1260,2026-02-18,Charlie Brown,Toys,3,243.18,729.54,North
+2103,2026-01-20,Alice Johnson,,9,469.09,4221.8099999999995,N
+2945,02/07/2026,Bob Smith,Toys,10,288.42,2884.2000000000003,East
+3817,03/21/2026,David Wilson,Sports,9,325.53,2929.7699999999995,W
+2428,2026-01-26,Henry Ford,Apparel,6,163.8,982.8000000000001,West
+3670,01/12/2026,,Electronics,2,293.53,587.06,West
+1741,"Jan 03, 2026",Jack Sparrow,Home & Garden,10,15.91,159.1,South
+2694,2026-01-11,,Toys,7,15.59,109.13,South
+1545,"Mar 05, 2026",Grace Lee,Apparel,5,341.5,1707.5,North
+2004,"Jan 26, 2026",Ivy League,Home & Garden,10,167.02,1670.2,North
+3085,01/02/2026,Charlie Brown,Home & Garden,3,471.91,1415.73,west
+1198,2026-02-11,Jack Sparrow,Apparel,2,22.61,45.22,South
+3754,2026-01-06,Henry Ford,Apparel,6,361.69,2170.14,South
+3913,2026-02-06,null,electrncs,5,426.43,2132.15,South
+3393,2026-03-09,Jack Sparrow,Electronics,3,353.19,1059.57,East
+3164,2026-02-22,David Wilson,Toys,5,27.0,135.0,West
+1828,2026-03-15,bob smith,Sports,2,85.46,170.92,east
+1696,2026-02-20,Frank Miller,Toys,3,152.2,456.59999999999997,South
+3560,2026-01-31,Jack Sparrow,Home & Garden,7,280.44,1963.08,East
+3888,2026-01-06,David Wilson,Toys,3,438.68,1316.04,West
+2193,2026-03-26,Eve Online,electrncs,-1,116.68,-116.68,West
+3729,2026-02-24,,Home & Garden,10,23.22,232.2,South
+3656,"Feb 14, 2026",Bob Smith,Toys,7,409.23,2864.61,south
+3129,2026-01-05,Grace Lee,Electronics,3,422.78,1268.34,South
+2859,2026-01-16,Henry Ford,Home & Garden,4,432.17,1728.68,West
+1814,"Mar 22, 2026",Jack Sparrow,Apparel,10,199.52,1995.2,East
+2175,2026-01-01,Charlie Brown,Home & Garden,10,495.84,4958.4,West
+4036,"Jan 12, 2026",Bob Smith,sport,8,313.52,2508.16,east
+3759,2026-03-10,Ivy League,Home & Garden,5,267.84,1339.1999999999998,East
+2898,"Jan 04, 2026",Grace Lee,Electronics,9,307.71,2769.39,North
+2197,2026-02-04,Charlie Brown,Apparel,10,385.98,3859.8,South
+1970,2026-02-08,Alice Johnson,Toys,2,375.71,751.42,North
+2375,2026-02-07,eve online,Electronics,9,399.45,3595.0499999999997,North
+3579,2026-01-15,Frank Miller,Electronics,1,35.62,35.62,West
+2578,02/02/2026,henry ford,Sports,9,64.66,581.9399999999999,South
+1491,2026-03-28,David Wilson,Apparel,5,218.26,1091.3,south
+2748,2026-01-08,David Wilson,,9,30.6,275.40000000000003,North
+4080,2026-01-07,Eve Online,Sports,5,437.32,2186.6,East
+3646,"Jan 24, 2026",henry ford,Home & Garden,2,271.2,542.4,North
+2344,2026-03-14,Grace Lee,Sports,3,nan,,East
+3163,2026-02-22,Ivy League,Sports,3,239.33,717.99,West
+1865,2026-01-03,Henry Ford,Electronics,5,276.43,1382.15,West
+3377,2026-01-20,Jack Sparrow,Apparel,5,385.24,1926.2,east
+3076,2026-03-19,Frank Miller,Home & Garden,1,363.16,363.16,West
+2634,"Jan 03, 2026",Jack Sparrow,Electronics,1,370.45,370.45,North
+3294,2026-02-06,Ivy League,Apparel,10,437.24,4372.4,North
+3327,01/23/2026,David Wilson,Electronics,10,383.81,3838.1,S
+3917,2026-02-04,Charlie Brown,Electronics,2,80.58,161.16,North
+2351,2026-03-03,Eve Online,Sports,6,442.68,2656.08,North
+2226,2026-03-17,Jack Sparrow,Toys,10,191.65,1916.5,West
+3288,2026-03-15,Eve Online,electrncs,3,334.3,1002.9000000000001,East
+3908,03/25/2026,Alice Johnson,Home & Garden,1,311.23,311.23,east
+2770,02/14/2026,Alice Johnson,Sports,8,140.11,1120.88,south
+3651,2026-01-24,null,Electronics,2,111.4,222.8,East
+2870,03/23/2026,Frank Miller,Apparel,5,482.32,2411.6,North
+2501,2026-02-28,charlie brown,,5,476.13,2380.65,West
+2040,"Feb 12, 2026",Grace Lee,Apparel,3,48.68,146.04,W
+1291,"Jan 01, 2026",Jack Sparrow,Apparel,6,387.69,2326.14,South
+3874,2026-03-16,Ivy League,Electronics,7,262.63,1838.4099999999999,East
+1239,2026-03-30,Frank Miller,Toys,4,154.15,616.6,South
+2374,01/08/2026,jack sparrow,electrncs,1,488.95,488.95,West
+3126,2026-01-13,Eve Online,Apparel,8,246.39,1971.12,W
+2640,"Jan 02, 2026",Charlie Brown,Sports,4,420.77,1683.08,West
+2266,2026-01-20,David Wilson,Home & Garden,7,24.69,172.83,West
+2326,2026-02-08,Charlie Brown,Sports,6,14.23,85.38,South
+2853,2026-01-11,Ivy League,Home & Garden,3,49.5,148.5,West
+2953,2026-03-25,Eve Online,Home & Garden,6,90.01,540.0600000000001,north
+1037,2026-01-15,Ivy League,Home & Garden,8,223.43,1787.44,west
+1079,03/29/2026,Frank Miller,Sports,2,81.76,163.52,South
+1167,2026-01-08,David Wilson,Toys,1,13.95,13.95,West
+3598,2026-01-27,Jack Sparrow,Toys,9,458.1,4122.900000000001,South
+1126,2026-02-26,grace lee,Home & Garden,9,497.12,4474.08,North
+2840,2026-01-02,jack sparrow,Electronics,9,19.66,176.94,East
+3543,2026-01-12,Alice Johnson,Toys,2,187.57,375.14,South
+1036,2026-03-17,jack sparrow,Electronics,6,271.05,1626.3000000000002,North
+2253,2026-01-01,Eve Online,Sports,1,491.79,491.79,West
+3820,2026-03-04,Frank Miller,Electronics,10,76.83,768.3,west
+3159,"Mar 21, 2026",Bob Smith,Home & Garden,1,235.9,235.9,north
+1805,02/20/2026,ivy league,Home & Garden,4,58.34,233.36,North
+1027,2026-03-02,,Home & Garden,4,82.2,328.8,South
+1468,2026-02-26,David Wilson,Toys,5,288.44,1442.2,South
+1749,2026-02-15,Charlie Brown,Electronics,5,56.34,281.70000000000005,West
+1706,"Jan 10, 2026",Eve Online,Sports,6,420.26,2521.56,North
+3144,2026-01-05,Ivy League,Apparel,6,262.68,1576.08,West
+3525,2026-03-19,Ivy League,Apparel,3,258.15,774.4499999999999,west
+1050,2026-01-12,Jack Sparrow,Sports,5,279.91,1399.5500000000002,South
+2100,"Feb 15, 2026",David Wilson,Home & Garden,5,266.77,1333.85,West
+3993,2026-01-18,Eve Online,electrncs,4,323.55,1294.2,North
+3537,"Feb 07, 2026",Frank Miller,Electronics,5,369.72,1848.6000000000001,East
+2616,"Jan 16, 2026",ivy league,Toys,10,143.27,1432.7,East
+1013,2026-03-25,Alice Johnson,Toys,2,463.92,927.84,North
+3789,2026-03-05,Frank Miller,Toys,3,97.3,291.9,East
+3258,2026-03-09,,electrncs,8,nan,,West
+3728,"Jan 27, 2026",,Toys,6,134.55,807.3000000000001,North
+2901,2026-01-13,Henry Ford,sport,9,nan,,West
+2709,2026-01-11,Jack Sparrow,Apparel,5,441.75,2208.75,West
+1767,01/11/2026,alice johnson,Apparel,5,207.79,1038.95,s
+3477,2026-03-22,David Wilson,Toys,7,70.41,492.87,east
+2665,01/07/2026,grace lee,Home & Garden,10,207.62,2076.2,North
+3590,2026-02-25,Grace Lee,Home & Garden,2,73.05,146.1,South
+1342,2026-03-24,,Electronics,9,484.27,4358.43,E
+3841,2026-01-27,David Wilson,Toys,10,98.46,984.5999999999999,North
+1688,2026-01-02,Alice Johnson,Toys,9,204.99,1844.91,North
+3220,2026-02-07,Eve Online,Home & Garden,8,131.75,1054.0,South
+1544,2026-01-21,Alice Johnson,Sports,4,79.42,317.68,North
+3202,2026-01-24,null,Apparel,7,452.98,3170.86,East
+2529,2026-02-22,David Wilson,Home & Garden,9,42.82,385.38,East
+1093,02/04/2026,Frank Miller,Sports,10,370.24,3702.4,North
+2223,2026-03-25,Grace Lee,Apparel,5,146.82,734.0999999999999,South
+1352,2026-01-04,ivy league,Home & Garden,10,459.84,4598.4,West
+3336,02/23/2026,Bob Smith,Home & Garden,1,12.34,12.34,east
+2606,2026-02-01,Bob Smith,Apparel,9,41.54,373.86,W
+3905,2026-03-14,Charlie Brown,Apparel,3,999999,2999997.0,north
+2922,2026-02-20,Charlie Brown,,3,101.26,303.78000000000003,West
+1591,"Mar 02, 2026",Charlie Brown,Apparel,9,423.97,3815.7300000000005,East
+1351,2026-02-08,Henry Ford,Toys,7,344.92,2414.44,South
+2290,02/26/2026,Frank Miller,sport,6,36.91,221.45999999999998,north
+3318,"Mar 21, 2026",Charlie Brown,Home & Garden,3,248.31,744.9300000000001,North
+2158,03/03/2026,Frank Miller,Home & Garden,1,477.37,477.37,S
+3302,2026-01-28,Henry Ford,Sports,9,57.03,513.27,West
+1091,2026-01-24,Jack Sparrow,Apparel,-1,419.98,-419.98,North
+3857,2026-01-16,Grace Lee,Apparel,1,412.1,412.1,West
+1693,03/12/2026,David Wilson,,5,211.81,1059.05,West
+2670,2026-03-03,David Wilson,Apparel,10,290.96,2909.6,East
+3118,2026-01-25,eve online,Home & Garden,6,57.48,344.88,West
+3533,"Jan 09, 2026",David Wilson,electrncs,10,472.43,4724.3,North
+2979,02/23/2026,Henry Ford,Sports,5,357.07,1785.35,West
+1512,2026-01-24,Alice Johnson,,8,155.34,1242.72,East
+1381,03/04/2026,Henry Ford,Toys,8,159.0,1272.0,West
+3859,2026-01-02,Jack Sparrow,Toys,4,268.23,1072.92,West
+3375,"Feb 20, 2026",Jack Sparrow,Toys,4,361.61,1446.44,West
+3577,2026-02-21,David Wilson,Toys,4,418.81,1675.24,South
+2012,2026-01-01,Henry Ford,Electronics,7,282.22,1975.5400000000002,South
+1465,2026-02-28,null,Electronics,1,176.58,176.58,west
+1511,2026-02-16,alice johnson,Toys,7,260.4,1822.7999999999997,west
+3581,2026-03-26,Grace Lee,sport,5,432.48,2162.4,West
+3030,2026-01-03,Ivy League,Sports,8,303.64,2429.12,South
+3892,2026-03-27,Alice Johnson,Toys,4,195.84,783.36,North
+1425,02/12/2026,Henry Ford,Apparel,4,359.65,1438.6,North
+3868,2026-02-24,Henry Ford,Apparel,5,nan,,East
+3601,2026-02-05,Charlie Brown,Electronics,1,395.09,395.09,North
+4106,2026-02-15,Alice Johnson,Home & Garden,4,387.07,1548.28,north
+2445,"Mar 11, 2026",null,Apparel,4,485.84,1943.36,East
+1965,02/18/2026,Frank Miller,Apparel,8,480.76,3846.08,north
+1535,2026-03-20,David Wilson,Sports,3,429.82,1289.46,N
+1014,03/18/2026,eve online,Apparel,3,103.05,309.15,West
+2182,2026-01-23,,Apparel,2,232.66,465.32,North
+2545,2026-02-27,Ivy League,Apparel,1,406.68,406.68,North
+2677,2026-02-15,Alice Johnson,Electronics,2,475.38,950.76,North
+2963,2026-01-12,Frank Miller,Apparel,6,310.18,1861.08,North
+2397,03/24/2026,Jack Sparrow,Apparel,3,113.06,339.18,South
+2217,2026-01-16,Eve Online,Toys,10,179.79,1797.8999999999999,South
+1472,2026-02-10,Henry Ford,Apparel,2,273.94,547.88,North
+2059,2026-01-27,Eve Online,Apparel,4,421.47,1685.88,North
+2195,2026-03-01,Jack Sparrow,,3,261.71,785.1299999999999,North
+3061,2026-01-15,Bob Smith,Sports,7,127.68,893.76,East
+3339,2026-02-05,Henry Ford,Toys,8,455.8,3646.4,South
+3485,2026-01-01,Jack Sparrow,Sports,2,nan,,West
+3668,2026-02-24,Bob Smith,Toys,-1,100.98,-100.98,North
+2080,"Jan 11, 2026",Ivy League,Apparel,7,460.78,3225.46,North
+3569,2026-03-30,Henry Ford,Toys,5,449.72,2248.6000000000004,North
+1066,"Jan 24, 2026",Jack Sparrow,Sports,9,111.51,1003.59,N
+1813,"Mar 12, 2026",null,Electronics,2,nan,,South
+2369,2026-02-05,Charlie Brown,Electronics,8,332.85,2662.8,North
+2773,2026-02-20,Jack Sparrow,Home & Garden,10,409.99,4099.9,West
+2835,03/28/2026,Eve Online,Apparel,5,459.24,2296.2,South
+3443,02/10/2026,,Apparel,1,151.95,151.95,East
+2032,"Jan 08, 2026",Charlie Brown,Electronics,8,465.79,3726.32,South
+1034,2026-02-03,,Electronics,4,107.69,430.76,North
+3597,2026-02-12,Ivy League,Apparel,6,89.91,539.46,West
+1543,"Feb 11, 2026",Alice Johnson,Sports,1,473.65,473.65,East
+1265,2026-01-10,Grace Lee,Home & Garden,3,200.66,601.98,North
+2569,2026-03-11,Frank Miller,Home & Garden,2,137.18,274.36,East
+1481,2026-03-27,Bob Smith,,8,263.43,2107.44,North
+3565,2026-02-18,Henry Ford,Home & Garden,9,349.27,3143.43,North
+3412,01/08/2026,Grace Lee,Apparel,2,234.82,469.64,North
+1476,2026-03-09,Jack Sparrow,Home & Garden,1,469.57,469.57,West
+2718,2026-02-13,alice johnson,sport,4,363.83,1455.32,North
+3382,2026-02-16,david wilson,Home & Garden,7,401.59,2811.1299999999997,S
+3883,"Mar 09, 2026",Charlie Brown,Electronics,2,88.64,177.28,North
+1196,2026-01-11,Charlie Brown,Apparel,2,278.05,556.1,S
+2600,01/12/2026,david wilson,Electronics,10,431.88,4318.8,West
+3430,2026-03-22,Eve Online,Apparel,7,173.15,1212.05,North
+1264,2026-03-18,Charlie Brown,Home & Garden,5,494.37,2471.85,West
+3600,2026-01-20,Henry Ford,Toys,2,398.56,797.12,South
+3210,2026-02-01,Eve Online,Apparel,8,nan,,w
+1576,2026-02-11,Jack Sparrow,Sports,3,447.63,1342.8899999999999,West
+2269,2026-01-22,Henry Ford,electrncs,5,52.72,263.6,North
+3545,2026-03-25,bob smith,sport,6,380.12,2280.7200000000003,south
+1134,2026-03-13,Henry Ford,Sports,7,458.41,3208.8700000000003,South
+1794,"Jan 25, 2026",Alice Johnson,Toys,7,355.07,2485.49,West
+1469,2026-03-30,null,Electronics,10,151.73,1517.3,West
+1054,"Feb 02, 2026",Henry Ford,Electronics,1,364.0,364.0,West
+1084,2026-01-13,Bob Smith,Home & Garden,6,408.46,2450.7599999999998,West
+2267,2026-01-06,Ivy League,Sports,1,406.96,406.96,East
+4003,2026-03-07,Jack Sparrow,Home & Garden,6,379.36,2276.16,East
+1133,2026-03-22,Eve Online,Apparel,2,102.2,204.4,North
+3199,2026-02-10,Charlie Brown,sport,8,305.21,2441.68,west
+2467,2026-01-22,David Wilson,Home & Garden,9,170.98,1538.82,West
+3603,2026-02-28,Ivy League,Apparel,8,150.62,1204.96,South
+1097,2026-03-30,Grace Lee,Home & Garden,2,338.88,677.76,north
+1969,2026-02-02,Bob Smith,Electronics,1,350.75,350.75,East
+3075,2026-03-10,null,Toys,3,335.17,1005.51,South
+3461,"Jan 30, 2026",Henry Ford,sport,4,227.4,909.6,north
+1378,2026-03-08,Alice Johnson,Electronics,6,231.68,1390.08,East
+2650,"Feb 18, 2026",Charlie Brown,electrncs,6,464.66,2787.96,West
+4072,2026-01-21,David Wilson,Home & Garden,4,117.0,468.0,East
+1377,03/10/2026,Charlie Brown,Home & Garden,9,65.64,590.76,South
+4074,"Jan 08, 2026",Henry Ford,Apparel,2,457.97,915.94,North
+1611,2026-01-03,David Wilson,Electronics,5,144.1,720.5,South
+1185,"Jan 03, 2026",David Wilson,,2,nan,,South
+2092,01/26/2026,Frank Miller,Home & Garden,2,413.42,826.84,South
+2242,2026-03-16,null,Sports,2,232.22,464.44,West
+1604,03/21/2026,Frank Miller,Home & Garden,10,496.49,4964.9,South
+2254,2026-01-18,Jack Sparrow,,3,477.63,1432.8899999999999,North
+1258,2026-01-06,Charlie Brown,Toys,10,484.93,4849.3,West
+3435,2026-02-16,frank miller,Apparel,9,453.32,4079.88,North
+1171,2026-01-31,jack sparrow,Apparel,9,344.64,3101.7599999999998,east
+1372,2026-01-09,null,Apparel,10,242.01,2420.1,South
+1907,2026-03-13,ivy league,Apparel,2,467.84,935.68,W
+3127,2026-01-01,Ivy League,Toys,7,155.85,1090.95,South
+2212,2026-02-21,grace lee,Electronics,2,319.2,638.4,North
+1116,02/08/2026,Charlie Brown,Home & Garden,5,478.1,2390.5,North
+3077,2026-01-11,Frank Miller,,5,319.88,1599.4,North
+3020,03/08/2026,Henry Ford,Home & Garden,7,218.92,1532.4399999999998,North
+3266,2026-03-08,,Home & Garden,4,408.03,1632.12,East
+1616,03/08/2026,Frank Miller,Home & Garden,4,nan,,South
+3837,2026-03-23,Eve Online,Toys,2,28.39,56.78,North
+1756,"Jan 07, 2026",Frank Miller,Home & Garden,4,100.23,400.92,West
+2860,03/15/2026,Grace Lee,Apparel,6,351.51,2109.06,North
+2324,2026-02-22,Grace Lee,Home & Garden,9,173.44,1560.96,North
+3272,2026-02-05,David Wilson,electrncs,3,358.14,1074.42,South
+2542,2026-02-08,Eve Online,,8,338.21,2705.68,South
+2623,"Jan 17, 2026",Henry Ford,Electronics,1,423.8,423.8,East
+2927,2026-03-01,Charlie Brown,Toys,10,28.63,286.3,South
+2986,2026-01-22,Frank Miller,Home & Garden,5,nan,,North
+1228,2026-01-16,Henry Ford,Apparel,2,378.2,756.4,South
+3588,2026-03-30,Eve Online,Electronics,8,472.11,3776.88,East
+1248,2026-02-27,Ivy League,Electronics,4,376.67,1506.68,East
+2604,2026-01-31,,Apparel,1,305.52,305.52,South
+3491,"Mar 17, 2026",Henry Ford,Toys,1,212.94,212.94,South
+3333,2026-03-11,Bob Smith,sport,6,406.52,2439.12,West
+1094,01/07/2026,Henry Ford,Electronics,4,31.47,125.88,East
+1401,"Feb 16, 2026",Frank Miller,Sports,8,339.33,2714.64,North
+3654,"Jan 01, 2026",Alice Johnson,Sports,6,434.95,2609.7,East
+2265,2026-03-27,Bob Smith,Toys,5,171.57,857.8499999999999,east
+2122,2026-01-23,Charlie Brown,electrncs,2,145.94,291.88,East
+3947,2026-03-02,Alice Johnson,Sports,8,402.84,3222.72,South
+1933,2026-01-12,David Wilson,Home & Garden,10,100.34,1003.4000000000001,south
+2078,2026-02-26,Charlie Brown,Toys,5,496.67,2483.35,North
+3710,01/04/2026,Jack Sparrow,Home & Garden,5,397.08,1985.3999999999999,North
+2720,2026-01-31,grace lee,Sports,-1,999999,-999999.0,North
+1740,2026-02-24,Eve Online,Home & Garden,10,320.61,3206.1000000000004,South
+3807,2026-03-24,Bob Smith,sport,4,176.54,706.16,West
+2451,"Mar 25, 2026",Ivy League,Home & Garden,3,374.05,1122.15,North
+1345,2026-01-19,alice johnson,Toys,4,358.94,1435.76,west
+1441,2026-03-09,Jack Sparrow,Apparel,10,408.43,4084.3,East
+3701,"Mar 29, 2026",grace lee,Toys,6,234.5,1407.0,West
+1423,2026-03-13,Charlie Brown,Toys,5,107.35,536.75,East
+2407,03/10/2026,David Wilson,sport,7,155.33,1087.3100000000002,West
+1254,2026-01-16,Jack Sparrow,Sports,6,29.81,178.85999999999999,West
+3650,"Mar 23, 2026",Frank Miller,Sports,4,187.59,750.36,S
+2844,2026-03-05,Frank Miller,Sports,6,301.55,1809.3000000000002,West
+1017,"Jan 13, 2026",Bob Smith,Sports,5,87.3,436.5,E
+2499,"Feb 26, 2026",,Sports,10,406.41,4064.1000000000004,West
+1221,2026-01-27,Charlie Brown,Apparel,9,362.2,3259.7999999999997,North
+4047,2026-01-11,bob smith,Home & Garden,6,124.93,749.58,West
+2420,2026-02-18,David Wilson,Toys,1,445.25,445.25,E
+1065,"Jan 23, 2026",Bob Smith,Home & Garden,1,205.09,205.09,East
+3239,2026-01-27,Eve Online,Electronics,10,320.27,3202.7,East
+3290,"Mar 17, 2026",Eve Online,electrncs,10,309.83,3098.2999999999997,South
+1157,2026-01-31,Eve Online,Electronics,6,349.78,2098.68,South
+1755,02/10/2026,Charlie Brown,Toys,10,108.0,1080.0,East
+1534,03/06/2026,Alice Johnson,Toys,5,256.17,1280.8500000000001,East
+2393,2026-02-06,Eve Online,Home & Garden,4,130.19,520.76,North
+2079,"Jan 09, 2026",Jack Sparrow,Toys,5,95.76,478.8,West
+3630,2026-02-12,,Apparel,4,193.16,772.64,South
+3516,2026-02-16,Grace Lee,Electronics,6,119.73,718.38,West
+3303,2026-03-10,Ivy League,Electronics,3,180.77,542.3100000000001,West
+3411,"Mar 28, 2026",Alice Johnson,Electronics,8,309.96,2479.68,North
+3765,2026-01-10,Jack Sparrow,Electronics,2,153.52,307.04,North
+1496,"Feb 13, 2026",Alice Johnson,Home & Garden,10,438.14,4381.4,South
+2470,2026-01-27,Bob Smith,Sports,5,205.13,1025.65,North
+1800,"Mar 19, 2026",Eve Online,Home & Garden,6,344.69,2068.14,North
+2858,01/13/2026,Henry Ford,Home & Garden,4,35.9,143.6,South
+1982,2026-03-29,Alice Johnson,sport,4,10.48,41.92,West
+3522,2026-02-16,Eve Online,sport,7,128.74,901.1800000000001,East
+2931,2026-02-25,null,Sports,10,175.04,1750.3999999999999,East
+3909,2026-01-18,Ivy League,Apparel,8,150.48,1203.84,south
+3911,2026-01-20,Eve Online,sport,9,244.98,2204.8199999999997,east
+1853,2026-01-04,Alice Johnson,Home & Garden,5,228.08,1140.4,North
+1376,2026-03-18,Jack Sparrow,Home & Garden,9,473.21,4258.889999999999,North
+1538,2026-02-11,Charlie Brown,Electronics,6,487.34,2924.04,North
+1031,2026-02-10,Jack Sparrow,Electronics,8,12.89,103.12,West
+2763,2026-03-16,Jack Sparrow,Electronics,4,213.98,855.92,West
+4082,2026-01-03,Eve Online,Toys,2,63.66,127.32,West
+2498,2026-02-19,Alice Johnson,Home & Garden,8,357.62,2860.96,North
+2449,"Jan 30, 2026",Frank Miller,Apparel,3,435.59,1306.77,East
+2206,03/01/2026,Eve Online,Electronics,8,128.84,1030.72,West
+3722,2026-03-03,charlie brown,Sports,7,191.03,1337.21,East
+2899,2026-01-24,null,Sports,8,53.86,430.88,West
+1712,2026-02-20,charlie brown,Apparel,8,999999,7999992.0,South
+2848,03/21/2026,ivy league,Apparel,5,369.89,1849.4499999999998,South
+1771,2026-02-20,Eve Online,Sports,7,193.64,1355.48,East
+3663,"Jan 30, 2026",Henry Ford,Home & Garden,1,57.15,57.15,East
+2828,2026-03-19,David Wilson,Sports,8,210.87,1686.96,S
+2300,2026-02-08,charlie brown,Home & Garden,4,447.63,1790.52,South
+1177,2026-02-01,Bob Smith,Toys,2,256.0,512.0,East
+1811,2026-03-16,Frank Miller,electrncs,3,177.26,531.78,North
+2005,2026-02-26,Bob Smith,Apparel,3,32.98,98.94,west
+3622,2026-01-08,Grace Lee,Apparel,2,nan,,north
+3592,2026-03-05,David Wilson,,5,144.86,724.3000000000001,South
+1217,2026-02-07,ivy league,,1,447.08,447.08,East
+3400,01/16/2026,Grace Lee,Sports,10,463.19,4631.9,North
+1131,03/27/2026,Charlie Brown,Apparel,1,486.42,486.42,West
+3949,2026-02-19,Eve Online,Electronics,3,nan,,West
+3950,2026-03-19,Alice Johnson,Toys,5,19.51,97.55000000000001,North
+1417,2026-01-31,Jack Sparrow,Apparel,7,116.82,817.74,South
+3850,03/20/2026,Alice Johnson,Toys,10,237.38,2373.8,North
+2342,2026-02-19,,Apparel,8,336.28,2690.24,West
+2495,2026-01-05,Frank Miller,Sports,1,194.86,194.86,West
+4109,2026-03-17,Grace Lee,Apparel,4,447.06,1788.24,North
+2732,2026-02-21,eve online,,8,294.78,2358.24,East
+3863,02/14/2026,Eve Online,Sports,1,412.18,412.18,south
+3856,2026-03-10,Alice Johnson,Sports,10,91.31,913.1,East
+2706,03/05/2026,Jack Sparrow,Apparel,2,323.14,646.28,South
+2500,2026-02-04,david wilson,,9,461.6,4154.400000000001,East
+1561,2026-02-11,David Wilson,Electronics,7,209.58,1467.0600000000002,North
+2118,2026-03-15,Charlie Brown,Sports,3,58.5,175.5,West
+1390,03/04/2026,Henry Ford,,7,97.89,685.23,East
+3113,2026-01-17,,Apparel,8,273.33,2186.64,East
+2983,2026-01-26,Jack Sparrow,Sports,10,379.81,3798.1,West
+1168,"Feb 05, 2026",Charlie Brown,Apparel,3,43.52,130.56,South
+1823,2026-02-25,Alice Johnson,Apparel,6,494.03,2964.18,East
+3379,2026-03-26,Alice Johnson,Toys,8,58.1,464.8,west
+2131,2026-03-01,Jack Sparrow,Apparel,4,364.93,1459.72,South
+1625,2026-01-15,Grace Lee,Toys,1,226.26,226.26,East
+2202,2026-02-09,Ivy League,Electronics,10,215.31,2153.1,East
+1319,"Feb 26, 2026",,Sports,7,168.5,1179.5,West
+2382,2026-01-04,Henry Ford,,1,163.63,163.63,South
+2804,2026-02-07,Henry Ford,,9,150.82,1357.3799999999999,North
+1243,"Jan 03, 2026",Frank Miller,Toys,8,999999,7999992.0,West
+3261,2026-03-07,Grace Lee,Apparel,1,287.18,287.18,east
+3637,2026-03-22,Eve Online,Sports,2,112.75,225.5,west
+1506,2026-02-04,Alice Johnson,Toys,8,nan,,South
+3779,2026-02-08,Ivy League,Electronics,3,493.77,1481.31,West
+1216,2026-01-31,Alice Johnson,Apparel,4,382.98,1531.92,east
+1078,2026-03-02,Frank Miller,electrncs,2,129.23,258.46,West
+2593,2026-01-23,Bob Smith,Home & Garden,3,391.94,1175.82,South
+3494,2026-02-16,null,Electronics,6,350.71,2104.2599999999998,South
+3790,2026-03-28,Bob Smith,Electronics,2,999999,1999998.0,North
+2261,"Feb 04, 2026",,Sports,1,999999,999999.0,South
+2343,2026-03-25,Jack Sparrow,Home & Garden,10,17.91,179.1,North
+1960,"Feb 14, 2026",grace lee,Home & Garden,3,183.79,551.37,West
+1681,2026-03-02,Charlie Brown,Toys,4,339.94,1359.76,West
+1466,2026-01-15,grace lee,Sports,10,480.95,4809.5,North
+1676,2026-02-11,Grace Lee,Home & Garden,3,30.55,91.65,South
+4056,"Jan 25, 2026",Henry Ford,Electronics,2,269.22,538.44,West
+1537,2026-02-26,Henry Ford,,4,116.89,467.56,South
+3262,"Mar 25, 2026",david wilson,Sports,7,492.24,3445.6800000000003,East
+3162,2026-02-08,Frank Miller,sport,9,338.89,3050.0099999999998,North
+2633,2026-03-05,Frank Miller,Sports,-1,457.76,-457.76,East
+2328,2026-02-13,Grace Lee,Apparel,5,460.09,2300.45,North
+3148,2026-02-04,Henry Ford,Home & Garden,2,36.75,73.5,North
+3237,2026-03-14,charlie brown,Toys,9,320.01,2880.09,East
+1437,2026-03-01,Grace Lee,Electronics,9,177.45,1597.05,North
+3697,2026-02-18,,electrncs,3,315.02,945.06,South
+2686,"Jan 09, 2026",David Wilson,Home & Garden,4,309.92,1239.68,North
+3549,"Mar 21, 2026",ivy league,Apparel,9,458.24,4124.16,n
+4002,2026-01-17,Eve Online,Home & Garden,3,450.03,1350.09,West
+2951,03/04/2026,Jack Sparrow,Toys,4,39.05,156.2,South
+4098,2026-01-07,Charlie Brown,electrncs,2,199.86,399.72,West
+1074,2026-02-08,Alice Johnson,electrncs,7,215.72,1510.04,South
+1259,01/22/2026,Jack Sparrow,Sports,10,333.23,3332.3,South
+2854,"Feb 13, 2026",Grace Lee,Toys,10,496.64,4966.4,West
+4043,2026-02-01,Grace Lee,Home & Garden,8,194.27,1554.16,East
+2154,2026-01-02,Bob Smith,Toys,10,492.54,4925.400000000001,west
+2110,02/03/2026,David Wilson,Home & Garden,-1,32.4,-32.4,E
+1045,2026-02-14,David Wilson,Home & Garden,7,66.24,463.67999999999995,south
+1743,03/12/2026,null,Home & Garden,8,289.01,2312.08,West
+4061,2026-01-07,Bob Smith,Home & Garden,2,49.97,99.94,East
+1323,2026-01-21,,Electronics,1,81.23,81.23,east
+3589,2026-03-17,Jack Sparrow,,8,317.63,2541.04,West
+3918,03/05/2026,Charlie Brown,Sports,5,123.83,619.15,North
+2791,2026-01-30,Eve Online,Sports,9,nan,,West
+3786,2026-03-16,ivy league,Apparel,7,161.84,1132.88,South
+1895,2026-03-25,Alice Johnson,Sports,10,497.41,4974.1,N
+1599,2026-02-28,Frank Miller,Sports,10,478.0,4780.0,South
+3196,2026-02-08,Frank Miller,Electronics,10,367.15,3671.5,East
+2345,2026-03-07,Jack Sparrow,Sports,2,350.29,700.58,South
+1231,2026-03-05,Frank Miller,Home & Garden,9,265.77,2391.93,East
+1940,01/30/2026,Grace Lee,Home & Garden,10,107.74,1077.3999999999999,east
+3213,2026-03-01,Frank Miller,Electronics,5,30.31,151.54999999999998,South
+3203,2026-03-26,David Wilson,sport,5,269.5,1347.5,East
+3119,2026-01-27,Charlie Brown,Home & Garden,8,155.05,1240.4,West
+1846,2026-03-11,Frank Miller,Home & Garden,2,212.19,424.38,East
+2297,2026-03-05,David Wilson,Apparel,4,57.87,231.48,North
+1410,"Mar 24, 2026",Bob Smith,Toys,5,139.93,699.6500000000001,South
+1041,2026-03-15,null,Electronics,5,121.47,607.35,South
+2553,2026-02-03,Henry Ford,Apparel,7,168.13,1176.9099999999999,South
+3405,03/29/2026,Jack Sparrow,electrncs,6,192.92,1157.52,West
+3157,2026-03-10,Eve Online,Electronics,5,486.4,2432.0,East
+1550,02/10/2026,Charlie Brown,Apparel,8,256.09,2048.72,East
+2544,2026-03-12,david wilson,Home & Garden,4,196.88,787.52,West
+1683,2026-03-23,Eve Online,Apparel,7,302.94,2120.58,West
+1019,2026-03-22,Alice Johnson,Home & Garden,5,89.18,445.90000000000003,South
+2232,03/15/2026,,Home & Garden,3,339.93,1019.79,S
+2707,"Mar 15, 2026",Eve Online,,1,158.08,158.08,North
+2695,2026-03-06,Bob Smith,Toys,8,194.84,1558.72,South
+2101,2026-02-11,Jack Sparrow,Toys,5,446.59,2232.95,South
+1199,2026-02-22,Frank Miller,Apparel,3,228.43,685.29,east
+3364,2026-01-27,Eve Online,Sports,9,269.9,2429.1,West
+1651,2026-01-29,,Sports,10,274.86,2748.6000000000004,North
+1620,"Jan 05, 2026",Bob Smith,Home & Garden,10,397.9,3979.0,East
+1051,2026-01-27,Henry Ford,Apparel,8,280.12,2240.96,South
+3799,2026-03-10,Charlie Brown,Toys,1,407.65,407.65,West
+3460,02/08/2026,Ivy League,Sports,8,485.69,3885.52,North
+3363,03/21/2026,Frank Miller,Apparel,6,276.6,1659.6000000000001,East
+2277,01/11/2026,Eve Online,Toys,5,487.04,2435.2000000000003,west
+1766,02/15/2026,Alice Johnson,Toys,5,192.13,960.65,South
+1101,2026-03-18,Henry Ford,Electronics,9,290.42,2613.78,east
+1242,02/24/2026,alice johnson,Electronics,8,127.77,1022.16,East
+2013,2026-03-24,David Wilson,Apparel,8,362.49,2899.92,West
+2738,2026-03-04,charlie brown,Apparel,4,422.6,1690.4,West
+2533,2026-02-15,Alice Johnson,Apparel,9,433.86,3904.7400000000002,South
+2733,2026-02-10,Charlie Brown,,3,71.69,215.07,West
+1926,2026-01-10,Ivy League,Electronics,8,252.23,2017.84,south
+3386,2026-01-06,Charlie Brown,Toys,10,155.79,1557.8999999999999,South
+3824,2026-01-26,bob smith,Electronics,6,341.15,2046.8999999999999,North
+1130,"Feb 18, 2026",David Wilson,Toys,10,302.98,3029.8,East
+3389,2026-02-13,Alice Johnson,Home & Garden,2,110.2,220.4,North
+1028,2026-02-08,Alice Johnson,Electronics,4,96.18,384.72,West
+2125,2026-02-12,Frank Miller,,10,273.26,2732.6,North
+1640,2026-02-26,Alice Johnson,Sports,-1,372.81,-372.81,South
+1787,03/30/2026,Grace Lee,Home & Garden,3,nan,,West
+2133,02/05/2026,Ivy League,Apparel,1,193.19,193.19,West
+3755,03/20/2026,Eve Online,Electronics,3,462.79,1388.3700000000001,West
+3206,2026-01-23,frank miller,Sports,7,88.49,619.43,West
+2190,2026-01-04,Jack Sparrow,Toys,3,41.47,124.41,South
+1663,2026-01-02,Eve Online,Electronics,-1,154.95,-154.95,South
+2579,"Feb 25, 2026",Frank Miller,Apparel,8,223.22,1785.76,South
+3523,2026-03-18,Bob Smith,Apparel,2,206.51,413.02,South
+2789,2026-02-12,David Wilson,sport,10,336.55,3365.5,South
+2357,01/02/2026,eve online,,3,332.24,996.72,East
+1343,2026-02-09,Ivy League,sport,-1,78.14,-78.14,South
+1565,02/23/2026,Ivy League,Home & Garden,8,318.63,2549.04,East
+3034,2026-03-29,Henry Ford,Sports,8,356.43,2851.44,South
+2949,2026-03-11,Ivy League,Electronics,7,62.05,434.34999999999997,West
+3366,"Feb 03, 2026",Henry Ford,Toys,3,nan,,north
+3854,2026-02-04,Jack Sparrow,Electronics,3,124.31,372.93,North
+1729,2026-02-13,,Sports,7,135.29,947.03,South
+2674,2026-01-21,Grace Lee,Home & Garden,9,382.07,3438.63,South
+3838,2026-02-17,null,,7,233.2,1632.3999999999999,South
+1408,2026-03-04,,Electronics,2,175.42,350.84,East
+1510,2026-03-11,Jack Sparrow,Sports,2,303.93,607.86,East
+1325,2026-03-25,Ivy League,Apparel,4,309.91,1239.64,South
+1723,2026-03-21,Eve Online,,6,214.36,1286.16,East
+2010,02/05/2026,frank miller,Toys,3,nan,,East
+2663,2026-02-16,Frank Miller,Home & Garden,9,353.01,3177.09,South
+1189,"Mar 24, 2026",Grace Lee,Home & Garden,3,125.91,377.73,South
+2492,2026-03-27,Ivy League,Electronics,2,324.36,648.72,South
+1986,"Mar 09, 2026",Bob Smith,Home & Garden,7,468.92,3282.44,North
+3880,"Jan 06, 2026",Alice Johnson,Toys,5,381.65,1908.25,South
+3780,"Mar 06, 2026",Henry Ford,Home & Garden,10,73.14,731.4,South
+2365,2026-02-09,Alice Johnson,electrncs,5,34.34,171.70000000000002,East
+1988,2026-03-22,Frank Miller,Sports,8,277.6,2220.8,West
+3149,2026-02-13,Frank Miller,Sports,8,35.67,285.36,West
+1686,2026-01-22,charlie brown,Toys,2,474.46,948.92,South
+2797,2026-01-02,Frank Miller,Apparel,1,374.13,374.13,South
+1371,2026-01-06,Bob Smith,Apparel,7,93.89,657.23,West
+4086,2026-01-13,Frank Miller,Apparel,5,117.94,589.7,East
+3177,2026-02-12,Henry Ford,Sports,6,243.15,1458.9,West
+3026,"Feb 25, 2026",,Toys,1,489.96,489.96,east
+2002,"Mar 29, 2026",Bob Smith,Home & Garden,3,137.76,413.28,West
+3173,2026-03-07,ivy league,Sports,4,368.58,1474.32,East
+3139,2026-01-03,Jack Sparrow,Home & Garden,8,315.12,2520.96,North
+2453,2026-03-22,Frank Miller,Electronics,5,351.37,1756.85,North
+1705,2026-02-17,Ivy League,Electronics,6,24.13,144.78,North
+3615,01/25/2026,Henry Ford,Home & Garden,9,373.0,3357.0,West
+2839,2026-02-05,Charlie Brown,Apparel,2,441.26,882.52,South
+1978,2026-02-24,,Electronics,7,486.45,3405.15,West
+1996,2026-03-12,Ivy League,Apparel,9,484.84,4363.5599999999995,East
+2353,2026-03-03,Ivy League,Electronics,3,207.03,621.09,West
+2869,2026-02-14,Eve Online,Electronics,7,243.57,1704.99,North
+2667,2026-03-06,Henry Ford,Apparel,9,33.92,305.28000000000003,West
+3723,2026-02-14,Grace Lee,Home & Garden,1,47.3,47.3,East
+3951,2026-01-26,Henry Ford,sport,8,97.93,783.44,South
+3013,2026-02-04,Henry Ford,Toys,4,297.59,1190.36,West
+3764,2026-01-25,Eve Online,Toys,7,437.6,3063.2000000000003,North
+1122,02/26/2026,Alice Johnson,Home & Garden,4,40.44,161.76,East
+4057,2026-03-19,Frank Miller,,8,nan,,South
+2566,"Feb 24, 2026",Bob Smith,Home & Garden,3,347.67,1043.01,North
+2362,2026-01-19,Grace Lee,Sports,7,286.2,2003.3999999999999,South
+3276,2026-02-24,Alice Johnson,Sports,9,429.37,3864.33,East
+1932,2026-02-07,Ivy League,Home & Garden,3,208.22,624.66,East
+2602,2026-03-13,Charlie Brown,sport,6,61.86,371.15999999999997,East
+3827,2026-01-13,,Apparel,10,329.93,3299.3,East
+1752,2026-02-09,,Home & Garden,8,385.85,3086.8,South
+1439,2026-02-04,bob smith,Toys,2,372.85,745.7,North
+3626,2026-02-09,Eve Online,Toys,3,227.1,681.3,South
+3071,2026-01-31,Grace Lee,Toys,4,389.27,1557.08,East
+2864,2026-03-18,Henry Ford,Toys,3,219.46,658.38,West
+4088,2026-03-17,Bob Smith,Apparel,3,10.1,30.299999999999997,North
+3353,2026-02-02,Charlie Brown,Sports,8,29.17,233.36,East
+1948,01/16/2026,Jack Sparrow,Toys,8,218.19,1745.52,South
+3574,2026-02-21,,Apparel,7,134.0,938.0,East
+2679,2026-02-15,Frank Miller,,3,272.84,818.52,South
+3317,2026-02-10,Charlie Brown,Home & Garden,6,382.03,2292.18,North
+4075,2026-03-01,Ivy League,Electronics,6,277.23,1663.38,north
+1966,2026-02-26,,Electronics,10,266.7,2667.0,South
+3798,2026-02-07,Eve Online,Home & Garden,4,147.12,588.48,South
+2139,"Feb 04, 2026",Charlie Brown,Electronics,6,367.65,2205.8999999999996,North
+2046,2026-03-29,Charlie Brown,,7,36.91,258.37,North
+3057,2026-03-21,Alice Johnson,,2,nan,,West
+1279,2026-03-13,Bob Smith,Apparel,8,319.54,2556.32,East
+2372,2026-02-26,Bob Smith,Toys,9,247.3,2225.7000000000003,South
+2555,2026-03-19,Ivy League,Apparel,2,422.34,844.68,N
+2339,2026-01-21,Grace Lee,Apparel,9,378.7,3408.2999999999997,North
+3322,2026-01-07,Henry Ford,Home & Garden,1,108.2,108.2,North
+1523,2026-03-05,Grace Lee,Sports,6,101.34,608.04,South
+1526,01/31/2026,Frank Miller,Apparel,10,38.05,380.5,West
+2488,2026-01-28,eve online,Apparel,3,267.74,803.22,E
+2047,2026-03-19,Frank Miller,,3,449.75,1349.25,West
+3285,03/01/2026,Alice Johnson,Electronics,2,459.02,918.04,North
+3296,2026-03-21,Charlie Brown,,7,330.8,2315.6,South
+4067,"Feb 08, 2026",Grace Lee,sport,1,320.06,320.06,West
+1772,03/23/2026,Charlie Brown,Apparel,1,290.32,290.32,East
+1407,2026-02-01,null,Electronics,6,180.95,1085.6999999999998,south
+1675,2026-02-05,Henry Ford,Apparel,8,96.59,772.72,E
+1635,2026-01-05,Frank Miller,Home & Garden,2,359.47,718.94,S
+2895,2026-02-17,,Sports,4,270.63,1082.52,South
+1955,2026-03-03,Frank Miller,Toys,9,83.48,751.32,East
+1577,2026-03-18,charlie brown,Sports,3,201.39,604.17,East
+1059,2026-03-25,Alice Johnson,Toys,5,390.11,1950.5500000000002,West
+2484,03/03/2026,Frank Miller,Apparel,6,470.15,2820.8999999999996,West
+2441,2026-03-21,Charlie Brown,Home & Garden,7,428.72,3001.04,North
+2891,2026-02-28,Charlie Brown,Sports,8,39.04,312.32,South
+1521,"Feb 26, 2026",Bob Smith,Toys,7,91.25,638.75,South
+2430,2026-02-19,David Wilson,Toys,3,480.15,1440.4499999999998,North
+1587,2026-02-02,Ivy League,Electronics,1,297.72,297.72,South
+3152,"Jan 15, 2026",Alice Johnson,Electronics,8,333.27,2666.16,East
+2794,2026-02-01,Bob Smith,Toys,3,315.02,945.06,North
+2049,2026-02-06,Alice Johnson,Toys,1,407.82,407.82,south
+1321,"Mar 06, 2026",Charlie Brown,Sports,1,215.6,215.6,South
+3440,2026-01-24,David Wilson,Toys,4,107.86,431.44,s
+1914,2026-01-25,Henry Ford,Home & Garden,1,443.27,443.27,South
+3742,2026-01-03,Eve Online,Apparel,2,331.1,662.2,North
+2208,"Feb 28, 2026",alice johnson,Toys,5,271.97,1359.8500000000001,South
+2918,2026-01-27,Jack Sparrow,Home & Garden,1,104.98,104.98,North
+3258,2026-03-09,,electrncs,8,nan,,West
+2333,2026-02-14,Henry Ford,Apparel,8,476.0,3808.0,East
+2075,2026-03-28,David Wilson,Home & Garden,1,430.34,430.34,North
+1467,01/24/2026,Jack Sparrow,Sports,9,378.67,3408.03,West
+2618,2026-02-14,Eve Online,Home & Garden,7,263.01,1841.07,West
+1940,01/30/2026,Grace Lee,Home & Garden,10,107.74,1077.3999999999999,east
+2185,2026-01-30,null,Home & Garden,9,303.62,2732.58,west
+3965,2026-01-31,david wilson,Apparel,-1,378.65,-378.65,North
+1245,2026-01-09,Charlie Brown,Home & Garden,10,999999,9999990.0,North
+1420,03/21/2026,eve online,Sports,8,319.36,2554.88,South
+1302,2026-03-13,Frank Miller,Apparel,8,414.6,3316.8,South
+1553,2026-02-21,alice johnson,Toys,3,340.52,1021.56,West
+1373,2026-03-30,Alice Johnson,Apparel,1,495.72,495.72,North
+3769,2026-03-04,Henry Ford,Sports,3,126.62,379.86,North
+1736,2026-03-20,Frank Miller,Sports,8,363.8,2910.4,South
+1921,2026-01-29,Ivy League,,2,491.58,983.16,North
+2418,2026-01-07,Jack Sparrow,Electronics,2,413.6,827.2,West
+2406,2026-02-25,jack sparrow,Toys,10,396.9,3969.0,East
+2022,02/17/2026,Frank Miller,Sports,3,83.13,249.39,South
+3559,2026-03-04,Bob Smith,Toys,7,200.79,1405.53,South
+3198,2026-03-10,Bob Smith,sport,5,33.05,165.25,East
+1852,2026-03-11,Frank Miller,Apparel,10,nan,,West
+4029,"Jan 23, 2026",Henry Ford,Sports,8,155.79,1246.32,North
+3073,2026-03-02,David Wilson,Sports,6,229.67,1378.02,South
+3680,2026-01-28,Grace Lee,,7,42.14,294.98,South
+1181,2026-01-08,Alice Johnson,Apparel,4,152.92,611.68,South
+1812,2026-01-19,Henry Ford,electrncs,2,423.28,846.56,West
+1763,2026-01-05,Grace Lee,Sports,7,299.21,2094.47,South
+3821,03/06/2026,Bob Smith,Electronics,6,183.99,1103.94,North
+3394,2026-01-16,null,Home & Garden,9,168.35,1515.1499999999999,south
+2276,"Mar 02, 2026",Grace Lee,Toys,9,429.57,3866.13,West
+1962,2026-03-09,charlie brown,Home & Garden,3,238.18,714.54,East
+3907,2026-02-07,Bob Smith,Home & Garden,5,147.96,739.8000000000001,South
+2559,03/10/2026,Henry Ford,,8,473.14,3785.12,South
+3081,2026-02-05,Grace Lee,Toys,10,69.29,692.9000000000001,South
+1530,2026-01-24,Bob Smith,Electronics,1,88.52,88.52,West
+2011,2026-01-04,Eve Online,Home & Garden,10,327.2,3272.0,South
+1774,2026-03-04,Ivy League,Sports,4,487.79,1951.16,North
+2782,"Mar 06, 2026",Frank Miller,Home & Garden,1,425.01,425.01,West
+1710,2026-01-29,Henry Ford,Home & Garden,8,184.03,1472.24,North
+3717,2026-03-05,null,,5,nan,,S
+4068,2026-02-17,Grace Lee,Home & Garden,5,493.84,2469.2,East
+1558,2026-02-17,Charlie Brown,Home & Garden,9,365.74,3291.66,West
+1320,2026-03-13,Bob Smith,Apparel,2,266.67,533.34,East
+1144,2026-01-19,Grace Lee,electrncs,-1,359.42,-359.42,East
+1994,"Mar 07, 2026",Frank Miller,Electronics,9,494.55,4450.95,east
+2368,2026-02-11,Bob Smith,Toys,9,453.81,4084.29,East
+2181,2026-03-11,Ivy League,Sports,8,132.06,1056.48,south
+3515,02/11/2026,Ivy League,Electronics,8,223.24,1785.92,South
+1409,2026-02-06,Frank Miller,Toys,8,59.03,472.24,North
+3439,2026-03-08,Grace Lee,Apparel,9,nan,,West
+1003,2026-03-25,Bob Smith,Apparel,8,321.49,2571.92,East
+3924,2026-01-22,Henry Ford,Apparel,10,214.63,2146.3,East
+2199,2026-02-09,Henry Ford,Electronics,7,280.55,1963.8500000000001,South
+2539,2026-01-07,Charlie Brown,Apparel,1,256.92,256.92,North
+3426,2026-02-26,Henry Ford,Sports,8,414.07,3312.56,North
+2964,2026-03-27,Eve Online,Sports,5,455.3,2276.5,North
+3877,03/09/2026,Grace Lee,Apparel,2,217.86,435.72,West
+1301,2026-02-23,Jack Sparrow,Toys,2,28.49,56.98,South
+1015,"Jan 06, 2026",Bob Smith,sport,10,43.3,433.0,N
+1143,2026-02-03,Grace Lee,Sports,6,306.53,1839.1799999999998,North
+2725,2026-01-15,Grace Lee,Apparel,5,373.35,1866.75,north
+2743,2026-03-20,Eve Online,Electronics,3,84.63,253.89,East
+2892,2026-01-20,David Wilson,Home & Garden,1,401.55,401.55,South
+1129,03/01/2026,,Sports,2,59.44,118.88,South
+2454,2026-02-12,grace lee,Apparel,9,105.22,946.98,North
+2535,2026-01-29,Alice Johnson,Home & Garden,8,492.87,3942.96,West
+2971,2026-02-08,Alice Johnson,Apparel,2,135.89,271.78,East
+3200,2026-01-10,frank miller,Sports,1,317.32,317.32,North
+2268,"Jan 15, 2026",Grace Lee,Sports,9,179.86,1618.7400000000002,North
+2933,2026-03-13,Henry Ford,Sports,-1,474.07,-474.07,South
+2477,2026-01-15,David Wilson,Home & Garden,5,281.22,1406.1000000000001,East
+2919,03/24/2026,null,Home & Garden,6,476.7,2860.2,South
+2876,"Feb 01, 2026",David Wilson,Apparel,10,357.94,3579.4,South
+3227,2026-02-15,Bob Smith,Home & Garden,2,400.5,801.0,East
+3777,2026-03-02,Alice Johnson,sport,10,392.57,3925.7,West
+2056,2026-01-11,David Wilson,Home & Garden,4,360.22,1440.88,South
+1477,2026-02-05,Alice Johnson,Sports,5,460.01,2300.05,North
+1968,2026-01-22,Ivy League,Apparel,1,297.41,297.41,East
+3818,2026-02-24,Jack Sparrow,Home & Garden,-1,352.66,-352.66,North
+3498,2026-02-12,Ivy League,Home & Garden,1,16.64,16.64,North
+4073,2026-02-17,eve online,Toys,1,486.87,486.87,South
+3869,2026-01-13,Charlie Brown,Apparel,7,482.41,3376.8700000000003,East
+3672,"Feb 28, 2026",Jack Sparrow,sport,3,371.06,1113.18,West
+3896,2026-02-18,Grace Lee,Home & Garden,6,184.58,1107.48,E
+2641,"Jan 09, 2026",Frank Miller,electrncs,1,79.26,79.26,South
+1588,2026-03-20,Charlie Brown,Sports,8,394.82,3158.56,East
+2317,2026-01-12,Henry Ford,Apparel,2,245.75,491.5,South
+3083,2026-02-28,Grace Lee,Apparel,10,476.31,4763.1,East
+3184,2026-01-02,Alice Johnson,Electronics,4,320.73,1282.92,West
+1676,2026-02-11,Grace Lee,Home & Garden,3,30.55,91.65,South
+1586,"Feb 24, 2026",Henry Ford,Electronics,6,55.67,334.02,North
+4023,"Mar 08, 2026",Jack Sparrow,Home & Garden,10,74.97,749.7,North
+3249,2026-02-03,Jack Sparrow,Electronics,5,450.76,2253.8,South
+3269,2026-02-22,Grace Lee,Toys,9,336.44,3027.96,East
+2021,"Jan 18, 2026",Jack Sparrow,Toys,1,101.53,101.53,West
+2565,2026-01-05,Henry Ford,Sports,3,423.82,1271.46,West
+1008,2026-01-20,,Toys,10,168.84,1688.4,North
+1147,2026-03-11,Jack Sparrow,Toys,8,62.42,499.36,South
+1440,2026-02-13,Eve Online,Home & Garden,4,100.69,402.76,S
+3103,2026-03-12,Eve Online,,1,211.57,211.57,n
+2250,2026-03-19,Charlie Brown,Electronics,4,210.54,842.16,East
+2383,"Jan 06, 2026",Charlie Brown,Sports,8,377.85,3022.8,North
+3735,2026-01-05,,Electronics,5,112.0,560.0,West
+1549,2026-02-09,Charlie Brown,Home & Garden,9,359.48,3235.32,North
+1742,2026-02-18,Frank Miller,Apparel,3,436.68,1310.04,west
+3323,2026-01-21,,Toys,7,194.75,1363.25,West
+2656,2026-03-22,David Wilson,Apparel,7,nan,,North
+1691,2026-01-28,Ivy League,Toys,7,18.43,129.01,South
+2009,2026-03-17,Grace Lee,Apparel,5,156.34,781.7,West
+2871,"Jan 07, 2026",Charlie Brown,,6,271.98,1631.88,East
+2408,2026-03-20,null,Home & Garden,9,467.06,4203.54,East
+1426,01/28/2026,,Apparel,7,398.31,2788.17,South
+3044,2026-01-11,Henry Ford,Sports,1,148.88,148.88,South
+1033,2026-01-18,Grace Lee,Home & Garden,-1,170.15,-170.15,South
+2176,02/11/2026,Frank Miller,Electronics,7,79.58,557.06,West
+2156,2026-02-25,Grace Lee,Electronics,4,46.35,185.4,West
+1044,2026-01-06,bob smith,Sports,5,333.61,1668.0500000000002,South
+2298,2026-03-10,Charlie Brown,Apparel,3,285.69,857.0699999999999,North
+2511,"Feb 24, 2026",Charlie Brown,Sports,4,80.17,320.68,North
+2320,2026-03-27,Eve Online,Home & Garden,5,39.93,199.65,S
+2409,01/19/2026,Ivy League,Home & Garden,5,94.59,472.95000000000005,West
+1163,2026-02-26,Grace Lee,Apparel,2,nan,,West
+2433,2026-02-19,Grace Lee,Home & Garden,1,128.88,128.88,West
+3009,2026-03-02,Alice Johnson,electrncs,3,111.29,333.87,East
+1977,"Mar 18, 2026",David Wilson,Sports,2,100.63,201.26,South
+3526,2026-01-17,jack sparrow,Apparel,3,419.08,1257.24,East
+1284,2026-02-12,Grace Lee,Home & Garden,5,15.17,75.85,South
+2160,2026-03-16,Grace Lee,Home & Garden,10,230.57,2305.7,West
+2721,2026-03-10,null,Apparel,6,345.54,2073.2400000000002,E
+3899,2026-03-18,Ivy League,Toys,6,389.1,2334.6000000000004,South
+1063,"Mar 27, 2026",Frank Miller,Toys,2,321.35,642.7,s
+1020,2026-02-23,Charlie Brown,Electronics,6,450.5,2703.0,East
+3247,2026-02-06,Bob Smith,Toys,4,215.62,862.48,East
+3544,2026-03-08,,Toys,3,346.62,1039.8600000000001,North
+1786,02/24/2026,Ivy League,Home & Garden,6,392.67,2356.02,West
+1435,"Feb 23, 2026",Grace Lee,Electronics,5,97.23,486.15000000000003,West
+2514,"Mar 20, 2026",Henry Ford,Home & Garden,6,465.87,2795.2200000000003,West
+1227,"Mar 07, 2026",Ivy League,Toys,7,334.24,2339.6800000000003,North
+3513,01/24/2026,eve online,Sports,6,22.93,137.57999999999998,North
+3943,2026-01-08,Eve Online,Sports,3,441.37,1324.1100000000001,South
+3283,"Feb 11, 2026",ivy league,Apparel,1,379.98,379.98,South
+2077,2026-01-22,Ivy League,Electronics,6,128.05,768.3000000000001,North
+3953,02/27/2026,null,Sports,10,218.36,2183.6000000000004,South
+1179,2026-01-15,grace lee,Electronics,9,179.75,1617.75,South
+2955,2026-02-24,,Toys,1,411.91,411.91,East
+1781,"Jan 09, 2026",Jack Sparrow,Toys,4,435.99,1743.96,East
+1399,2026-01-18,Bob Smith,Sports,7,217.81,1524.67,East
+2039,2026-03-07,null,Apparel,8,24.55,196.4,East
+1612,2026-01-20,Eve Online,Apparel,10,398.65,3986.5,North
+1920,2026-01-08,David Wilson,Apparel,2,73.64,147.28,North
+3446,2026-02-21,Ivy League,electrncs,9,465.69,4191.21,West
+3432,02/17/2026,Charlie Brown,Electronics,9,405.91,3653.19,South
+2221,2026-03-18,David Wilson,sport,7,468.81,3281.67,South
+2244,01/28/2026,null,Electronics,2,123.95,247.9,East
+3178,2026-01-24,jack sparrow,Sports,3,236.71,710.13,East
+3763,2026-02-20,David Wilson,Toys,2,97.61,195.22,South
+2728,2026-02-28,Bob Smith,Home & Garden,1,452.98,452.98,South
+1836,2026-01-20,Grace Lee,Sports,9,146.06,1314.54,East
+3470,2026-01-05,Ivy League,Apparel,8,376.37,3010.96,east
+2802,03/27/2026,Eve Online,Sports,6,405.37,2432.2200000000003,W
+3488,2026-03-14,Frank Miller,Electronics,9,147.36,1326.2400000000002,South
+2531,"Feb 28, 2026",Alice Johnson,Sports,3,396.46,1189.3799999999999,North
+2682,03/20/2026,David Wilson,,9,181.16,1630.44,North
+3782,2026-03-30,Jack Sparrow,Electronics,8,453.03,3624.24,West
+2956,2026-01-26,Grace Lee,Toys,10,322.46,3224.6,South
+2080,"Jan 11, 2026",Ivy League,Apparel,7,460.78,3225.46,North
+3080,2026-02-27,Bob Smith,Toys,2,328.7,657.4,North
+2974,02/05/2026,Ivy League,Home & Garden,2,369.49,738.98,west
+1011,2026-01-07,Eve Online,Apparel,9,74.83,673.47,South
+3655,2026-03-30,Charlie Brown,Sports,1,56.51,56.51,south
+3279,2026-01-15,Alice Johnson,,2,999999,1999998.0,West
+3880,"Jan 06, 2026",Alice Johnson,Toys,5,381.65,1908.25,South
+1878,01/19/2026,Ivy League,Apparel,5,302.9,1514.5,East
+1702,02/28/2026,Charlie Brown,Home & Garden,7,284.64,1992.48,South
+1262,2026-02-25,Charlie Brown,Home & Garden,-1,455.94,-455.94,west
+3994,"Feb 04, 2026",Bob Smith,Sports,4,237.02,948.08,West
+1590,2026-02-04,Charlie Brown,Apparel,8,489.46,3915.68,East
+1282,2026-03-27,David Wilson,,8,316.98,2535.84,East
+2370,03/30/2026,Eve Online,Electronics,4,399.75,1599.0,East
+1473,2026-03-20,Alice Johnson,,6,468.76,2812.56,West
+1641,2026-01-12,Charlie Brown,Toys,9,57.46,517.14,north
+2060,2026-02-26,jack sparrow,Toys,5,465.85,2329.25,West
+2419,2026-01-21,,Home & Garden,5,165.71,828.5500000000001,North
+4089,2026-02-16,,Sports,8,397.19,3177.52,West
+2248,02/18/2026,Charlie Brown,sport,1,139.86,139.86,East
+1432,2026-01-10,Eve Online,sport,9,413.06,3717.54,south
+1297,02/24/2026,,Home & Garden,10,140.25,1402.5,North
+1303,2026-03-16,Grace Lee,Apparel,4,376.36,1505.44,north
+2758,02/25/2026,grace lee,Apparel,9,259.9,2339.1,South
+3677,2026-03-14,Frank Miller,Home & Garden,5,414.16,2070.8,North
+3539,2026-01-14,null,Toys,5,83.44,417.2,north
+3881,"Feb 03, 2026",Ivy League,sport,2,283.11,566.22,South
+3306,2026-02-10,Ivy League,Apparel,7,153.16,1072.12,East
+1655,2026-01-20,Grace Lee,Electronics,1,199.69,199.69,West
+2785,2026-01-23,Ivy League,Toys,4,270.12,1080.48,South
+2584,2026-03-13,Bob Smith,Apparel,7,118.91,832.37,north
+1482,2026-02-04,,Apparel,4,77.46,309.84,South
+4008,"Feb 19, 2026",Bob Smith,Toys,9,317.32,2855.88,South
+1754,03/30/2026,David Wilson,Home & Garden,1,59.71,59.71,West
+1240,02/26/2026,Alice Johnson,Home & Garden,3,29.57,88.71000000000001,West
+1783,2026-02-24,Jack Sparrow,Apparel,1,304.81,304.81,West
+2703,2026-02-05,Jack Sparrow,Apparel,4,176.05,704.2,north
+2790,2026-03-30,Grace Lee,Toys,8,295.75,2366.0,South
+3147,"Jan 20, 2026",Eve Online,Electronics,7,230.07,1610.49,West
+3082,2026-01-15,Ivy League,Home & Garden,7,312.95,2190.65,East
+2149,"Mar 09, 2026",Charlie Brown,Sports,2,379.65,759.3,North
+1257,02/10/2026,bob smith,,8,113.24,905.92,West
+3986,01/14/2026,frank miller,Apparel,4,393.35,1573.4,East
+1893,2026-03-24,Jack Sparrow,Home & Garden,8,999999,7999992.0,East
+1447,03/09/2026,Henry Ford,Sports,4,86.59,346.36,South
+3550,"Jan 24, 2026",Jack Sparrow,Sports,1,145.56,145.56,North
+2165,2026-02-26,David Wilson,Toys,7,139.26,974.8199999999999,E
+2090,2026-02-02,Bob Smith,Apparel,8,152.49,1219.92,West
+3738,2026-02-03,Frank Miller,Apparel,-1,999999,-999999.0,East
+1213,01/30/2026,Ivy League,Sports,2,240.68,481.36,East
+2129,01/19/2026,Jack Sparrow,Apparel,1,158.13,158.13,East
+3033,"Mar 06, 2026",Ivy League,Electronics,9,99.21,892.89,North
+4084,2026-01-13,Frank Miller,sport,3,434.51,1303.53,East
+2684,2026-02-17,Jack Sparrow,Sports,6,343.15,2058.8999999999996,East
+1098,01/23/2026,Frank Miller,Home & Garden,10,25.87,258.7,west
+3214,2026-01-27,Henry Ford,Toys,9,282.51,2542.59,West
+2915,03/22/2026,Jack Sparrow,Electronics,1,407.26,407.26,West
+2414,"Jan 10, 2026",,Home & Garden,7,144.55,1011.8500000000001,West
+2881,2026-03-22,Frank Miller,Apparel,10,288.41,2884.1000000000004,East
+2074,2026-01-02,Alice Johnson,Electronics,4,415.08,1660.32,West
+1333,2026-01-05,Eve Online,Electronics,-1,167.23,-167.23,East
+2668,2026-03-19,Eve Online,Toys,2,420.87,841.74,North
+1936,2026-01-16,Alice Johnson,Apparel,4,212.57,850.28,east
+2883,2026-03-02,Charlie Brown,Apparel,9,213.85,1924.6499999999999,W
+2781,2026-01-12,Frank Miller,Electronics,10,283.07,2830.7,West
+2865,"Feb 19, 2026",Henry Ford,Apparel,5,224.44,1122.2,South
+2831,2026-03-12,David Wilson,sport,-1,nan,,South
+2480,2026-03-30,Bob Smith,Toys,7,243.45,1704.1499999999999,South
+2801,"Feb 11, 2026",david wilson,electrncs,4,214.99,859.96,North
+2910,01/07/2026,Henry Ford,Electronics,2,466.86,933.72,East
+1585,03/17/2026,Alice Johnson,sport,3,275.37,826.11,East
+2928,2026-01-03,bob smith,Toys,10,413.89,4138.9,E
+3137,2026-03-14,bob smith,Home & Garden,1,15.84,15.84,North
+2371,2026-01-06,Henry Ford,sport,2,253.2,506.4,South
+1247,01/14/2026,Ivy League,Home & Garden,5,nan,,South
+3464,"Feb 04, 2026",Grace Lee,Home & Garden,1,41.19,41.19,North
+1923,"Mar 30, 2026",Bob Smith,Electronics,3,177.63,532.89,South
+1280,2026-01-23,Eve Online,Home & Garden,5,444.97,2224.8500000000004,West
+3141,2026-02-28,Charlie Brown,Sports,9,331.05,2979.4500000000003,North
+2807,2026-01-30,Eve Online,electrncs,8,497.58,3980.64,East
+3089,2026-01-27,Frank Miller,Home & Garden,7,375.02,2625.14,North
+2192,2026-03-14,Alice Johnson,Electronics,3,289.31,867.9300000000001,West
+1046,2026-02-12,Eve Online,Apparel,9,274.59,2471.31,E
+4014,2026-02-16,Ivy League,Home & Garden,4,368.87,1475.48,North
+2981,2026-02-24,Ivy League,,6,nan,,West
+1124,03/26/2026,Ivy League,Apparel,2,459.45,918.9,East
+2247,"Mar 03, 2026",Charlie Brown,Home & Garden,1,297.82,297.82,West
+2315,2026-03-20,David Wilson,Toys,4,104.45,417.8,S
+2766,02/25/2026,Bob Smith,Electronics,6,425.03,2550.18,South
+1840,2026-01-25,Henry Ford,Electronics,9,441.56,3974.04,East
+3552,2026-01-02,ivy league,Toys,3,425.89,1277.67,N
+2938,2026-01-09,Ivy League,Toys,8,143.99,1151.92,South
+3254,2026-01-21,Bob Smith,Sports,9,98.56,887.04,East
+2174,01/16/2026,Jack Sparrow,Home & Garden,7,175.79,1230.53,West
+3575,01/31/2026,Frank Miller,Sports,6,335.35,2012.1000000000001,East
+2400,"Jan 15, 2026",Alice Johnson,Apparel,6,432.39,2594.34,east
+1598,"Mar 18, 2026",Grace Lee,Home & Garden,8,472.23,3777.84,north
+1075,2026-01-27,Grace Lee,Apparel,7,143.85,1006.9499999999999,West
+1315,2026-02-04,Henry Ford,Sports,6,100.15,600.9000000000001,West
+2429,2026-01-07,Bob Smith,Home & Garden,10,38.46,384.6,West
+2657,2026-01-28,Jack Sparrow,,2,379.3,758.6,West
+3248,01/05/2026,Bob Smith,Electronics,7,247.91,1735.37,South
+2570,2026-01-30,Frank Miller,Home & Garden,8,352.28,2818.24,South
+1778,2026-01-14,charlie brown,Sports,3,326.58,979.74,West
+1170,01/03/2026,Eve Online,Sports,7,154.82,1083.74,South
+2069,2026-01-17,Frank Miller,Apparel,5,228.6,1143.0,North
+1149,2026-02-08,Jack Sparrow,Sports,9,23.19,208.71,South
+3438,2026-02-28,Bob Smith,Sports,8,nan,,West
+3138,2026-03-27,grace lee,Home & Garden,8,43.46,347.68,South
+2726,"Mar 24, 2026",Charlie Brown,Electronics,6,46.07,276.42,South
+1290,2026-02-20,Henry Ford,Home & Garden,6,444.88,2669.2799999999997,South
+1453,"Mar 06, 2026",Charlie Brown,Toys,9,486.6,4379.400000000001,North
+1503,2026-03-26,Ivy League,Home & Garden,4,455.28,1821.12,North
+2171,2026-02-09,Charlie Brown,Electronics,4,161.91,647.64,South
+2284,2026-03-15,Charlie Brown,Home & Garden,9,136.6,1229.3999999999999,North
+2630,2026-02-27,David Wilson,Apparel,5,440.31,2201.55,West
+2930,2026-02-26,Jack Sparrow,Electronics,4,268.59,1074.36,North
+1808,2026-01-25,Grace Lee,Electronics,3,334.85,1004.5500000000001,West
+2119,2026-02-24,Bob Smith,Electronics,4,272.41,1089.64,West
+3275,2026-01-09,Frank Miller,Apparel,6,77.46,464.76,West
+4071,"Jan 19, 2026",Alice Johnson,Electronics,2,426.4,852.8,South
+2360,2026-02-23,Frank Miller,Toys,8,131.9,1055.2,West
+3189,"Feb 16, 2026",Frank Miller,sport,3,122.63,367.89,West
+3934,2026-02-11,Bob Smith,,5,450.42,2252.1,south
+1810,2026-02-16,David Wilson,Electronics,3,50.97,152.91,West
+1834,2026-03-14,Jack Sparrow,Sports,6,210.77,1264.6200000000001,North
+3861,2026-01-11,,Toys,9,218.17,1963.53,West
+1375,03/26/2026,charlie brown,Home & Garden,1,431.59,431.59,West
+1623,01/31/2026,Charlie Brown,Toys,3,117.2,351.6,North
+2272,2026-01-03,Eve Online,Toys,1,253.9,253.9,East
+2329,2026-03-11,Bob Smith,electrncs,10,nan,,North
+3045,"Jan 09, 2026",Frank Miller,Home & Garden,7,383.79,2686.53,North
+4104,2026-02-02,David Wilson,Home & Garden,1,359.67,359.67,West
+1918,2026-03-21,Grace Lee,Electronics,1,479.73,479.73,West
+2027,"Mar 10, 2026",Grace Lee,Apparel,1,66.43,66.43,South
+3029,2026-03-20,Alice Johnson,Toys,5,261.13,1305.65,South
+2513,2026-03-20,Grace Lee,Apparel,3,221.23,663.6899999999999,East
+1349,2026-01-28,Eve Online,Electronics,10,95.56,955.6,North
+3725,01/09/2026,David Wilson,Toys,8,399.59,3196.72,East
+1662,03/17/2026,Alice Johnson,Electronics,5,430.67,2153.35,West
+1172,2026-02-19,Ivy League,Apparel,7,50.39,352.73,West
+2057,2026-01-10,Alice Johnson,Sports,5,377.73,1888.65,East
+1571,2026-01-10,Henry Ford,Sports,4,289.13,1156.52,South
+1422,2026-01-01,Eve Online,Home & Garden,2,87.33,174.66,North
+2282,03/11/2026,Ivy League,Apparel,1,109.29,109.29,North
+1881,2026-02-23,Eve Online,Toys,4,140.19,560.76,West
+2765,2026-01-04,grace lee,Apparel,5,396.11,1980.5500000000002,north
+1797,2026-01-31,Grace Lee,Home & Garden,2,100.44,200.88,West
+3623,2026-03-13,,Toys,5,499.48,2497.4,South
+2220,03/10/2026,Jack Sparrow,Apparel,5,151.8,759.0,South
+1102,2026-02-25,Frank Miller,Electronics,8,343.25,2746.0,West
+2912,2026-03-16,Charlie Brown,Sports,8,485.54,3884.32,west
+3979,2026-01-05,Jack Sparrow,Sports,1,297.89,297.89,south
+2816,"Mar 11, 2026",Jack Sparrow,Electronics,8,126.23,1009.84,North
+2906,2026-03-11,David Wilson,Sports,5,455.63,2278.15,West
+4050,2026-03-03,Alice Johnson,Home & Garden,7,269.8,1888.6000000000001,South
+3534,"Mar 10, 2026",Henry Ford,Apparel,-1,34.35,-34.35,West
+2940,2026-01-11,bob smith,Home & Garden,1,nan,,West
+1791,2026-02-08,Grace Lee,Home & Garden,5,221.34,1106.7,east
+1135,02/15/2026,Frank Miller,Sports,6,212.83,1276.98,East
+2335,2026-01-17,David Wilson,Apparel,5,388.03,1940.1499999999999,East
+4058,2026-03-08,Bob Smith,Toys,-1,191.49,-191.49,South
+1236,03/06/2026,,Home & Garden,1,266.14,266.14,West
+3147,"Jan 20, 2026",Eve Online,Electronics,7,230.07,1610.49,West
+3732,"Feb 21, 2026",Alice Johnson,Toys,8,98.25,786.0,east
+2144,2026-03-30,Bob Smith,Sports,10,179.47,1794.7,west
+2411,2026-03-12,Frank Miller,Apparel,8,376.32,3010.56,east
+1807,2026-03-02,grace lee,Toys,4,470.73,1882.92,East
+1462,02/16/2026,Jack Sparrow,Sports,9,321.87,2896.83,south
+1879,2026-02-23,Henry Ford,Toys,2,365.05,730.1,South
+3618,03/04/2026,Bob Smith,sport,2,215.87,431.74,West
+1825,2026-01-17,David Wilson,Home & Garden,8,498.12,3984.96,East
+1799,2026-01-18,Frank Miller,Electronics,10,193.34,1933.4,South
+1354,2026-01-03,Alice Johnson,Toys,10,322.66,3226.6000000000004,South
+2073,2026-01-09,Grace Lee,Sports,5,326.08,1630.3999999999999,South
+2992,2026-02-03,Henry Ford,Toys,4,474.96,1899.84,East
+1144,2026-01-19,Grace Lee,electrncs,-1,359.42,-359.42,East
+1380,2026-03-08,Charlie Brown,Apparel,7,227.49,1592.43,East
+4032,2026-03-10,Ivy League,Electronics,2,999999,1999998.0,North
+1431,2026-01-04,Charlie Brown,Apparel,2,497.65,995.3,West
+1121,2026-01-18,Grace Lee,Apparel,2,206.41,412.82,east
+3915,2026-03-05,jack sparrow,Toys,3,182.25,546.75,W
+1418,2026-02-22,David Wilson,Home & Garden,6,242.86,1457.16,south
+3922,2026-03-24,Eve Online,Home & Garden,1,39.62,39.62,East
+2886,2026-03-15,Grace Lee,Apparel,5,487.16,2435.8,north
+2820,"Jan 31, 2026",David Wilson,Home & Garden,8,422.09,3376.72,North
+2646,2026-02-05,Alice Johnson,,4,29.11,116.44,east
+3212,2026-01-19,Bob Smith,Toys,3,15.33,45.99,south
+1555,"Feb 14, 2026",Henry Ford,,1,311.61,311.61,East
+2311,2026-02-23,frank miller,Sports,5,315.48,1577.4,West
+2745,"Jan 25, 2026",Bob Smith,Toys,2,173.26,346.52,West
+2330,2026-01-05,,Toys,8,248.07,1984.56,South
+1525,2026-01-01,Alice Johnson,Electronics,9,397.98,3581.82,South
+1784,02/10/2026,Alice Johnson,Home & Garden,8,nan,,West
+1145,2026-01-27,Bob Smith,Sports,-1,282.92,-282.92,West
+1753,02/24/2026,David Wilson,Toys,5,62.35,311.75,West
+3284,02/11/2026,Grace Lee,Sports,5,492.37,2461.85,East
+1709,2026-03-03,Bob Smith,Sports,4,376.23,1504.92,East
+2280,2026-03-25,Charlie Brown,Electronics,10,402.67,4026.7000000000003,east
+2558,01/21/2026,,electrncs,3,444.35,1333.0500000000002,West
+2215,2026-03-18,Jack Sparrow,sport,6,93.65,561.9000000000001,West
+3547,2026-03-10,Jack Sparrow,Apparel,9,431.23,3881.07,East
+3316,2026-02-26,Alice Johnson,Sports,6,395.21,2371.2599999999998,North
+2509,2026-02-07,Henry Ford,Apparel,6,130.58,783.48,South
+1981,2026-01-10,Charlie Brown,Sports,10,175.06,1750.6,East
+2976,2026-01-19,null,Home & Garden,9,30.07,270.63,East
+2486,2026-03-21,grace lee,Sports,1,395.85,395.85,East
+3611,2026-02-02,henry ford,Sports,6,109.88,659.28,North
+2015,2026-01-09,Grace Lee,Home & Garden,3,109.94,329.82,West
+1414,2026-03-04,Jack Sparrow,Sports,4,65.64,262.56,West
+1268,2026-03-10,Bob Smith,Toys,9,458.35,4125.150000000001,East
+1654,"Jan 08, 2026",Henry Ford,Sports,1,60.99,60.99,East
+2631,2026-03-26,Henry Ford,Home & Garden,5,302.42,1512.1000000000001,North
+2825,2026-03-18,Eve Online,Apparel,2,nan,,West
+3843,"Mar 22, 2026",Jack Sparrow,Electronics,1,213.88,213.88,S
+1773,01/12/2026,Ivy League,Home & Garden,3,135.09,405.27,East
+2905,2026-01-17,Alice Johnson,Electronics,2,327.7,655.4,West
+1589,2026-01-15,Henry Ford,electrncs,3,385.5,1156.5,North
+3344,2026-02-16,grace lee,Electronics,7,405.38,2837.66,East
+2321,2026-01-10,Bob Smith,Home & Garden,1,263.54,263.54,South
+3066,2026-01-17,Jack Sparrow,Home & Garden,5,245.23,1226.1499999999999,West
+4016,2026-01-10,ivy league,Apparel,4,130.39,521.56,West
+3212,2026-01-19,Bob Smith,Toys,3,15.33,45.99,south
+2941,2026-01-30,Alice Johnson,sport,7,137.18,960.26,West
+1701,2026-01-14,Henry Ford,Apparel,6,158.25,949.5,West
+4001,2026-01-29,Charlie Brown,Apparel,1,430.87,430.87,East
+1610,2026-02-03,Jack Sparrow,Toys,3,265.66,796.98,North
+2868,2026-01-03,Charlie Brown,Home & Garden,3,172.22,516.66,North
+3208,2026-02-28,Frank Miller,Electronics,4,258.53,1034.12,east
+3536,2026-01-12,Ivy League,Electronics,1,190.86,190.86,West
+2617,2026-01-21,bob smith,Apparel,6,31.95,191.7,West
+2416,2026-01-20,grace lee,Toys,1,261.15,261.15,w
+1384,2026-03-13,Ivy League,Home & Garden,8,449.03,3592.24,East
+1110,2026-01-20,Grace Lee,Toys,1,29.07,29.07,North
+3398,2026-01-02,ivy league,Toys,8,301.32,2410.56,West
+3553,"Jan 12, 2026",Ivy League,Home & Garden,6,156.4,938.4000000000001,West
+2243,03/17/2026,Alice Johnson,Sports,4,299.42,1197.68,East
+3117,2026-02-25,Grace Lee,Toys,5,238.89,1194.4499999999998,South
+1542,2026-01-18,Henry Ford,Home & Garden,1,73.12,73.12,north
+3687,2026-01-15,charlie brown,Electronics,3,319.85,959.5500000000001,West
+1697,"Mar 24, 2026",charlie brown,Toys,1,165.67,165.67,West
+3848,"Feb 04, 2026",Henry Ford,Home & Garden,6,471.82,2830.92,South
+3578,"Feb 10, 2026",Bob Smith,electrncs,6,206.71,1240.26,South
+2323,2026-01-05,Grace Lee,Toys,4,441.51,1766.04,south
+2882,2026-01-30,Bob Smith,Toys,2,109.93,219.86,North
+4053,03/12/2026,Frank Miller,Toys,4,165.9,663.6,West
+1959,2026-03-04,Eve Online,Apparel,3,20.15,60.449999999999996,East
+3267,2026-02-06,null,Sports,2,10.91,21.82,East
+2354,2026-03-24,Charlie Brown,Toys,10,100.09,1000.9000000000001,east
+2795,2026-03-22,Henry Ford,Toys,6,43.05,258.29999999999995,East
+1107,2026-02-10,Charlie Brown,Home & Garden,4,383.93,1535.72,east
+1029,"Mar 15, 2026",Jack Sparrow,Toys,9,228.5,2056.5,West
+3699,2026-01-31,null,Home & Garden,1,290.4,290.4,North
+2798,2026-03-25,Bob Smith,Electronics,9,999999,8999991.0,West
+1751,02/27/2026,Eve Online,Sports,8,nan,,East
+1584,2026-01-22,ivy league,Toys,8,243.93,1951.44,North
+3116,"Mar 01, 2026",Eve Online,Toys,4,323.15,1292.6,North
+3335,2026-01-19,David Wilson,Electronics,4,233.31,933.24,E
+3733,2026-03-03,Ivy League,Home & Garden,1,417.96,417.96,West
+1548,2026-02-21,,Home & Garden,10,58.54,585.4,East
+1310,2026-03-10,frank miller,Apparel,3,nan,,North
+1004,2026-01-16,Eve Online,,6,423.0,2538.0,South
+2169,2026-02-04,Jack Sparrow,Apparel,6,295.35,1772.1000000000001,South
+3095,03/24/2026,Alice Johnson,Home & Garden,6,154.13,924.78,North
+1202,2026-03-21,Jack Sparrow,Home & Garden,2,52.64,105.28,E
+1502,02/03/2026,Eve Online,Apparel,7,132.08,924.5600000000001,South
+2008,2026-02-16,Frank Miller,Sports,9,268.12,2413.08,South
+3940,2026-03-14,Eve Online,Sports,8,434.77,3478.16,West
+2653,2026-01-05,Ivy League,electrncs,9,205.72,1851.48,South
+3496,2026-03-03,null,Home & Garden,7,247.33,1731.3100000000002,East
+3452,03/26/2026,Henry Ford,Electronics,-1,66.63,-66.63,North
+4018,2026-02-04,null,Home & Garden,6,495.9,2975.3999999999996,South
+3752,02/16/2026,David Wilson,Toys,2,200.13,400.26,East
+2322,"Jan 15, 2026",Ivy League,Toys,-1,317.86,-317.86,South
+2440,2026-03-06,Henry Ford,Sports,9,202.82,1825.3799999999999,North
+1090,2026-01-14,null,Sports,8,311.52,2492.16,West
+3219,2026-01-19,Frank Miller,Apparel,3,353.01,1059.03,North
+2664,"Mar 28, 2026",Charlie Brown,Apparel,6,382.7,2296.2,West
+3087,2026-02-21,Grace Lee,Apparel,5,35.39,176.95,W
+1624,2026-03-26,bob smith,Sports,2,375.06,750.12,West
+1069,2026-02-01,Bob Smith,sport,10,320.21,3202.1,East
+1889,"Jan 22, 2026",Ivy League,Toys,1,489.79,489.79,south
+3712,2026-02-23,Ivy League,Electronics,6,999999,5999994.0,South
+1983,2026-01-08,jack sparrow,Home & Garden,1,473.22,473.22,North
+1788,2026-01-19,ivy league,Toys,9,273.74,2463.66,East
+2048,"Mar 21, 2026",Ivy League,Apparel,5,272.2,1361.0,East
+2741,2026-02-03,David Wilson,Electronics,4,217.32,869.28,South
+1947,2026-01-08,Bob Smith,Apparel,3,140.41,421.23,South
+1877,2026-01-09,Frank Miller,Toys,5,318.27,1591.35,North
+2832,2026-01-09,Grace Lee,Electronics,9,71.7,645.3000000000001,North
+2166,02/16/2026,null,Toys,2,132.1,264.2,East
+1293,02/17/2026,Ivy League,Home & Garden,4,287.68,1150.72,West
+4012,2026-03-07,Eve Online,Toys,7,444.34,3110.3799999999997,north
+1445,2026-02-23,Grace Lee,Apparel,8,315.12,2520.96,North
+2496,2026-02-10,david wilson,Apparel,5,298.0,1490.0,North
+3563,2026-02-06,Eve Online,Apparel,8,nan,,North
+1984,"Jan 18, 2026",Ivy League,Sports,7,317.22,2220.54,West
+1148,2026-02-27,Frank Miller,Toys,8,163.95,1311.6,South
+1669,"Jan 08, 2026",David Wilson,Toys,9,369.19,3322.71,West
+1128,2026-03-23,Alice Johnson,Home & Garden,9,217.82,1960.3799999999999,West
+1367,2026-01-10,Ivy League,Toys,8,387.46,3099.68,South
+3749,01/11/2026,Ivy League,Electronics,10,270.09,2700.8999999999996,North
+3049,2026-01-27,eve online,,6,372.22,2233.32,East
+3747,"Mar 19, 2026",Grace Lee,Sports,1,276.6,276.6,South
+3938,2026-02-09,Bob Smith,Sports,2,204.05,408.1,West
+1851,02/25/2026,Eve Online,sport,6,237.25,1423.5,E
+3758,2026-02-18,Jack Sparrow,,7,268.85,1881.9500000000003,South
+2685,2026-02-09,Frank Miller,Sports,8,499.93,3999.44,West
+3639,2026-03-10,Bob Smith,electrncs,7,328.95,2302.65,South
+3419,2026-02-01,Ivy League,Toys,1,317.81,317.81,North
+2719,"Feb 10, 2026",Jack Sparrow,Toys,9,407.44,3666.96,South
+2186,2026-01-07,Frank Miller,Sports,8,136.12,1088.96,West
+3793,2026-01-31,bob smith,Apparel,1,431.18,431.18,North
+3449,03/18/2026,Charlie Brown,Sports,3,482.39,1447.17,West
+3255,2026-01-09,Frank Miller,Toys,10,nan,,North
+2028,01/14/2026,Ivy League,Apparel,-1,463.49,-463.49,South
+1151,2026-03-20,Bob Smith,Electronics,6,91.51,549.0600000000001,South
+2033,2026-02-11,Jack Sparrow,electrncs,4,nan,,West
+1915,2026-03-19,Frank Miller,Electronics,8,388.07,3104.56,North
+2536,02/05/2026,Grace Lee,Home & Garden,7,nan,,West
+2980,"Jan 04, 2026",Grace Lee,Apparel,5,276.11,1380.5500000000002,North
+3063,2026-01-24,Jack Sparrow,Toys,9,160.38,1443.42,East
+1509,2026-02-09,alice johnson,Apparel,8,117.85,942.8,South
+2666,01/06/2026,Grace Lee,Sports,2,381.71,763.42,North
+3133,"Jan 13, 2026",Eve Online,Electronics,4,303.85,1215.4,South
+2651,2026-03-10,Alice Johnson,electrncs,10,122.89,1228.9,East
+1748,2026-02-19,Eve Online,Home & Garden,9,132.02,1188.18,East
+4000,2026-02-18,null,Toys,5,347.43,1737.15,North
+3053,2026-02-06,,Apparel,10,227.78,2277.8,West
+2660,02/09/2026,Ivy League,Apparel,7,347.5,2432.5,East
+2412,02/25/2026,Grace Lee,Sports,1,429.59,429.59,south
+3154,2026-02-09,David Wilson,Sports,7,368.82,2581.74,East
+2990,2026-02-13,Charlie Brown,Apparel,1,68.09,68.09,West
+2747,2026-01-24,Alice Johnson,Electronics,7,470.38,3292.66,West
+1899,2026-02-09,Jack Sparrow,Apparel,10,170.01,1700.1,East
+3427,2026-02-22,Jack Sparrow,Electronics,9,57.01,513.09,South
+1471,2026-02-03,Henry Ford,,6,177.4,1064.4,S
+1967,"Jan 01, 2026",david wilson,Apparel,10,398.12,3981.2,East
+1459,2026-02-18,Henry Ford,Apparel,3,80.73,242.19,West
+2421,03/26/2026,Alice Johnson,sport,6,456.56,2739.36,N
+1608,2026-03-26,Henry Ford,Toys,2,79.5,159.0,North
+1815,2026-03-27,Charlie Brown,,7,499.58,3497.06,South
+4062,"Jan 14, 2026",jack sparrow,Home & Garden,2,221.99,443.98,West
+1896,2026-03-14,,Sports,7,129.8,908.6000000000001,East
+1795,2026-02-09,Ivy League,Toys,1,485.74,485.74,east
+1251,2026-03-13,Eve Online,Home & Garden,6,440.16,2640.96,South
+2209,2026-02-16,Ivy League,Toys,10,301.55,3015.5,South
+3168,2026-03-01,David Wilson,sport,9,224.31,2018.79,East
+3757,2026-02-20,Jack Sparrow,Sports,8,81.04,648.32,East
+2128,01/23/2026,Charlie Brown,Electronics,6,187.22,1123.32,West
+3331,2026-03-07,Frank Miller,Apparel,4,25.53,102.12,East
+3803,2026-01-22,Frank Miller,Apparel,9,191.61,1724.4900000000002,South
+1057,2026-03-30,,Apparel,8,135.11,1080.88,East
+1176,2026-03-25,Alice Johnson,,7,460.91,3226.3700000000003,East
+2426,2026-01-31,Ivy League,Toys,7,464.65,3252.5499999999997,North
+1292,02/22/2026,Charlie Brown,Apparel,6,491.02,2946.12,South
+2142,2026-03-09,charlie brown,Apparel,1,464.51,464.51,north
+3634,2026-02-13,Frank Miller,Apparel,4,370.69,1482.76,West
+2446,02/07/2026,Charlie Brown,electrncs,7,194.78,1363.46,South
+2170,01/26/2026,Ivy League,Home & Garden,5,350.92,1754.6000000000001,S
+3051,2026-01-19,alice johnson,Electronics,2,208.75,417.5,East
+2285,2026-02-12,Frank Miller,Toys,2,21.09,42.18,S
+2926,2026-02-05,Ivy League,Sports,10,337.67,3376.7000000000003,West
+3304,2026-03-29,David Wilson,,1,35.07,35.07,East
+3976,"Jan 31, 2026",,Home & Garden,5,26.17,130.85000000000002,West
+2086,01/01/2026,Ivy League,Home & Garden,7,310.92,2176.44,N
+2138,"Jan 31, 2026",David Wilson,Electronics,10,212.2,2122.0,W
+2172,2026-03-05,Ivy League,Electronics,9,397.82,3580.38,North
+3948,"Feb 09, 2026",Ivy League,Toys,10,170.59,1705.9,East
+2958,2026-01-05,Eve Online,Apparel,9,490.4,4413.599999999999,South
+3900,2026-01-21,David Wilson,electrncs,1,190.43,190.43,South
+3229,"Jan 05, 2026",bob smith,Home & Garden,1,218.63,218.63,West
+2256,02/03/2026,Frank Miller,Toys,2,197.31,394.62,East
+3406,2026-01-02,Frank Miller,Electronics,4,196.09,784.36,West
+3447,2026-03-15,Alice Johnson,Sports,10,447.89,4478.9,North
+3982,"Feb 25, 2026",David Wilson,Home & Garden,1,283.99,283.99,South
+3508,2026-02-14,Grace Lee,Electronics,10,69.04,690.4000000000001,North
+1613,2026-01-11,Grace Lee,Sports,6,449.97,2699.82,East
+2977,2026-03-19,null,,8,nan,,West
+4105,01/30/2026,Ivy League,Sports,9,425.2,3826.7999999999997,North
+3108,2026-01-12,,Apparel,5,366.68,1833.4,West
+1423,2026-03-13,Charlie Brown,Toys,5,107.35,536.75,East
+1732,2026-01-28,Frank Miller,Electronics,9,272.46,2452.14,East
+1505,2026-02-23,null,sport,5,422.37,2111.85,West
+3351,"Feb 27, 2026",henry ford,Home & Garden,10,108.37,1083.7,North
+1272,2026-03-13,Eve Online,Sports,-1,419.12,-419.12,south
+3633,"Feb 09, 2026",frank miller,Electronics,2,191.35,382.7,North
+3388,2026-03-03,Frank Miller,Apparel,4,499.43,1997.72,West
+2902,2026-03-11,Bob Smith,Apparel,-1,276.36,-276.36,East
+3263,2026-03-10,Jack Sparrow,Apparel,9,421.36,3792.2400000000002,East
+2065,02/19/2026,Alice Johnson,Apparel,4,429.95,1719.8,South
+2897,2026-01-11,Eve Online,Home & Garden,6,225.31,1351.8600000000001,North
+1106,"Jan 31, 2026",Frank Miller,Home & Garden,3,382.73,1148.19,West
+3661,2026-02-24,Charlie Brown,Home & Garden,-1,326.04,-326.04,East
+3829,2026-01-27,,Electronics,6,191.53,1149.18,N
+2662,2026-02-18,Grace Lee,Home & Garden,9,117.22,1054.98,East
+2490,2026-03-22,Grace Lee,Home & Garden,-1,478.69,-478.69,north
+1952,2026-03-16,alice johnson,electrncs,2,168.02,336.04,North
+3931,"Mar 23, 2026",David Wilson,Sports,6,368.91,2213.46,North
+3643,01/08/2026,Bob Smith,,5,124.14,620.7,North
+3136,2026-01-18,David Wilson,Home & Garden,4,456.22,1824.88,East
+3251,2026-02-20,,Apparel,3,194.49,583.47,North
+2814,"Mar 27, 2026",Jack Sparrow,Sports,2,320.37,640.74,West
+2512,2026-02-17,David Wilson,Apparel,6,289.36,1736.16,west
+1738,02/11/2026,Bob Smith,Sports,10,379.25,3792.5,East
+3617,2026-03-12,Bob Smith,,8,384.71,3077.68,West
+2024,2026-02-21,Alice Johnson,electrncs,1,146.28,146.28,South
+3104,2026-02-05,Henry Ford,Toys,3,33.19,99.57,East
+1017,"Jan 13, 2026",Bob Smith,Sports,5,87.3,436.5,E
+1416,"Mar 05, 2026",Grace Lee,Sports,2,289.78,579.56,South
+2557,2026-01-02,Ivy League,Apparel,8,144.87,1158.96,North
+2761,2026-01-06,Charlie Brown,sport,3,119.98,359.94,North
+2615,02/05/2026,Charlie Brown,Home & Garden,9,96.53,868.77,South
+1564,03/03/2026,Bob Smith,Electronics,4,355.28,1421.12,South
+1478,2026-01-25,null,Home & Garden,2,23.66,47.32,North
+1713,2026-02-02,Bob Smith,Sports,5,89.75,448.75,East
+2203,2026-02-07,Grace Lee,Toys,3,309.7,929.0999999999999,West
+3822,2026-03-22,Alice Johnson,Home & Garden,5,nan,,West
+1142,03/11/2026,Bob Smith,Home & Garden,10,127.83,1278.3,South
+2554,"Jan 08, 2026",Eve Online,Electronics,2,447.05,894.1,west
+3963,2026-01-30,Bob Smith,Toys,10,477.53,4775.299999999999,west
+4065,01/13/2026,David Wilson,Sports,3,18.15,54.449999999999996,North
+3407,2026-03-26,Charlie Brown,sport,4,469.49,1877.96,South
+1605,2026-03-12,Frank Miller,Toys,7,123.18,862.26,South
+2194,2026-01-16,Ivy League,Sports,5,369.04,1845.2,North
+2764,2026-01-26,Charlie Brown,Home & Garden,4,364.85,1459.4,west
+3094,2026-01-07,Alice Johnson,Home & Garden,2,309.33,618.66,East
+2458,03/30/2026,Charlie Brown,Home & Garden,2,151.75,303.5,north
+1497,2026-03-09,Frank Miller,Toys,10,394.83,3948.2999999999997,North
+2384,"Jan 13, 2026",,,-1,194.2,-194.2,east
+3058,2026-03-05,Eve Online,Toys,9,42.95,386.55,North
+1870,"Jan 26, 2026",Frank Miller,Apparel,9,460.44,4143.96,West
+3814,"Feb 21, 2026",David Wilson,Toys,4,255.05,1020.2,North
+3669,01/02/2026,null,sport,4,285.39,1141.56,North
+1721,2026-03-03,Henry Ford,Toys,8,nan,,East
+2388,2026-01-05,Ivy League,Apparel,3,432.89,1298.67,North
+2025,"Jan 21, 2026",Jack Sparrow,electrncs,3,325.03,975.0899999999999,North
+2737,01/16/2026,Henry Ford,Sports,6,15.19,91.14,West
+2295,2026-02-27,Jack Sparrow,Apparel,6,187.52,1125.1200000000001,North
+2750,2026-03-10,,,7,466.17,3263.19,East
+2404,2026-02-18,grace lee,Apparel,-1,91.83,-91.83,East
+3893,2026-03-03,Grace Lee,Electronics,-1,216.07,-216.07,North
+2515,01/28/2026,Bob Smith,Electronics,7,316.48,2215.36,East
+3143,2026-01-17,Ivy League,Toys,7,433.22,3032.54,North
+3421,2026-01-12,bob smith,Electronics,6,318.55,1911.3000000000002,East
+1327,2026-02-15,Bob Smith,sport,7,32.29,226.03,West
+2302,2026-03-29,henry ford,Apparel,1,163.99,163.99,East
+1108,2026-02-04,Eve Online,Apparel,5,272.98,1364.9,West
+2081,2026-01-15,,electrncs,4,96.11,384.44,S
+3476,2026-01-12,Bob Smith,Apparel,10,78.38,783.8,East
+3961,2026-02-06,David Wilson,Home & Garden,8,317.83,2542.64,East
+3192,2026-01-21,,Apparel,8,346.65,2773.2,West
+3995,2026-02-15,Grace Lee,Toys,2,453.99,907.98,South
+1336,03/15/2026,Jack Sparrow,Sports,8,57.66,461.28,North
+1716,2026-01-17,Bob Smith,sport,4,223.91,895.64,south
+4011,2026-02-04,Frank Miller,Toys,8,236.88,1895.04,South
+2507,2026-03-30,Bob Smith,Apparel,7,484.91,3394.3700000000003,West
+2796,2026-02-14,Ivy League,Apparel,6,202.54,1215.24,South
+1638,2026-02-09,Ivy League,Electronics,2,380.37,760.74,West
+3271,2026-03-05,Grace Lee,Home & Garden,6,14.98,89.88,East
+3726,2026-02-06,Ivy League,Sports,1,381.52,381.52,east
+2644,03/28/2026,Alice Johnson,Electronics,9,41.87,376.83,South
+3925,02/20/2026,Ivy League,Electronics,7,252.8,1769.6000000000001,East
+1724,01/13/2026,Henry Ford,Apparel,6,486.21,2917.2599999999998,East
+1765,"Feb 12, 2026",,sport,-1,439.21,-439.21,north
+1286,2026-03-02,Jack Sparrow,Home & Garden,9,406.32,3656.88,East
+3000,"Mar 10, 2026",,Home & Garden,1,439.79,439.79,North
+1307,2026-03-21,Frank Miller,Sports,2,372.39,744.78,North
+2278,2026-01-11,Frank Miller,Apparel,10,371.74,3717.4,East
+3692,2026-03-17,Ivy League,Home & Garden,4,177.9,711.6,East
+1826,01/02/2026,Alice Johnson,Home & Garden,4,453.22,1812.88,West
+3055,03/11/2026,Eve Online,Electronics,6,nan,,West
+3300,2026-03-24,Charlie Brown,Apparel,9,276.52,2488.68,South
+1698,2026-03-02,null,Electronics,9,442.84,3985.56,East
+3610,03/19/2026,David Wilson,Sports,10,393.88,3938.8,North
+2738,2026-03-04,charlie brown,Apparel,4,422.6,1690.4,West
+2229,2026-01-16,null,Toys,2,99.29,198.58,North
+1005,2026-03-05,Henry Ford,Sports,3,130.85,392.54999999999995,East
+2885,2026-03-20,,Electronics,10,435.74,4357.4,North
+1071,01/09/2026,Bob Smith,Apparel,6,407.77,2446.62,North
+3431,"Feb 28, 2026",Grace Lee,Toys,6,135.91,815.46,East
+1711,2026-02-25,Grace Lee,Home & Garden,4,177.67,710.68,East
+1421,2026-03-11,Bob Smith,Sports,9,42.52,382.68,East
+2020,2026-01-12,Henry Ford,Apparel,3,406.04,1218.1200000000001,South
+3595,2026-01-06,Frank Miller,Electronics,1,314.64,314.64,West
+2649,2026-03-04,Jack Sparrow,Electronics,1,448.63,448.63,North
+3583,"Mar 14, 2026",Bob Smith,Apparel,4,337.78,1351.12,North
+1737,2026-02-22,Jack Sparrow,Toys,8,245.6,1964.8,North
+2973,2026-03-28,null,,10,221.75,2217.5,South
+3902,2026-01-27,Frank Miller,Home & Garden,3,344.19,1032.57,North
+3739,2026-01-08,Ivy League,Sports,2,171.96,343.92,South
+4064,03/01/2026,Frank Miller,Electronics,5,79.41,397.04999999999995,South
+1119,03/27/2026,alice johnson,Apparel,3,468.94,1406.82,West
+2632,2026-01-04,Alice Johnson,Toys,1,400.19,400.19,East
+2462,2026-02-26,Grace Lee,Sports,3,375.26,1125.78,East
+2210,2026-03-18,Alice Johnson,Electronics,4,32.5,130.0,North
+2683,2026-01-03,Grace Lee,Electronics,2,235.46,470.92,N
+2095,2026-02-10,Ivy League,Home & Garden,8,999999,7999992.0,north
+2155,2026-01-16,Bob Smith,Toys,2,76.62,153.24,West
+3340,03/09/2026,,Electronics,4,360.21,1440.84,East
+1269,2026-01-11,Ivy League,Home & Garden,2,403.44,806.88,East
+3785,03/17/2026,Ivy League,Sports,7,178.67,1250.6899999999998,West
+2016,2026-02-03,Frank Miller,Home & Garden,9,317.59,2858.31,East
+1978,2026-02-24,,Electronics,7,486.45,3405.15,West
+2252,2026-02-07,Charlie Brown,electrncs,5,164.94,824.7,North
+4034,2026-03-26,David Wilson,sport,3,145.74,437.22,East
+1876,01/30/2026,Jack Sparrow,Home & Garden,8,260.61,2084.88,East
+1487,2026-01-20,Eve Online,Electronics,3,195.67,587.01,North
+2550,2026-01-10,Henry Ford,Apparel,9,275.92,2483.28,South
+1223,"Jan 10, 2026",David Wilson,,5,237.5,1187.5,East
+1344,2026-03-27,Grace Lee,Sports,3,324.7,974.0999999999999,North
+3463,"Mar 05, 2026",Bob Smith,electrncs,8,114.48,915.84,South
+1911,2026-02-14,Charlie Brown,Electronics,1,297.96,297.96,north
+3175,2026-03-26,Charlie Brown,Toys,10,323.43,3234.3,North
+1047,"Feb 27, 2026",Eve Online,Toys,3,240.55,721.6500000000001,North
+4026,01/14/2026,Ivy League,Toys,5,195.66,978.3,West
+1760,2026-01-02,Frank Miller,Apparel,5,429.23,2146.15,South
+2350,2026-02-28,Eve Online,sport,4,nan,,east
+1443,2026-03-10,henry ford,Apparel,8,296.76,2374.08,north
+2821,2026-03-08,David Wilson,Home & Garden,1,251.05,251.05,North
+2061,2026-03-01,jack sparrow,Sports,8,497.4,3979.2,North
+1446,2026-03-08,Jack Sparrow,Apparel,5,364.27,1821.35,South
+3797,2026-03-21,Charlie Brown,Apparel,3,110.71,332.13,N
+1844,2026-03-10,Eve Online,Sports,6,478.49,2870.94,South
+1257,02/10/2026,bob smith,,8,113.24,905.92,West
+1980,2026-01-15,Frank Miller,Toys,7,333.85,2336.9500000000003,South
+3562,2026-02-20,David Wilson,Electronics,1,386.57,386.57,w
+2562,2026-03-05,Grace Lee,Sports,8,115.76,926.08,west
+2862,2026-02-07,Jack Sparrow,Toys,3,273.06,819.1800000000001,E
+3842,2026-01-21,jack sparrow,Toys,1,201.65,201.65,East
+2055,"Jan 04, 2026",charlie brown,Home & Garden,8,84.16,673.28,west
+1848,2026-02-01,Grace Lee,Electronics,8,21.52,172.16,east
+4005,2026-01-08,Alice Johnson,Toys,2,278.62,557.24,north
+1830,2026-02-01,David Wilson,Apparel,-1,306.67,-306.67,south
+2294,03/21/2026,Grace Lee,Electronics,8,130.92,1047.36,East
+3862,2026-01-07,Ivy League,Sports,6,143.95,863.6999999999999,East
+3392,2026-03-17,Bob Smith,Sports,7,259.56,1816.92,South
+4078,2026-03-20,David Wilson,Electronics,5,130.78,653.9,North
+1971,2026-02-28,Alice Johnson,Apparel,8,45.61,364.88,South
+2394,"Mar 09, 2026",Henry Ford,Toys,6,364.11,2184.66,North
+1529,2026-03-11,Ivy League,Toys,3,253.98,761.9399999999999,North
+2699,2026-02-25,Grace Lee,Toys,10,201.72,2017.2,South
+2112,2026-01-29,Frank Miller,Sports,-1,202.39,-202.39,north
+2471,02/07/2026,Eve Online,Home & Garden,4,459.41,1837.64,West
+1776,2026-02-21,Charlie Brown,electrncs,10,120.87,1208.7,South
+1225,02/16/2026,Charlie Brown,Electronics,1,490.97,490.97,South
+1183,2026-03-09,David Wilson,,2,358.47,716.94,South
+3428,2026-01-11,Grace Lee,Toys,7,94.39,660.73,West
+1105,2026-02-10,alice johnson,Apparel,5,246.64,1233.1999999999998,east
+4042,03/15/2026,,Sports,3,123.91,371.73,West
+2904,2026-02-04,Jack Sparrow,Apparel,10,171.36,1713.6000000000001,West
+1734,2026-02-01,,Toys,2,476.4,952.8,West
+3035,2026-02-18,Alice Johnson,Home & Garden,6,296.22,1777.3200000000002,East
+3185,2026-01-17,Eve Online,Apparel,4,151.75,607.0,North
+2168,02/12/2026,null,Electronics,10,119.49,1194.8999999999999,South
+2611,2026-01-10,Jack Sparrow,Electronics,7,431.44,3020.08,South
+3744,02/26/2026,Jack Sparrow,Toys,8,269.33,2154.64,s
+3326,2026-02-11,Henry Ford,Toys,8,164.4,1315.2,North
+1237,03/09/2026,David Wilson,Toys,6,408.87,2453.2200000000003,North
+3291,03/09/2026,david wilson,Toys,1,98.38,98.38,West
+1178,2026-02-01,Henry Ford,Electronics,4,152.88,611.52,East
+3775,2026-03-28,David Wilson,Home & Garden,4,327.34,1309.36,west
+1485,2026-01-01,David Wilson,Apparel,-1,999999,-999999.0,South
+3833,2026-02-22,Eve Online,Home & Garden,5,463.94,2319.7,South
+1452,"Feb 09, 2026",,Home & Garden,8,81.34,650.72,North
+3372,2026-01-23,Grace Lee,Toys,9,417.77,3759.93,West
+2851,2026-03-24,Alice Johnson,Sports,7,139.7,977.8999999999999,south
+3494,2026-02-16,null,Electronics,6,350.71,2104.2599999999998,South
+1010,2026-02-06,Ivy League,Apparel,4,120.1,480.4,north
+2398,"Mar 20, 2026",Henry Ford,Apparel,5,91.02,455.09999999999997,South
+1030,2026-02-12,Eve Online,Sports,6,166.66,999.96,East
+1789,2026-02-21,Charlie Brown,Apparel,5,310.58,1552.8999999999999,North
+3974,2026-03-05,Eve Online,Toys,4,393.08,1572.32,West
+3039,2026-01-23,Ivy League,Home & Garden,9,52.92,476.28000000000003,North
+3988,2026-01-26,Jack Sparrow,Electronics,4,314.83,1259.32,North
+3458,02/01/2026,Alice Johnson,Sports,10,92.13,921.3,East
+2857,2026-02-04,Grace Lee,sport,4,435.23,1740.92,South
+2109,2026-01-21,Ivy League,Toys,2,45.28,90.56,East
+1100,"Jan 17, 2026",Henry Ford,electrncs,6,357.67,2146.02,East
+1035,03/14/2026,Charlie Brown,Home & Garden,10,22.58,225.79999999999998,North
+3653,2026-01-10,Ivy League,Electronics,1,399.75,399.75,north
+1636,2026-02-07,Bob Smith,Home & Garden,10,162.26,1622.6,East
+2443,2026-03-01,bob smith,Apparel,6,16.43,98.58,North
+2879,2026-02-14,Ivy League,Toys,5,476.02,2380.1,South
+1038,2026-02-06,Henry Ford,Home & Garden,8,113.94,911.52,S
+2778,2026-03-11,Jack Sparrow,Apparel,4,60.85,243.4,West
+2083,2026-01-09,Alice Johnson,Apparel,7,393.69,2755.83,East
+3040,2026-01-20,Henry Ford,Toys,5,73.14,365.7,North
+1861,03/10/2026,Henry Ford,Electronics,6,278.74,1672.44,East
+2921,2026-01-03,Frank Miller,Sports,7,304.23,2129.61,West
+1903,2026-02-01,Jack Sparrow,Toys,10,391.37,3913.7,East
+1218,2026-02-18,Charlie Brown,Electronics,5,474.75,2373.75,North
+1109,2026-02-23,Grace Lee,Toys,9,147.06,1323.54,West
+4013,03/02/2026,Eve Online,Home & Garden,10,63.74,637.4,West
+3215,2026-01-30,ivy league,Electronics,9,491.5,4423.5,South
+1235,2026-02-23,David Wilson,Sports,6,461.38,2768.2799999999997,East
+3042,2026-01-13,Charlie Brown,Home & Garden,2,479.16,958.32,West
+4107,2026-02-11,David Wilson,Toys,5,153.65,768.25,West
+3238,"Jan 02, 2026",Frank Miller,Electronics,2,37.9,75.8,South
+3337,"Jan 31, 2026",Alice Johnson,Apparel,3,296.31,888.9300000000001,West
+1782,2026-01-25,Frank Miller,Apparel,6,50.72,304.32,East
+1563,2026-01-30,Alice Johnson,Toys,6,186.68,1120.08,South
+1927,2026-03-25,Eve Online,Sports,7,499.65,3497.5499999999997,East
+3942,2026-03-15,David Wilson,Sports,7,247.76,1734.32,South
+1727,2026-01-27,Alice Johnson,,3,342.32,1026.96,West
+3788,2026-03-14,David Wilson,Apparel,7,305.65,2139.5499999999997,North
+3244,2026-02-03,David Wilson,Toys,7,355.66,2489.6200000000003,West
+2975,2026-02-25,Henry Ford,Toys,4,233.61,934.44,E
+3811,02/17/2026,eve online,electrncs,8,294.21,2353.68,West
+1569,2026-03-12,,Home & Garden,1,316.72,316.72,E
+1363,2026-03-23,Bob Smith,Electronics,10,401.6,4016.0,West
+2094,2026-01-18,Ivy League,Toys,5,12.48,62.400000000000006,East
+2121,2026-03-20,frank miller,Home & Garden,2,497.76,995.52,North
+3110,2026-02-20,Grace Lee,Apparel,3,488.79,1466.3700000000001,North
+2811,02/27/2026,David Wilson,Electronics,6,239.19,1435.1399999999999,East
+2373,01/01/2026,Henry Ford,Apparel,-1,377.4,-377.4,north
+1809,2026-03-09,Ivy League,Home & Garden,10,138.13,1381.3,east
+2601,2026-02-06,Frank Miller,Toys,6,350.47,2102.82,South
+2568,2026-01-17,Charlie Brown,Apparel,3,280.17,840.51,East
+2291,2026-03-20,Eve Online,Sports,4,354.38,1417.52,East
+2332,"Mar 26, 2026",Grace Lee,Electronics,10,136.9,1369.0,North
+1379,2026-03-27,Henry Ford,Electronics,7,449.99,3149.9300000000003,North
+1275,2026-02-23,Eve Online,Apparel,6,100.12,600.72,East
+2715,2026-02-08,charlie brown,Sports,8,273.47,2187.76,East
+1884,2026-01-20,alice johnson,Sports,10,372.82,3728.2,North
+1606,2026-02-01,null,Electronics,1,318.16,318.16,west
+2740,03/13/2026,Jack Sparrow,Sports,3,261.56,784.6800000000001,East
+2704,"Feb 13, 2026",Jack Sparrow,Home & Garden,3,134.29,402.87,North
+2880,2026-01-28,Charlie Brown,,7,124.44,871.0799999999999,South
+3557,2026-02-15,Jack Sparrow,Sports,9,290.16,2611.44,W
+2246,2026-01-02,Henry Ford,Toys,2,286.86,573.72,East
+1464,"Jan 06, 2026",ivy league,Sports,9,449.46,4045.14,West
+3183,2026-02-18,Charlie Brown,Apparel,9,452.21,4069.89,north
+3362,2026-03-16,David Wilson,Electronics,3,496.68,1490.04,West
+1178,2026-02-01,Henry Ford,Electronics,4,152.88,611.52,East
+1930,2026-02-27,Henry Ford,electrncs,6,208.93,1253.58,West
+2925,03/19/2026,null,Electronics,7,289.97,2029.7900000000002,West
+2608,2026-03-30,David Wilson,Apparel,5,451.88,2259.4,East
+2846,"Mar 17, 2026",David Wilson,Apparel,7,999999,6999993.0,West
+1087,2026-02-13,David Wilson,Home & Garden,4,190.24,760.96,West
+3763,2026-02-20,David Wilson,Toys,2,97.61,195.22,South
+2204,2026-01-22,Grace Lee,Electronics,5,444.43,2222.15,West
+1154,2026-03-24,Bob Smith,Sports,9,95.48,859.32,South
+3134,2026-01-04,Grace Lee,Home & Garden,2,49.58,99.16,e
+3645,2026-01-12,Grace Lee,Home & Garden,5,199.95,999.75,West
+3047,01/08/2026,Charlie Brown,Electronics,7,nan,,North
+2783,2026-03-14,Charlie Brown,,3,306.13,918.39,East
+3969,2026-01-11,David Wilson,Toys,1,121.08,121.08,East
+1975,2026-01-17,Jack Sparrow,Toys,10,290.63,2906.3,West
+1518,2026-01-19,Ivy League,Home & Garden,7,463.59,3245.1299999999997,West
+1829,"Mar 26, 2026",frank miller,Electronics,1,355.03,355.03,N
+3424,2026-01-23,Eve Online,sport,5,326.98,1634.9,East
+2929,03/30/2026,ivy league,Apparel,7,326.65,2286.5499999999997,North
+1438,2026-02-16,Charlie Brown,Home & Garden,9,219.59,1976.31,South
+1627,"Mar 22, 2026",Eve Online,Apparel,3,395.01,1185.03,south
+2734,2026-03-22,Alice Johnson,electrncs,3,238.71,716.13,East
+3505,2026-02-25,Eve Online,Home & Garden,1,445.64,445.64,East
+1925,2026-02-01,null,electrncs,8,102.16,817.28,North
+1985,2026-03-27,,Apparel,10,77.22,772.2,South
+1295,2026-02-20,ivy league,sport,6,210.8,1264.8000000000002,East
+2052,2026-01-28,Ivy League,Toys,6,364.2,2185.2,South
+2031,2026-03-17,Henry Ford,Electronics,4,nan,,North
+3743,2026-03-15,Jack Sparrow,Electronics,4,nan,,South
+2173,2026-01-09,Henry Ford,Apparel,2,238.25,476.5,East
+1875,2026-02-20,Bob Smith,Apparel,7,42.5,297.5,North
+2561,2026-01-28,Grace Lee,Toys,6,464.46,2786.7599999999998,West
+3444,"Jan 15, 2026",frank miller,Electronics,7,481.22,3368.54,South
+3098,2026-03-26,Jack Sparrow,Toys,6,472.82,2836.92,South
+1944,"Jan 01, 2026",henry ford,Sports,6,59.05,354.29999999999995,West
+1804,2026-01-05,Bob Smith,Home & Garden,6,372.24,2233.44,South
+3580,"Feb 25, 2026",Bob Smith,Electronics,10,62.13,621.3000000000001,North
+1012,"Feb 15, 2026",Alice Johnson,Electronics,7,366.82,2567.74,North
+2117,2026-01-14,Frank Miller,Toys,2,135.36,270.72,South
+1089,2026-03-30,Henry Ford,Home & Garden,7,36.1,252.70000000000002,north
+3878,"Jan 17, 2026",Bob Smith,Toys,3,162.89,488.66999999999996,South
+4017,2026-03-22,Charlie Brown,Sports,5,148.14,740.6999999999999,North
+1642,03/23/2026,null,Toys,10,70.37,703.7,West
+2669,2026-02-01,Grace Lee,Electronics,4,297.03,1188.12,East
+2755,2026-03-05,Jack Sparrow,Sports,1,76.0,76.0,North
+2872,2026-02-27,Eve Online,sport,5,25.57,127.85,west
+4009,"Feb 02, 2026",bob smith,Toys,10,110.48,1104.8,North
+2319,2026-02-19,null,Home & Garden,-1,449.68,-449.68,West
+4054,2026-01-22,Alice Johnson,Electronics,5,405.43,2027.15,East
+3312,03/21/2026,Charlie Brown,Home & Garden,2,482.56,965.12,East
+2066,2026-02-08,,Toys,4,463.42,1853.68,East
+2786,2026-02-09,David Wilson,Sports,1,139.21,139.21,North
+3260,2026-02-08,Ivy League,Home & Garden,6,343.23,2059.38,North
+3347,2026-03-10,,Apparel,8,279.57,2236.56,North
+3554,2026-03-18,charlie brown,Home & Garden,4,100.05,400.2,East
+3423,2026-02-12,Ivy League,Electronics,7,113.47,794.29,South
+3977,"Jan 25, 2026",Grace Lee,Apparel,1,482.72,482.72,South
+1653,03/28/2026,Charlie Brown,Sports,1,125.45,125.45,E
+1429,2026-01-09,,Apparel,5,67.25,336.25,South
+3849,2026-01-17,null,,4,251.36,1005.44,N
+3022,"Jan 07, 2026",Frank Miller,,5,60.58,302.9,South
+3831,2026-01-23,Bob Smith,Electronics,2,67.57,135.14,east
+1405,2026-02-22,Alice Johnson,,7,230.56,1613.92,North
+3453,03/20/2026,,,5,nan,,West
+2944,"Mar 18, 2026",David Wilson,Toys,2,495.84,991.68,North
+3481,2026-01-22,Bob Smith,Apparel,3,295.67,887.01,north
+1838,2026-01-13,null,Home & Garden,6,287.01,1722.06,South
+2087,2026-02-23,Ivy League,Sports,9,365.55,3289.9500000000003,west
+3981,"Feb 06, 2026",Eve Online,Home & Garden,7,123.63,865.41,South
+1917,2026-03-27,David Wilson,Home & Garden,-1,139.7,-139.7,South
+2689,2026-03-20,eve online,electrncs,9,433.35,3900.15,South
+3004,2026-02-27,Eve Online,Electronics,4,254.13,1016.52,S
+2000,2026-02-07,Jack Sparrow,Home & Garden,10,28.77,287.7,West
+1856,"Jan 17, 2026",Jack Sparrow,Electronics,5,357.85,1789.25,North
+3354,01/05/2026,Ivy League,Toys,4,229.24,916.96,East
+4101,2026-03-26,Bob Smith,Apparel,4,48.07,192.28,West
+2448,2026-02-04,Alice Johnson,electrncs,8,310.99,2487.92,W
+4094,2026-01-29,Eve Online,Apparel,2,255.7,511.4,East
+3632,2026-01-16,Frank Miller,Toys,4,196.46,785.84,West
+3065,2026-03-02,Ivy League,Apparel,1,167.26,167.26,South
+3727,"Mar 02, 2026",Frank Miller,,4,323.2,1292.8,West
+3691,2026-02-11,Henry Ford,Home & Garden,7,300.9,2106.2999999999997,North
+3402,2026-02-09,Jack Sparrow,Toys,10,66.28,662.8,East
+1693,03/12/2026,David Wilson,,5,211.81,1059.05,West
+4060,2026-01-31,Alice Johnson,Electronics,9,455.25,4097.25,North
+3970,2026-01-26,Alice Johnson,Toys,7,106.34,744.38,East
+3996,"Feb 05, 2026",Frank Miller,Apparel,2,294.23,588.46,South
+1188,2026-03-17,Henry Ford,Toys,10,499.81,4998.1,East
+1287,2026-01-02,ivy league,,2,148.24,296.48,south
+2037,2026-02-20,frank miller,Apparel,3,300.45,901.3499999999999,north
+3604,2026-02-03,,Sports,3,431.03,1293.09,West
+1169,2026-01-22,Bob Smith,Sports,10,367.7,3677.0,North
+4076,02/12/2026,jack sparrow,Sports,-1,41.53,-41.53,North
+2585,2026-01-02,ivy league,Toys,8,nan,,East
+1779,2026-01-15,Charlie Brown,Home & Garden,1,322.01,322.01,East
+2586,2026-01-12,Eve Online,Toys,1,399.28,399.28,East
+1900,2026-03-14,Bob Smith,Sports,6,333.7,2002.1999999999998,West
+2338,2026-03-19,,Apparel,5,339.26,1696.3,north
+3520,02/25/2026,Grace Lee,Home & Garden,4,43.4,173.6,north
+3631,"Mar 01, 2026",Alice Johnson,Apparel,9,195.73,1761.57,South
+3864,2026-02-01,Frank Miller,Apparel,1,329.63,329.63,West
+3528,2026-03-02,frank miller,Home & Garden,2,295.4,590.8,North
+3524,2026-01-30,Ivy League,Sports,3,203.34,610.02,West
+1854,2026-03-05,Alice Johnson,Electronics,3,138.74,416.22,East
+1210,2026-01-30,Jack Sparrow,Apparel,1,260.64,260.64,North
+2836,2026-02-12,jack sparrow,Home & Garden,6,244.49,1466.94,West
+3593,2026-03-01,david wilson,Home & Garden,9,377.26,3395.34,West
+1938,2026-01-15,frank miller,Toys,2,143.19,286.38,East
+2690,2026-01-17,Charlie Brown,Apparel,2,296.93,593.86,North
+1073,02/11/2026,Jack Sparrow,Toys,-1,465.25,-465.25,North
+3794,2026-03-19,Eve Online,Home & Garden,9,383.63,3452.67,East
+3823,2026-02-01,David Wilson,Sports,2,154.52,309.04,West
+2985,2026-03-05,Eve Online,,8,428.93,3431.44,West
+3923,2026-02-07,Alice Johnson,Home & Garden,9,380.33,3422.97,east
+3160,2026-02-10,henry ford,Electronics,5,64.13,320.65,East
+2596,"Jan 16, 2026",Charlie Brown,Electronics,2,64.09,128.18,West
+3937,2026-01-22,,Sports,8,251.96,2015.68,South
+1536,2026-02-07,Ivy League,Home & Garden,4,353.54,1414.16,East
+2908,2026-03-24,David Wilson,Home & Garden,3,395.72,1187.16,East
+1137,"Mar 04, 2026",Ivy League,Electronics,1,384.53,384.53,north
+2148,2026-03-07,Charlie Brown,Electronics,7,462.29,3236.03,West
+3410,"Feb 25, 2026",Ivy League,Home & Garden,1,397.57,397.57,East
+2231,2026-02-15,Frank Miller,Home & Garden,9,432.11,3888.9900000000002,south
+1514,2026-01-22,,Toys,3,226.76,680.28,East
+4020,2026-01-09,david wilson,Sports,9,66.46,598.14,East
+3997,2026-02-18,David Wilson,Apparel,4,380.09,1520.36,West
+3350,2026-03-09,grace lee,Sports,9,204.6,1841.3999999999999,East
+1206,2026-03-26,Alice Johnson,Toys,2,162.45,324.9,south
+2379,2026-01-23,grace lee,Sports,1,466.94,466.94,South
+1991,2026-02-10,Ivy League,Home & Garden,10,224.59,2245.9,West
+2965,03/08/2026,Henry Ford,Apparel,5,32.11,160.55,South
+1113,01/15/2026,David Wilson,Electronics,4,19.28,77.12,North
+1919,2026-02-28,Henry Ford,Toys,9,334.03,3006.2699999999995,South
+3396,2026-02-21,Henry Ford,Home & Garden,5,341.19,1705.95,W
+2438,2026-01-26,Ivy League,Home & Garden,7,488.4,3418.7999999999997,East
+1165,2026-03-18,Alice Johnson,Electronics,8,17.98,143.84,North
+1597,01/08/2026,Jack Sparrow,Toys,6,335.39,2012.34,south
+3776,2026-03-09,Jack Sparrow,Apparel,5,362.59,1812.9499999999998,North
+1500,2026-02-22,Bob Smith,Apparel,3,436.52,1309.56,South
+3124,2026-03-19,David Wilson,Home & Garden,10,122.7,1227.0,East
+1507,2026-03-16,null,,4,107.99,431.96,East
+3399,01/19/2026,Eve Online,Apparel,4,468.65,1874.6,East
+2916,2026-01-16,Alice Johnson,Toys,5,257.26,1286.3,South
+1916,2026-03-01,Alice Johnson,,9,498.43,4485.87,East
+1458,2026-03-17,Bob Smith,Sports,7,50.15,351.05,West
+3740,2026-01-04,Alice Johnson,Home & Garden,9,430.09,3870.81,South
+3072,2026-02-27,Jack Sparrow,,5,422.33,2111.65,East
+1780,2026-01-15,Frank Miller,Home & Garden,7,420.61,2944.27,North
+1252,2026-02-22,Bob Smith,Electronics,9,319.5,2875.5,north
+3678,2026-02-19,null,Sports,7,123.38,863.66,West
+2678,2026-02-16,Frank Miller,Home & Garden,9,175.02,1575.18,West
+1350,"Jan 09, 2026",Jack Sparrow,Sports,7,387.48,2712.36,West
+4096,2026-02-25,Frank Miller,electrncs,3,219.0,657.0,East
+3844,01/31/2026,Jack Sparrow,Toys,2,423.67,847.34,East
+3730,2026-03-28,Frank Miller,Home & Garden,7,411.29,2879.03,East
+1457,2026-02-26,Ivy League,Toys,6,156.61,939.6600000000001,South
+1572,"Feb 14, 2026",null,Electronics,1,305.61,305.61,S
+1479,2026-03-21,david wilson,electrncs,2,316.42,632.84,West
+2114,01/02/2026,,Toys,7,421.08,2947.56,North
+1798,2026-02-24,null,Electronics,1,482.16,482.16,South
+1956,01/17/2026,Grace Lee,electrncs,8,35.99,287.92,North
+1298,2026-02-21,Jack Sparrow,Sports,2,385.48,770.96,West
+3855,2026-01-23,Alice Johnson,Toys,9,171.35,1542.1499999999999,North
+2299,2026-01-05,Grace Lee,Home & Garden,1,228.21,228.21,South
+1026,2026-03-22,Eve Online,Sports,10,307.26,3072.6,West
+1687,03/16/2026,Bob Smith,Electronics,6,272.38,1634.28,South
+3964,"Jan 11, 2026",Frank Miller,Sports,6,58.91,353.46,West
+3830,2026-03-04,null,Home & Garden,6,469.24,2815.44,South
+2205,2026-02-25,Henry Ford,Electronics,9,393.1,3537.9,North
+3128,2026-02-24,Eve Online,Apparel,10,59.33,593.3,North
+2287,2026-02-07,Henry Ford,Electronics,8,176.04,1408.32,S
+2281,2026-03-27,,Home & Garden,3,131.1,393.29999999999995,North
+1229,2026-02-25,null,Apparel,2,490.53,981.06,East
+3945,01/20/2026,David Wilson,Apparel,7,426.64,2986.48,South
+3499,"Mar 13, 2026",Henry Ford,Home & Garden,6,209.08,1254.48,South
+1454,"Mar 01, 2026",Grace Lee,Apparel,9,315.94,2843.46,South
+3357,02/11/2026,Jack Sparrow,Toys,3,481.1,1443.3000000000002,North
+1365,02/06/2026,Alice Johnson,Apparel,1,13.54,13.54,North
+1055,2026-03-25,Frank Miller,Apparel,10,43.53,435.3,North
+2240,2026-03-03,eve online,Apparel,9,379.94,3419.46,North
+3278,2026-03-14,David Wilson,Sports,10,351.51,3515.1,South
+2711,2026-02-28,Grace Lee,,9,74.79,673.11,South
+3609,2026-03-23,grace lee,Home & Garden,4,365.31,1461.24,w
+2143,2026-01-31,Henry Ford,Sports,7,22.97,160.79,North
+1827,2026-02-03,Frank Miller,Home & Garden,8,148.0,1184.0,South
+2540,2026-03-24,Frank Miller,Home & Garden,6,251.08,1506.48,South
+2614,2026-01-19,Eve Online,Toys,4,136.1,544.4,South
+2698,2026-03-19,Jack Sparrow,Apparel,4,156.2,624.8,North
+1607,2026-02-04,David Wilson,Home & Garden,9,421.82,3796.38,south
+3397,2026-03-12,Ivy League,Toys,9,245.29,2207.61,north
+1892,02/05/2026,Charlie Brown,Toys,4,395.59,1582.36,South
+2093,"Mar 23, 2026",Henry Ford,Electronics,1,41.05,41.05,North
+3887,"Mar 26, 2026",Eve Online,sport,2,53.89,107.78,South
+1574,2026-03-22,null,Home & Garden,9,444.36,3999.2400000000002,North
+3847,2026-03-21,Charlie Brown,,1,360.93,360.93,East
+1768,2026-02-09,grace lee,Toys,3,59.06,177.18,South
+1391,"Feb 12, 2026",,Electronics,9,369.15,3322.35,East
+3007,2026-01-19,Henry Ford,Toys,7,403.76,2826.3199999999997,South
+1160,"Mar 21, 2026",Ivy League,Electronics,9,117.09,1053.81,W
+1203,2026-01-11,Charlie Brown,Toys,2,285.72,571.44,North
+1339,02/25/2026,Ivy League,Sports,2,372.29,744.58,South
+4049,2026-03-28,Ivy League,Sports,5,167.14,835.6999999999999,West
+1837,2026-03-10,Eve Online,,9,472.24,4250.16,South
+1886,2026-01-27,Henry Ford,Apparel,6,20.15,120.89999999999999,East
+3636,2026-03-15,Grace Lee,Home & Garden,6,65.75,394.5,east
+1387,2026-01-02,Frank Miller,Home & Garden,9,52.92,476.28000000000003,West
+2775,2026-01-11,Bob Smith,,10,354.71,3547.1,North
+1974,2026-03-06,Alice Johnson,Toys,9,190.44,1713.96,N
+2460,"Jan 10, 2026",Jack Sparrow,electrncs,2,381.5,763.0,North
+3898,2026-03-08,Frank Miller,Sports,9,nan,,North
+2609,"Mar 06, 2026",null,sport,4,406.17,1624.68,East
+3845,2026-02-12,Jack Sparrow,electrncs,5,309.54,1547.7,North
+1867,03/05/2026,Eve Online,Toys,9,250.64,2255.7599999999998,North
+1922,2026-02-13,Ivy League,Toys,9,69.83,628.47,West
+2645,02/14/2026,david wilson,electrncs,3,41.02,123.06,north
+3315,2026-01-22,bob smith,Apparel,5,232.99,1164.95,North
+1155,2026-01-20,Grace Lee,Apparel,4,110.83,443.32,North
+3642,2026-02-19,Eve Online,Sports,3,391.99,1175.97,West
+3511,2026-01-06,Frank Miller,,6,190.58,1143.48,North
+3069,2026-01-31,David Wilson,Toys,2,348.07,696.14,North
+3225,2026-02-06,Bob Smith,Home & Garden,3,315.78,947.3399999999999,North
+2245,2026-02-08,eve online,Sports,5,43.23,216.14999999999998,north
+1677,2026-01-28,Henry Ford,Sports,5,470.21,2351.0499999999997,South
+2984,2026-02-16,Jack Sparrow,Sports,9,218.32,1964.8799999999999,East
+3216,2026-02-09,null,Electronics,3,141.31,423.93,East
+3852,2026-03-27,Grace Lee,,6,141.6,849.5999999999999,north
+1061,2026-03-30,Charlie Brown,Home & Garden,5,375.81,1879.05,West
+2894,"Jan 31, 2026",Bob Smith,Sports,10,477.86,4778.6,North
+3106,02/16/2026,Frank Miller,Electronics,9,245.39,2208.5099999999998,South
+1735,2026-01-24,,Home & Garden,5,41.76,208.79999999999998,South
+3221,2026-03-06,Charlie Brown,sport,4,173.41,693.64,west
+2896,2026-03-11,Grace Lee,sport,2,nan,,West
+1790,"Mar 09, 2026",David Wilson,Sports,4,81.23,324.92,West
+2803,02/10/2026,null,Toys,9,240.91,2168.19,West
+1370,2026-02-15,Alice Johnson,Apparel,4,464.66,1858.64,South
+1395,"Mar 16, 2026",Charlie Brown,Home & Garden,2,118.96,237.92,North
+2201,2026-02-07,Alice Johnson,Apparel,10,91.85,918.5,East
+1513,03/04/2026,Alice Johnson,Toys,5,377.77,1888.85,west
+2753,2026-01-25,eve online,Toys,7,236.11,1652.77,South
+1592,03/13/2026,Ivy League,Electronics,2,152.42,304.84,South
+2359,2026-02-04,grace lee,Home & Garden,9,409.42,3684.78,North
+4051,2026-02-13,Grace Lee,Apparel,6,123.96,743.76,South
+1394,2026-03-29,Ivy League,Toys,7,235.64,1649.48,North
+3920,"Jan 06, 2026",null,Electronics,6,468.53,2811.18,East
+1649,02/21/2026,David Wilson,electrncs,2,109.73,219.46,North
+2887,"Jan 12, 2026",,Home & Garden,6,408.44,2450.64,North
+1733,02/02/2026,Charlie Brown,Electronics,10,330.02,3300.2,West
+3027,2026-01-28,Jack Sparrow,,4,470.81,1883.24,South
+1385,"Feb 16, 2026",Charlie Brown,Toys,5,22.15,110.75,North
+1954,2026-01-28,Bob Smith,sport,5,255.69,1278.45,S
+2260,2026-01-12,Ivy League,Apparel,5,221.53,1107.65,East
+2063,2026-02-25,Charlie Brown,Home & Garden,3,33.01,99.03,East
+3187,"Mar 23, 2026",Grace Lee,Toys,6,354.78,2128.68,west
+3571,2026-03-12,David Wilson,Apparel,6,355.96,2135.7599999999998,South
+2543,03/06/2026,Alice Johnson,Home & Garden,10,21.8,218.0,North
+1527,2026-03-26,david wilson,Home & Garden,10,346.23,3462.3,West
+1053,2026-03-09,Grace Lee,sport,1,165.91,165.91,West
+3886,"Jan 31, 2026",Ivy League,electrncs,7,466.12,3262.84,North
+2954,2026-03-28,Alice Johnson,Home & Garden,7,421.52,2950.64,E
+2468,2026-01-23,Ivy League,Electronics,2,183.7,367.4,West
+3596,"Mar 16, 2026",,Sports,6,231.97,1391.82,W
+3355,2026-02-20,,Sports,1,265.39,265.39,north
+3018,2026-03-06,Henry Ford,Home & Garden,8,386.14,3089.12,East
+3414,2026-03-02,,Toys,10,473.32,4733.2,south
+2493,2026-01-23,Jack Sparrow,Electronics,2,118.74,237.48,South
+2780,2026-01-24,David Wilson,Electronics,10,201.35,2013.5,West
+2508,2026-02-23,Frank Miller,Apparel,7,334.47,2341.29,North
+3109,"Mar 16, 2026",Frank Miller,Sports,3,26.15,78.44999999999999,West
+1803,2026-03-02,Grace Lee,Apparel,8,21.68,173.44,North
+1857,02/24/2026,Grace Lee,Toys,4,360.63,1442.52,West
+2599,2026-02-08,,electrncs,4,325.07,1300.28,North
+3299,2026-03-08,David Wilson,Toys,4,157.32,629.28,south
+3724,"Feb 02, 2026",Frank Miller,Home & Garden,6,318.5,1911.0,South
+4091,2026-02-22,,Sports,3,58.7,176.10000000000002,West
+2423,2026-03-12,Alice Johnson,Toys,10,166.8,1668.0,South
+1400,2026-01-08,Bob Smith,Apparel,8,304.19,2433.52,East
+2465,"Jan 29, 2026",Eve Online,Apparel,6,336.79,2020.7400000000002,West
+2961,2026-01-13,Charlie Brown,Home & Garden,5,97.86,489.3,south
+1219,"Mar 30, 2026",Grace Lee,electrncs,4,366.31,1465.24,South
+3489,2026-01-10,david wilson,Sports,8,388.18,3105.44,North
+2288,02/05/2026,Henry Ford,Toys,1,93.16,93.16,North
+2115,2026-01-12,,Apparel,3,311.97,935.9100000000001,South
+1582,01/15/2026,Henry Ford,sport,8,nan,,East
+1570,2026-02-26,Grace Lee,Home & Garden,8,118.11,944.88,South
+2564,03/12/2026,Frank Miller,electrncs,1,301.98,301.98,east
+1043,2026-03-20,Eve Online,Electronics,2,283.46,566.92,South
+1270,2026-03-17,Henry Ford,Toys,8,nan,,North
+2234,2026-03-27,David Wilson,Apparel,7,44.14,308.98,South
+3031,2026-02-24,Grace Lee,Toys,2,159.92,319.84,West
+3662,2026-03-18,Charlie Brown,sport,3,174.46,523.38,East
+2744,2026-02-01,Alice Johnson,Apparel,10,54.66,546.5999999999999,north
+3941,2026-03-21,null,Apparel,6,491.26,2947.56,East
+2978,2026-02-13,Charlie Brown,Sports,2,434.07,868.14,South
+3142,2026-02-01,Alice Johnson,sport,4,nan,,South
+1806,"Jan 21, 2026",Bob Smith,Home & Garden,4,333.2,1332.8,North
+2452,2026-02-23,Charlie Brown,Sports,10,10.39,103.9,South
+3930,2026-03-12,henry ford,Apparel,10,211.49,2114.9,North
+3054,2026-01-06,Frank Miller,Toys,7,307.22,2150.54,North
+1249,2026-03-19,Alice Johnson,Toys,9,45.84,412.56000000000006,West
+2224,2026-01-22,Grace Lee,Sports,7,318.26,2227.8199999999997,East
+1565,02/23/2026,Ivy League,Home & Garden,8,318.63,2549.04,East
+3155,2026-02-11,Henry Ford,Home & Garden,2,417.47,834.94,West
+2071,2026-02-19,Charlie Brown,Electronics,9,168.91,1520.19,south
+1718,"Mar 13, 2026",Alice Johnson,sport,4,190.87,763.48,South
+2527,2026-01-04,Henry Ford,Electronics,10,268.29,2682.9,west
+1316,01/20/2026,Bob Smith,Sports,10,250.07,2500.7,west
+2505,2026-01-31,Henry Ford,Toys,4,10.23,40.92,South
+3895,2026-01-22,Frank Miller,Apparel,-1,341.81,-341.81,South
+1670,2026-01-24,Frank Miller,Sports,6,376.61,2259.66,West
+1347,"Jan 06, 2026",Ivy League,electrncs,8,261.2,2089.6,West
+1904,2026-02-27,Eve Online,Electronics,9,119.58,1076.22,South
+3301,02/21/2026,Grace Lee,Sports,10,468.41,4684.1,West
+2279,2026-03-16,Jack Sparrow,,9,279.71,2517.39,South
+2085,"Feb 12, 2026",Grace Lee,Apparel,2,46.17,92.34,East
+1897,"Jan 15, 2026",bob smith,Home & Garden,1,181.77,181.77,East
+2258,2026-01-27,Eve Online,Electronics,8,412.22,3297.76,South
+3023,"Feb 02, 2026",Frank Miller,Apparel,2,217.74,435.48,South
+1095,2026-03-17,Frank Miller,Home & Garden,6,224.11,1344.66,North
+3475,2026-01-09,Eve Online,Electronics,3,372.44,1117.32,West
+3992,2026-01-14,Henry Ford,Apparel,10,310.02,3100.2,East
+3521,2026-03-05,David Wilson,Sports,6,305.34,1832.04,North
+1842,01/20/2026,David Wilson,Toys,5,369.38,1846.9,North
+2595,2026-03-05,Henry Ford,Home & Garden,9,310.28,2792.5199999999995,West
+2530,2026-03-15,Eve Online,Sports,7,333.13,2331.91,west
+3153,03/18/2026,alice johnson,Home & Garden,9,114.3,1028.7,West
+4039,2026-02-07,charlie brown,,7,77.43,542.01,North
+1950,"Feb 22, 2026",charlie brown,Sports,9,430.57,3875.13,North
+3944,2026-02-06,Charlie Brown,Sports,6,421.92,2531.52,East
+3381,2026-01-12,Jack Sparrow,Apparel,6,41.33,247.98,South
+3270,2026-01-16,Bob Smith,Apparel,10,24.71,247.10000000000002,West
+3613,2026-01-12,Jack Sparrow,Apparel,10,221.06,2210.6,west
+3105,2026-02-15,Bob Smith,Apparel,2,358.28,716.56,West
+1002,01/26/2026,Henry Ford,Toys,7,48.61,340.27,North
+1322,2026-03-25,Alice Johnson,Toys,4,116.27,465.08,west
+2756,2026-01-10,Ivy League,Apparel,10,393.55,3935.5,North
+2769,2026-02-21,Alice Johnson,Sports,5,406.57,2032.85,North
+1634,2026-01-29,Charlie Brown,Home & Garden,-1,41.66,-41.66,West
+3391,"Jan 09, 2026",Jack Sparrow,Toys,10,385.13,3851.3,West
+1531,2026-03-12,Frank Miller,Sports,6,194.74,1168.44,North
+1334,2026-01-21,Ivy League,Home & Garden,3,472.21,1416.6299999999999,East
+3971,2026-03-01,Grace Lee,Apparel,5,109.31,546.55,South
+1332,2026-03-17,bob smith,Toys,4,365.04,1460.16,South
+1833,2026-03-14,Frank Miller,Toys,10,342.32,3423.2,East
+3851,2026-01-31,Jack Sparrow,electrncs,4,394.2,1576.8,east
+3434,02/11/2026,Bob Smith,,2,432.91,865.82,East
+3538,2026-02-21,Frank Miller,Electronics,6,411.38,2468.2799999999997,North
+3451,2026-02-08,jack sparrow,Toys,8,422.71,3381.68,South
+3433,2026-03-06,Eve Online,Apparel,5,11.67,58.35,East
+1731,2026-02-06,Bob Smith,Electronics,4,113.54,454.16,West
+3166,2026-02-18,Frank Miller,Toys,6,192.05,1152.3000000000002,west
+1291,"Jan 01, 2026",Jack Sparrow,Apparel,6,387.69,2326.14,South
+1184,2026-02-23,Henry Ford,Electronics,2,15.86,31.72,South
+1750,2026-02-15,Eve Online,Toys,10,339.22,3392.2000000000003,South
+1715,2026-03-28,Ivy League,Sports,3,335.07,1005.21,South
+3696,"Feb 23, 2026",,Apparel,-1,430.71,-430.71,East
+1533,"Mar 07, 2026",Charlie Brown,Toys,2,203.7,407.4,South
+2671,02/05/2026,Charlie Brown,Electronics,6,364.1,2184.6000000000004,East
+3748,2026-03-11,Bob Smith,Electronics,6,256.04,1536.2400000000002,South
+1193,01/18/2026,Jack Sparrow,Apparel,3,305.17,915.51,North
+2966,2026-03-14,Ivy League,Electronics,1,403.97,403.97,North
+3360,2026-03-14,Grace Lee,Home & Garden,2,381.92,763.84,w
+1434,2026-03-05,Alice Johnson,Toys,6,474.24,2845.44,West
+1657,2026-02-12,Alice Johnson,Home & Garden,10,331.05,3310.5,East
+2255,2026-01-03,Charlie Brown,Apparel,6,56.24,337.44,East
+3813,2026-02-22,Henry Ford,Apparel,9,365.88,3292.92,South
+3901,2026-03-20,,Toys,2,nan,,East
+3791,2026-02-02,Henry Ford,Electronics,4,345.38,1381.52,East
+2716,2026-01-26,Ivy League,Home & Garden,9,244.65,2201.85,East
+3919,2026-02-10,alice johnson,Apparel,2,305.78,611.56,North
+1898,2026-03-24,Frank Miller,Home & Garden,5,nan,,S
+2806,2026-03-17,Frank Miller,Sports,6,88.3,529.8,East
+1428,03/14/2026,alice johnson,Home & Garden,5,488.99,2444.95,West
+1961,2026-01-29,Alice Johnson,electrncs,7,160.79,1125.53,West
+3268,01/17/2026,eve online,Apparel,6,72.39,434.34000000000003,South
+1338,2026-01-11,Bob Smith,Home & Garden,7,299.36,2095.52,west
+2436,2026-01-08,Eve Online,Apparel,2,378.75,757.5,North
+1717,2026-02-15,Henry Ford,Sports,7,72.97,510.78999999999996,North
+2222,2026-02-23,Frank Miller,Electronics,3,69.89,209.67000000000002,East
+2768,2026-03-03,Jack Sparrow,Electronics,5,230.71,1153.55,east
+1629,2026-03-24,Frank Miller,,8,437.88,3503.04,North
+3529,2026-03-26,David Wilson,Apparel,1,nan,,North
+2387,2026-01-14,Eve Online,Home & Garden,4,386.02,1544.08,South
+3017,2026-02-02,Grace Lee,Toys,6,394.09,2364.54,East
+3860,2026-02-21,Alice Johnson,sport,-1,494.22,-494.22,West
+1335,2026-01-05,Alice Johnson,Electronics,7,97.7,683.9,West
+2621,"Feb 24, 2026",Charlie Brown,Sports,4,nan,,East
+1504,2026-01-21,henry ford,Electronics,8,196.77,1574.16,North
+3509,"Mar 24, 2026",Alice Johnson,,7,378.49,2649.4300000000003,East
+3325,2026-02-05,Alice Johnson,Sports,10,389.34,3893.3999999999996,West
+3906,2026-03-10,Alice Johnson,Electronics,8,294.05,2352.4,West
+3761,2026-03-16,grace lee,Toys,9,401.16,3610.44,West
+2096,"Feb 15, 2026",Bob Smith,Electronics,3,219.43,658.29,East
+3709,01/27/2026,Ivy League,Apparel,10,437.09,4370.9,west
+3234,03/10/2026,Grace Lee,Electronics,10,190.42,1904.1999999999998,East
+3441,2026-01-16,Charlie Brown,Toys,2,436.94,873.88,North
+2167,2026-02-01,Ivy League,Home & Garden,5,318.85,1594.25,South
+4007,2026-01-27,Frank Miller,Toys,-1,nan,,West
+1793,2026-03-02,Jack Sparrow,Apparel,3,20.84,62.519999999999996,North
+4027,"Jan 24, 2026",Bob Smith,sport,10,312.55,3125.5,West
+2652,2026-01-15,Henry Ford,Home & Garden,10,251.74,2517.4,East
+3998,"Jan 31, 2026",null,Apparel,6,341.72,2050.32,East
+2230,02/17/2026,Bob Smith,Home & Garden,10,15.56,155.6,East
+2410,"Jan 14, 2026",Charlie Brown,sport,9,325.05,2925.4500000000003,West
+2788,2026-01-12,Bob Smith,Sports,3,102.9,308.70000000000005,North
+1250,"Jan 07, 2026",Frank Miller,Apparel,-1,312.01,-312.01,West
+2560,"Feb 07, 2026",Jack Sparrow,Home & Garden,8,135.3,1082.4,West
+3605,02/27/2026,Grace Lee,Home & Garden,10,485.89,4858.9,East
+1528,03/20/2026,Henry Ford,Sports,7,372.21,2605.47,West
+3228,2026-01-17,David Wilson,Electronics,9,54.98,494.82,North
+3958,2026-01-18,Charlie Brown,Home & Garden,2,406.94,813.88,South
+1192,"Jan 14, 2026",Grace Lee,Apparel,3,356.52,1069.56,East
+3182,01/21/2026,Jack Sparrow,Apparel,5,82.2,411.0,North
+2126,2026-02-15,Jack Sparrow,Electronics,10,377.05,3770.5,South
+3957,2026-01-29,Alice Johnson,Home & Garden,5,487.18,2435.9,South
+3781,02/28/2026,Alice Johnson,Electronics,9,nan,,East
+3170,02/05/2026,henry ford,Toys,4,222.71,890.84,W
+4019,2026-01-13,David Wilson,Electronics,8,251.18,2009.44,south
+1304,2026-03-09,Alice Johnson,Apparel,10,291.87,2918.7,West
+2817,2026-03-06,Eve Online,Home & Garden,1,231.43,231.43,North
+3223,2026-02-10,David Wilson,Sports,8,25.76,206.08,East
+2292,2026-03-13,Bob Smith,Electronics,4,32.96,131.84,East
+1070,2026-03-16,David Wilson,Apparel,4,212.77,851.08,West
+1016,2026-01-26,Frank Miller,Sports,7,74.13,518.91,east
+2305,2026-01-16,Ivy League,Home & Garden,5,999999,4999995.0,North
+3451,2026-02-08,jack sparrow,Toys,8,422.71,3381.68,South
+1639,2026-02-09,Henry Ford,Toys,1,51.48,51.48,West
+3107,2026-02-19,Alice Johnson,Home & Garden,2,297.6,595.2,East
+4100,2026-02-20,Henry Ford,Home & Garden,3,211.63,634.89,South
+2340,2026-02-09,Bob Smith,Home & Garden,2,264.54,529.08,East
+1831,"Jan 14, 2026",Jack Sparrow,Sports,2,102.22,204.44,North
+3473,2026-01-12,Jack Sparrow,Apparel,5,325.69,1628.45,West
+2456,2026-03-03,Grace Lee,Home & Garden,6,382.88,2297.2799999999997,South
+3180,2026-01-22,Bob Smith,Toys,3,493.33,1479.99,North
+1204,2026-01-27,Jack Sparrow,,1,203.94,203.94,West
+1238,2026-01-28,alice johnson,Apparel,7,478.78,3351.46,West
+2967,2026-02-02,Henry Ford,Apparel,6,434.75,2608.5,East
+1092,2026-01-19,bob smith,Toys,2,477.17,954.34,E
+3472,02/18/2026,charlie brown,Home & Garden,2,336.22,672.44,South
+3167,"Mar 10, 2026",David Wilson,Home & Garden,8,479.25,3834.0,north
+3484,2026-01-25,Ivy League,Home & Garden,9,110.5,994.5,West
+3801,2026-01-28,Charlie Brown,sport,1,nan,,east
+3882,2026-02-28,Bob Smith,Sports,7,451.85,3162.9500000000003,North
+3927,2026-02-15,Frank Miller,Toys,2,322.77,645.54,South
+3131,2026-01-16,Jack Sparrow,Home & Garden,4,219.42,877.68,South
+3689,2026-02-12,Charlie Brown,Electronics,7,72.8,509.59999999999997,South
+1448,01/17/2026,Ivy League,electrncs,6,221.0,1326.0,North
+2001,2026-02-14,David Wilson,Sports,10,154.14,1541.3999999999999,East
+3298,2026-02-22,David Wilson,Electronics,5,222.62,1113.1,South
+2959,2026-03-08,Jack Sparrow,Apparel,2,69.27,138.54,west
+1329,2026-03-28,Grace Lee,Electronics,10,365.23,3652.3,East
+3570,2026-01-06,David Wilson,Electronics,7,354.58,2482.06,North
+3243,2026-02-02,Henry Ford,Electronics,9,138.49,1246.41,North
+2504,2026-01-06,Charlie Brown,Toys,7,58.73,411.10999999999996,East
+1957,2026-02-21,Bob Smith,Electronics,1,464.79,464.79,East
+2312,02/10/2026,Alice Johnson,Sports,9,15.01,135.09,North
+2198,"Feb 23, 2026",David Wilson,Toys,4,115.1,460.4,West
+3531,2026-01-17,Bob Smith,Toys,3,475.16,1425.48,South
+2532,02/06/2026,Alice Johnson,sport,3,438.65,1315.9499999999998,East
+3616,2026-01-04,Henry Ford,,5,249.18,1245.9,East
+2607,2026-03-10,alice johnson,Sports,3,328.72,986.1600000000001,East
+2687,2026-03-24,David Wilson,Home & Garden,10,212.88,2128.8,West
+1411,02/24/2026,Henry Ford,Apparel,6,399.87,2399.2200000000003,South
+2405,01/19/2026,Frank Miller,Apparel,7,367.17,2570.19,East
+2934,2026-02-28,Ivy League,Toys,7,362.8,2539.6,West
+3621,2026-03-08,Ivy League,Toys,1,315.58,315.58,North
+1146,"Mar 12, 2026",David Wilson,Toys,7,93.06,651.4200000000001,South
+4037,02/15/2026,eve online,Home & Garden,3,499.79,1499.3700000000001,East
+3056,"Feb 18, 2026",null,Home & Garden,10,137.87,1378.7,North
+2582,2026-01-27,Henry Ford,Home & Garden,2,272.87,545.74,east
+1246,01/07/2026,jack sparrow,Electronics,6,464.74,2788.44,North
+2702,"Feb 02, 2026",Grace Lee,Toys,6,69.84,419.04,South
+3345,2026-02-04,charlie brown,Apparel,4,136.11,544.44,North
+2034,03/10/2026,Eve Online,Electronics,1,71.1,71.1,South
+4059,2026-03-20,Alice Johnson,Apparel,1,59.12,59.12,North
+3966,"Feb 06, 2026",Bob Smith,sport,8,396.82,3174.56,North
+3674,"Jan 15, 2026",Ivy League,Apparel,9,999999,8999991.0,West
+4045,2026-02-12,Eve Online,Home & Garden,3,380.5,1141.5,East
+1931,2026-03-20,David Wilson,Sports,9,126.91,1142.19,South
+1114,2026-01-21,Henry Ford,Toys,6,478.78,2872.68,West
+2019,2026-03-04,Ivy League,Toys,4,449.39,1797.56,South
+3972,2026-02-05,Grace Lee,Toys,3,173.71,521.13,South
+1633,2026-01-04,Frank Miller,Toys,7,399.71,2797.97,north
+3084,2026-02-24,Bob Smith,Electronics,1,263.52,263.52,South
+1498,"Jan 20, 2026",Bob Smith,Toys,4,242.64,970.56,West
+1937,2026-03-04,David Wilson,Home & Garden,7,142.12,994.84,West
+1415,01/26/2026,null,Toys,1,482.26,482.26,South
+3625,2026-02-10,Bob Smith,Toys,10,482.98,4829.8,east
+1637,2026-01-09,Henry Ford,Toys,7,393.38,2753.66,South
+1720,2026-02-03,Bob Smith,Apparel,3,166.32,498.96,North
+3197,"Feb 15, 2026",Jack Sparrow,Sports,5,305.99,1529.95,East
+1288,2026-02-06,Alice Johnson,Home & Garden,3,37.46,112.38,North
+1757,2026-02-09,Henry Ford,Electronics,9,193.0,1737.0,North
+3599,2026-02-04,Jack Sparrow,Toys,3,246.02,738.0600000000001,East
+3125,"Jan 03, 2026",Henry Ford,Home & Garden,8,360.88,2887.04,North
+2041,"Jan 31, 2026",Jack Sparrow,Electronics,2,34.78,69.56,north
+3480,2026-03-30,Jack Sparrow,Home & Garden,9,250.93,2258.37,East
+1645,2026-02-07,Charlie Brown,Sports,10,176.25,1762.5,East
+1484,01/20/2026,Frank Miller,Sports,8,303.88,2431.04,West
+3772,2026-01-17,Eve Online,,2,488.01,976.02,East
+1596,2026-03-15,David Wilson,Home & Garden,-1,242.99,-242.99,West
+2639,"Feb 13, 2026",David Wilson,Toys,5,232.35,1161.75,North
+3471,2026-03-04,Eve Online,Apparel,4,141.06,564.24,South
+3250,2026-01-20,Frank Miller,Sports,1,273.3,273.3,South
+2068,2026-01-25,null,Apparel,1,382.64,382.64,North
+2942,2026-03-15,jack sparrow,Apparel,6,280.11,1680.66,East
+2647,2026-02-09,Ivy League,Home & Garden,6,233.74,1402.44,East
+4046,2026-02-21,Eve Online,Sports,2,312.52,625.04,West
+2395,03/24/2026,Jack Sparrow,Sports,6,200.29,1201.74,West
+3387,2026-03-09,Jack Sparrow,Sports,4,62.59,250.36,West
+1671,02/13/2026,David Wilson,Toys,9,130.02,1170.18,South
+1652,"Jan 24, 2026",Jack Sparrow,Toys,7,313.14,2191.98,East
+2622,02/02/2026,,Toys,8,178.15,1425.2,South
+2700,"Mar 17, 2026",Charlie Brown,Apparel,3,95.37,286.11,North
+2262,02/25/2026,null,Electronics,5,68.36,341.8,North
+2308,2026-01-28,David Wilson,electrncs,3,285.97,857.9100000000001,West
+1086,2026-03-02,Grace Lee,Sports,3,417.36,1252.08,South
+3181,2026-03-13,charlie brown,Sports,7,429.62,3007.34,North
+2029,03/06/2026,null,Electronics,5,96.31,481.55,South
+3586,2026-03-13,Eve Online,Electronics,6,90.19,541.14,E
+4040,2026-01-24,Henry Ford,Sports,8,486.05,3888.4,East
+1313,03/08/2026,Ivy League,Sports,3,331.55,994.6500000000001,West
+2200,02/22/2026,David Wilson,Home & Garden,-1,371.21,-371.21,South
+3025,2026-02-15,Charlie Brown,,10,123.44,1234.4,West
+1621,2026-03-28,Henry Ford,Electronics,10,244.18,2441.8,south
+2571,2026-03-23,Bob Smith,Home & Garden,6,482.03,2892.18,West
+1566,2026-01-29,Jack Sparrow,Electronics,7,nan,,South
+2837,2026-01-30,Ivy League,Electronics,-1,400.36,-400.36,South
+2334,2026-03-27,null,Apparel,6,59.04,354.24,East
+3413,"Mar 11, 2026",Ivy League,Apparel,9,338.92,3050.28,North
+3385,2026-01-15,David Wilson,Apparel,3,442.95,1328.85,East
+3132,02/04/2026,Frank Miller,Apparel,3,229.83,689.49,North
+3846,"Jan 10, 2026",Henry Ford,Apparel,6,191.96,1151.76,West
+2688,2026-03-06,Henry Ford,Sports,7,423.31,2963.17,East
+1745,"Mar 08, 2026",David Wilson,Sports,3,29.71,89.13,West
+1195,"Feb 17, 2026",Frank Miller,Toys,2,416.12,832.24,West
+2152,2026-01-15,Bob Smith,Sports,3,206.63,619.89,West
+3135,2026-03-11,Alice Johnson,Apparel,6,297.95,1787.6999999999998,East
+1963,"Jan 21, 2026",Frank Miller,Sports,10,164.39,1643.8999999999999,East
+1802,03/15/2026,Bob Smith,Toys,6,456.81,2740.86,North
+2619,"Jan 03, 2026",Grace Lee,Toys,2,424.68,849.36,North
+1241,2026-03-10,David Wilson,Sports,9,88.09,792.8100000000001,North
+3068,03/23/2026,alice johnson,Home & Garden,8,349.43,2795.44,East
+3032,2026-02-12,charlie brown,Sports,1,471.36,471.36,East
+1644,2026-03-04,Jack Sparrow,Apparel,6,481.77,2890.62,North
+1924,02/19/2026,Grace Lee,Sports,4,314.33,1257.32,South
+2007,2026-03-02,Charlie Brown,Electronics,2,27.24,54.48,East
+3297,2026-03-13,david wilson,Sports,2,166.69,333.38,East
+2637,"Feb 03, 2026",Jack Sparrow,Home & Garden,9,324.53,2920.7699999999995,north
+1120,2026-02-22,Charlie Brown,Toys,5,104.48,522.4,West
+2777,2026-01-11,,Sports,6,129.46,776.76,South
+3762,2026-02-23,,Apparel,6,13.48,80.88,North
+1822,2026-02-15,Eve Online,Sports,3,455.5,1366.5,North
+3629,2026-01-12,Charlie Brown,Home & Garden,4,82.13,328.52,South
+1874,02/01/2026,Alice Johnson,Sports,7,230.42,1612.9399999999998,East
+1134,2026-03-13,Henry Ford,Sports,7,458.41,3208.8700000000003,South
+1255,"Jan 04, 2026",Frank Miller,Electronics,5,293.53,1467.6499999999999,East
+3734,2026-02-13,Ivy League,Toys,6,265.0,1590.0,W
+4102,2026-02-17,grace lee,Sports,6,312.26,1873.56,East
+1062,2026-03-20,Bob Smith,Apparel,5,nan,,North
+2358,2026-03-30,Henry Ford,Apparel,4,308.92,1235.68,North
+3802,2026-01-26,Ivy League,Toys,8,188.26,1506.08,South
+3706,2026-01-20,Bob Smith,Home & Garden,1,149.56,149.56,North
+1679,03/11/2026,Bob Smith,Apparel,8,138.9,1111.2,West
+4010,"Jan 03, 2026",Grace Lee,Electronics,10,145.04,1450.3999999999999,West
+1741,"Jan 03, 2026",Jack Sparrow,Home & Garden,10,15.91,159.1,South
+2211,2026-02-07,Ivy League,Home & Garden,8,489.59,3916.72,south
+4035,2026-02-06,Charlie Brown,Home & Garden,1,332.25,332.25,South
+1444,2026-03-13,Ivy League,Home & Garden,8,205.84,1646.72,North
+1567,2026-02-25,Alice Johnson,Toys,9,356.8,3211.2000000000003,West
+2873,2026-03-09,ivy league,Apparel,7,80.45,563.15,North
+3648,2026-01-17,Ivy League,Electronics,4,334.63,1338.52,North
+2717,"Jan 31, 2026",Ivy League,Electronics,4,487.47,1949.88,East
+2392,2026-02-18,Bob Smith,Home & Garden,1,43.25,43.25,South
+1294,2026-03-21,null,Apparel,9,195.73,1761.57,North
+3273,03/18/2026,Alice Johnson,Home & Garden,9,232.84,2095.56,West
+1489,2026-03-18,david wilson,electrncs,3,427.24,1281.72,East
+1493,2026-03-23,Ivy League,Electronics,4,58.22,232.88,East
+1690,2026-03-22,Eve Online,Home & Garden,9,374.31,3368.79,West
+3716,2026-02-17,Frank Miller,sport,5,141.82,709.0999999999999,West
+1602,01/22/2026,Ivy League,Apparel,4,429.61,1718.44,North
+2911,"Jan 11, 2026",Ivy League,Sports,10,234.16,2341.6,North
+2014,2026-01-07,Charlie Brown,Toys,3,nan,,north
+3486,2026-02-13,Henry Ford,Sports,2,119.43,238.86,North
+2993,2026-03-05,Frank Miller,Toys,5,370.32,1851.6,West
+2187,2026-02-18,charlie brown,Sports,10,85.27,852.6999999999999,East
+1274,2026-02-22,frank miller,Apparel,8,488.49,3907.92,South
+2573,2026-01-08,Henry Ford,Electronics,6,25.92,155.52,East
+2361,02/28/2026,Ivy League,Apparel,10,46.11,461.1,East
+3365,02/10/2026,Henry Ford,Apparel,3,127.6,382.79999999999995,South
+2526,2026-02-19,Alice Johnson,Toys,2,461.87,923.74,North
+3666,2026-02-04,Bob Smith,,10,294.37,2943.7,South
+3436,2026-03-06,Jack Sparrow,Sports,9,468.79,4219.110000000001,West
+1337,2026-03-06,Frank Miller,Apparel,1,42.03,42.03,West
+3584,2026-01-25,Jack Sparrow,Home & Garden,6,78.67,472.02,West
+3576,2026-03-11,Jack Sparrow,Home & Garden,7,336.44,2355.08,North
+2184,2026-01-15,Charlie Brown,Apparel,5,299.64,1498.1999999999998,East
+2337,2026-01-26,Alice Johnson,Electronics,4,nan,,East
+1945,2026-03-02,,Sports,3,124.77,374.31,South
+1060,"Jan 10, 2026",Alice Johnson,Home & Garden,1,293.99,293.99,West
+3792,2026-03-11,Bob Smith,Apparel,9,336.0,3024.0,North
+3450,2026-01-29,Bob Smith,Toys,5,186.89,934.4499999999999,West
+1068,2026-01-11,David Wilson,Toys,9,157.8,1420.2,North
+2389,2026-01-05,Ivy League,Toys,5,463.61,2318.05,East
+3040,2026-01-20,Henry Ford,Toys,5,73.14,365.7,North
+2598,2026-02-10,Jack Sparrow,Home & Garden,4,249.12,996.48,West
+3664,01/21/2026,Jack Sparrow,Apparel,1,382.81,382.81,North
+2070,2026-02-21,henry ford,Home & Garden,7,179.4,1255.8,South
+2459,2026-03-25,David Wilson,Sports,3,76.48,229.44,South
+2503,2026-01-05,Frank Miller,Electronics,3,32.09,96.27000000000001,South
+3328,02/24/2026,David Wilson,Home & Garden,2,51.2,102.4,North
+1150,2026-01-30,Charlie Brown,Apparel,2,230.04,460.08,West
+3289,2026-02-24,,Apparel,7,427.77,2994.39,West
+3086,2026-01-25,null,Apparel,1,408.64,408.64,West
+2516,2026-03-26,Charlie Brown,Apparel,8,97.87,782.96,West
+3582,2026-03-28,David Wilson,Electronics,4,87.34,349.36,West
+3287,2026-01-14,Alice Johnson,Home & Garden,3,466.93,1400.79,East
+1859,2026-02-28,Charlie Brown,Home & Garden,8,230.88,1847.04,East
+3395,2026-01-18,David Wilson,Sports,3,276.15,828.4499999999999,East
+3193,2026-01-22,Alice Johnson,Toys,4,263.84,1055.36,east
+3572,"Mar 18, 2026",Henry Ford,Toys,4,319.55,1278.2,North
+1366,2026-01-27,grace lee,Sports,10,348.92,3489.2000000000003,South
+2432,2026-03-22,Grace Lee,Apparel,2,33.07,66.14,North
+2364,2026-01-12,ivy league,sport,9,474.29,4268.610000000001,North
+2779,01/20/2026,Ivy League,Home & Garden,6,485.18,2911.08,West
+1689,2026-03-05,Eve Online,,2,257.21,514.42,North
+3620,2026-02-28,Frank Miller,Toys,6,58.14,348.84000000000003,North
+2818,2026-03-22,Jack Sparrow,Electronics,1,468.97,468.97,West
+1369,"Jan 07, 2026",Henry Ford,Toys,7,107.39,751.73,east
+1841,01/19/2026,null,Sports,1,242.14,242.14,East
+2189,2026-03-22,Eve Online,Sports,7,194.72,1363.04,North
+1175,2026-02-25,Henry Ford,Apparel,1,254.81,254.81,East
+1617,2026-01-02,Jack Sparrow,Electronics,5,74.22,371.1,W
+3093,2026-02-06,Ivy League,Toys,10,148.45,1484.5,East
+3383,2026-01-25,Henry Ford,Electronics,9,24.62,221.58,south
+1082,2026-02-13,Frank Miller,Electronics,1,131.39,131.39,South
+3989,2026-01-03,Henry Ford,Sports,4,460.64,1842.56,South
+2030,2026-02-27,Charlie Brown,Electronics,6,497.34,2984.04,S
+3542,2026-02-14,Ivy League,Apparel,8,401.58,3212.64,West
+1300,2026-02-13,Grace Lee,electrncs,5,301.92,1509.6000000000001,North
+2472,2026-02-25,Bob Smith,Electronics,7,354.23,2479.61,South
+1283,2026-01-27,Charlie Brown,Toys,10,302.82,3028.2,South
+3028,"Mar 05, 2026",Bob Smith,Toys,9,155.61,1400.4900000000002,South
+3805,2026-01-01,Henry Ford,Home & Garden,2,232.94,465.88,North
+1609,"Feb 17, 2026",Bob Smith,Sports,7,445.96,3121.72,West
+2813,2026-01-13,Jack Sparrow,Toys,1,346.56,346.56,South
+2271,2026-02-24,Charlie Brown,Apparel,1,53.97,53.97,North
+3191,01/09/2026,,Toys,3,282.93,848.79,West
+1661,2026-02-11,Eve Online,electrncs,1,455.93,455.93,East
+3932,2026-01-27,Charlie Brown,sport,5,294.38,1471.9,West
+3008,"Jan 26, 2026",Ivy League,Toys,10,115.65,1156.5,East
+2177,"Jan 17, 2026",,Toys,8,93.61,748.88,east
+3627,03/05/2026,frank miller,Home & Garden,5,135.47,677.35,South
+1412,2026-03-16,Alice Johnson,Toys,10,254.61,2546.1000000000004,South
+3573,2026-02-16,Eve Online,Home & Garden,4,419.18,1676.72,south
+1099,2026-01-12,Charlie Brown,Apparel,9,67.7,609.3000000000001,West
+2466,2026-03-14,Eve Online,Sports,8,462.65,3701.2,West
+1744,2026-03-02,Frank Miller,Toys,5,281.11,1405.5500000000002,north
+1559,2026-01-06,Frank Miller,Apparel,7,245.29,1717.03,North
+1480,2026-01-30,Grace Lee,Electronics,-1,284.04,-284.04,North
+1072,2026-03-12,Eve Online,Toys,6,60.76,364.56,East
+2306,2026-03-20,,sport,10,399.41,3994.1000000000004,West
+2742,2026-01-24,alice johnson,Home & Garden,7,33.62,235.33999999999997,North
+2157,2026-02-02,Ivy League,Toys,9,215.97,1943.73,West
+2437,"Mar 21, 2026",Ivy League,Toys,1,295.56,295.56,North
+1595,2026-01-25,Bob Smith,Sports,5,208.48,1042.3999999999999,North
+1402,"Feb 05, 2026",Frank Miller,Sports,2,124.11,248.22,West
+3195,2026-03-27,Ivy League,Toys,8,480.86,3846.88,South
+1949,02/06/2026,Henry Ford,Electronics,3,451.41,1354.23,North
+3067,01/17/2026,charlie brown,Toys,2,225.84,451.68,South
+2518,2026-03-30,Henry Ford,Toys,3,193.05,579.1500000000001,West
+1668,"Jan 15, 2026",Alice Johnson,electrncs,6,260.29,1561.7400000000002,South
+1218,2026-02-18,Charlie Brown,Electronics,5,474.75,2373.75,North
+2962,2026-02-28,Bob Smith,Apparel,2,187.36,374.72,South
+3425,"Feb 27, 2026",Ivy League,Electronics,9,435.21,3916.89,East
+3825,"Jan 16, 2026",Charlie Brown,Apparel,10,227.67,2276.7,East
+2659,2026-01-24,Bob Smith,Apparel,4,323.41,1293.64,W
+3264,2026-01-20,Grace Lee,Sports,6,89.4,536.4000000000001,North
+1207,2026-02-14,frank miller,sport,6,413.52,2481.12,East
+2826,2026-02-10,Henry Ford,Apparel,3,92.74,278.21999999999997,North
+3145,2026-01-29,Henry Ford,Sports,7,212.03,1484.21,South
+1777,"Feb 20, 2026",Henry Ford,Apparel,3,363.56,1090.68,East
+2340,2026-02-09,Bob Smith,Home & Garden,2,264.54,529.08,East
+1789,2026-02-21,Charlie Brown,Apparel,5,310.58,1552.8999999999999,North
+1424,2026-03-02,Bob Smith,Apparel,5,353.62,1768.1,south
+2491,2026-01-10,Frank Miller,Sports,2,310.5,621.0,east
+3936,2026-02-15,Ivy League,Apparel,9,383.86,3454.7400000000002,South
+3310,01/29/2026,Ivy League,Home & Garden,10,457.76,4577.6,west
+3245,2026-01-03,David Wilson,Sports,7,47.35,331.45,East
+2435,"Mar 07, 2026",Frank Miller,Sports,9,244.44,2199.96,North
+2348,03/21/2026,Jack Sparrow,Home & Garden,7,297.78,2084.46,South
+1517,"Mar 30, 2026",Jack Sparrow,Toys,9,366.06,3294.54,South
+3608,2026-02-14,alice johnson,Electronics,1,361.03,361.03,East
+4069,"Mar 21, 2026",Henry Ford,Electronics,4,134.79,539.16,East
+2692,2026-03-09,,Apparel,4,260.49,1041.96,West
+2597,2026-01-01,Henry Ford,Sports,7,432.17,3025.19,East
+3984,2026-03-10,henry ford,electrncs,2,316.52,633.04,South
+1568,"Jan 15, 2026",eve online,Sports,1,324.78,324.78,East
+1360,2026-01-30,bob smith,,2,443.75,887.5,West
+3614,2026-03-01,null,Sports,10,432.78,4327.799999999999,South
+1759,"Mar 27, 2026",Charlie Brown,Home & Garden,3,999999,2999997.0,N
+3885,"Mar 20, 2026",David Wilson,Apparel,10,260.04,2600.4,West
+1127,2026-02-10,Grace Lee,Apparel,7,49.32,345.24,West
+2549,2026-01-10,Bob Smith,Home & Garden,7,307.14,2149.98,South
+1214,02/10/2026,Frank Miller,Home & Garden,10,154.09,1540.9,East
+4077,01/14/2026,grace lee,Home & Garden,10,151.66,1516.6,West
+3308,2026-03-28,,Sports,7,162.68,1138.76,South
+3690,03/19/2026,Henry Ford,Apparel,1,354.71,354.71,West
+2473,2026-02-28,null,Apparel,3,181.45,544.3499999999999,North
+1725,2026-01-15,Bob Smith,,6,464.45,2786.7,North
+3812,2026-02-06,Henry Ford,sport,6,217.31,1303.8600000000001,North
+1049,2026-01-01,Ivy League,Apparel,1,101.92,101.92,West
+2341,2026-03-17,Frank Miller,Electronics,9,198.68,1788.1200000000001,west
+1887,2026-02-09,Frank Miller,Home & Garden,5,131.9,659.5,west
+3165,2026-01-24,Bob Smith,Toys,10,412.17,4121.7,South
+2947,2026-03-10,Ivy League,Home & Garden,8,460.02,3680.16,North
+1516,"Jan 08, 2026",Frank Miller,Apparel,3,240.65,721.95,West
+3415,01/07/2026,Ivy League,Electronics,7,278.28,1947.9599999999998,East
+1139,2026-01-24,Ivy League,Home & Garden,5,399.52,1997.6,East
+3418,2026-02-04,David Wilson,Home & Garden,2,407.33,814.66,East
+3731,2026-01-23,Jack Sparrow,Toys,4,45.1,180.4,East
+3810,01/10/2026,David Wilson,Home & Garden,3,306.04,918.1200000000001,South
+1463,"Jan 05, 2026",Henry Ford,Home & Garden,3,356.53,1069.59,North
+1499,2026-01-03,Bob Smith,Apparel,4,124.19,496.76,East
+2233,2026-02-16,,Home & Garden,4,364.52,1458.08,North
+1594,2026-01-15,Frank Miller,Toys,10,389.36,3893.6000000000004,North
+1450,"Jan 12, 2026",Frank Miller,Sports,8,nan,,East
+4025,2026-02-25,Alice Johnson,Home & Garden,6,59.44,356.64,West
+3836,2026-01-25,Frank Miller,Home & Garden,5,356.77,1783.85,South
+1312,2026-02-07,Jack Sparrow,Sports,4,290.72,1162.88,West
+3479,2026-03-05,Bob Smith,Toys,3,177.77,533.3100000000001,East
+2537,2026-03-11,Charlie Brown,Home & Garden,7,344.25,2409.75,South
+1451,03/23/2026,Frank Miller,Home & Garden,2,140.35,280.7,South
+2481,2026-02-18,Bob Smith,Apparel,10,499.39,4993.9,north
+1890,2026-02-13,charlie brown,Apparel,3,122.25,366.75,east
+1658,03/13/2026,David Wilson,Apparel,6,392.3,2353.8,East
+2506,2026-03-17,Bob Smith,Home & Garden,7,151.92,1063.4399999999998,East
+3967,2026-01-06,Ivy League,Apparel,10,105.73,1057.3,South
+1524,"Mar 29, 2026",henry ford,Toys,3,999999,2999997.0,North
+1999,2026-01-20,Alice Johnson,Toys,9,10.32,92.88,East
+1389,02/14/2026,Charlie Brown,Sports,7,151.84,1062.88,South
+2476,01/05/2026,Charlie Brown,Electronics,9,285.29,2567.61,S
+3240,02/13/2026,Grace Lee,Home & Garden,8,449.07,3592.56,East
+2191,01/11/2026,Ivy League,Sports,9,214.41,1929.69,West
+1992,2026-02-09,David Wilson,Toys,1,251.48,251.48,West
+1901,2026-01-13,Jack Sparrow,Sports,3,219.19,657.5699999999999,W
+2923,2026-02-22,,,5,468.45,2342.25,South
+1758,"Jan 09, 2026",Bob Smith,Toys,9,424.69,3822.21,South
+1729,2026-02-13,,Sports,7,135.29,947.03,South
+1673,"Feb 19, 2026",Grace Lee,Apparel,3,207.14,621.42,East
+2293,2026-01-23,Jack Sparrow,Home & Garden,5,279.48,1397.4,South
+2824,2026-02-26,frank miller,Home & Garden,6,350.48,2102.88,East
+1077,2026-02-04,Alice Johnson,Apparel,8,461.37,3690.96,North
+2907,03/08/2026,Eve Online,Home & Garden,7,476.5,3335.5,West
+1042,2026-03-26,Eve Online,Apparel,8,176.95,1415.6,west
+1850,"Feb 01, 2026",Grace Lee,Electronics,8,24.12,192.96,E
+1368,2026-01-05,Frank Miller,Home & Garden,7,133.18,932.26,south
+2937,2026-01-23,Ivy League,Electronics,3,255.57,766.71,East
+2151,03/25/2026,bob smith,Electronics,5,204.44,1022.2,North
+2567,2026-03-30,Eve Online,Sports,8,314.02,2512.16,South
+3771,2026-01-16,David Wilson,Electronics,2,40.09,80.18,West
+1064,2026-02-22,Henry Ford,Home & Garden,10,373.71,3737.1,West
+1191,03/19/2026,Frank Miller,Electronics,3,297.44,892.3199999999999,North
+3230,2026-02-28,charlie brown,,10,999999,9999990.0,West
+3939,2026-03-07,Grace Lee,Toys,5,242.05,1210.25,North
+1174,2026-03-10,Henry Ford,Home & Garden,3,192.22,576.66,East
+2903,2026-01-25,David Wilson,Apparel,1,17.64,17.64,West
+2099,2026-02-16,eve online,Toys,4,451.83,1807.32,North
+1560,2026-03-10,Grace Lee,sport,2,353.56,707.12,West
+3361,2026-01-30,Ivy League,Toys,5,328.13,1640.65,West
+3292,01/22/2026,Bob Smith,Electronics,9,213.33,1919.97,west
+2331,2026-02-07,ivy league,Home & Garden,1,290.5,290.5,North
+2363,"Feb 27, 2026",Jack Sparrow,Sports,4,nan,,South
+1261,"Mar 29, 2026",Grace Lee,Toys,6,438.66,2631.96,West
+3865,2026-03-22,Grace Lee,Sports,10,164.83,1648.3000000000002,South
+2164,"Jan 26, 2026",Eve Online,Sports,5,394.93,1974.65,East
+4024,01/27/2026,Henry Ford,sport,5,238.44,1192.2,East
+3370,2026-03-18,Frank Miller,Sports,5,79.81,399.05,South
+1762,2026-01-20,,Home & Garden,4,388.45,1553.8,S
+2661,2026-03-11,Alice Johnson,Electronics,3,130.28,390.84000000000003,South
+1508,2026-03-06,Charlie Brown,electrncs,9,62.77,564.9300000000001,West
+1166,2026-03-27,Frank Miller,Home & Garden,6,335.61,2013.66,North
+3602,01/06/2026,Frank Miller,Electronics,6,121.38,728.28,south
+1406,01/31/2026,Henry Ford,Electronics,9,345.83,3112.47,West
+3541,01/03/2026,grace lee,Electronics,8,180.45,1443.6,North
+2914,01/21/2026,Frank Miller,Apparel,7,160.65,1124.55,North
+1103,2026-01-15,Charlie Brown,Home & Garden,6,474.27,2845.62,South
+3718,2026-03-03,Ivy League,Apparel,10,29.32,293.2,West
+1894,2026-03-19,Grace Lee,Toys,9,238.64,2147.7599999999998,West
+4048,2026-01-25,Frank Miller,Electronics,4,421.9,1687.6,E
+2752,2026-02-10,Henry Ford,Toys,1,480.12,480.12,South
+2214,02/11/2026,Charlie Brown,Sports,10,13.88,138.8,North
+4044,"Mar 14, 2026",Eve Online,Sports,8,88.01,704.08,South
+2658,2026-03-16,David Wilson,Toys,10,152.03,1520.3,S
+1152,2026-03-14,Jack Sparrow,Toys,8,193.32,1546.56,South
+3910,02/19/2026,Bob Smith,Home & Garden,6,54.63,327.78000000000003,East
+2583,2026-01-07,frank miller,electrncs,4,147.6,590.4,South
+3445,"Mar 01, 2026",Henry Ford,Electronics,3,357.46,1072.3799999999999,West
+3879,2026-03-08,Grace Lee,Apparel,5,264.22,1321.1000000000001,North
+1520,2026-03-20,Alice Johnson,Sports,10,233.18,2331.8,E
+3713,2026-02-04,David Wilson,Toys,10,317.68,3176.8,South
+3209,2026-02-02,alice johnson,Home & Garden,6,999999,5999994.0,North
+3975,03/22/2026,Eve Online,Sports,5,449.58,2247.9,North
+3079,02/27/2026,Bob Smith,Home & Garden,6,280.44,1682.6399999999999,West
+2822,2026-02-26,Frank Miller,sport,1,366.74,366.74,East
+1271,2026-03-22,Eve Online,Electronics,6,47.25,283.5,West
+2991,2026-02-10,Jack Sparrow,Apparel,7,259.11,1813.77,east
+1309,2026-03-18,Eve Online,Electronics,1,42.63,42.63,West
+1212,2026-01-29,Grace Lee,Apparel,1,295.68,295.68,West
+3737,2026-01-18,Bob Smith,Apparel,3,447.67,1343.01,East
+3891,2026-01-26,Bob Smith,Electronics,6,140.37,842.22,North
+1495,2026-03-26,David Wilson,sport,4,262.75,1051.0,West
+1205,2026-03-23,Bob Smith,Sports,5,487.37,2436.85,South
+2434,2026-02-02,Henry Ford,Electronics,8,125.7,1005.6,West
+2135,2026-02-11,Eve Online,Sports,3,178.2,534.5999999999999,North
+1868,2026-02-17,Grace Lee,Sports,1,158.12,158.12,West
+1305,2026-02-08,Charlie Brown,Sports,9,107.07,963.6299999999999,West
+2849,2026-01-31,Henry Ford,Toys,2,451.67,903.34,North
+3514,2026-01-14,Jack Sparrow,Home & Garden,1,473.91,473.91,West
+2988,2026-01-03,Jack Sparrow,,8,336.49,2691.92,West
+4083,2026-03-10,Grace Lee,Apparel,-1,301.33,-301.33,South
+2534,2026-01-14,null,Toys,4,10.54,42.16,west
+1843,2026-01-14,Alice Johnson,Apparel,6,237.82,1426.92,North
+2987,2026-03-12,null,electrncs,5,414.5,2072.5,West
+2838,2026-03-04,grace lee,Electronics,7,367.03,2569.21,East
+1341,2026-02-26,David Wilson,Home & Garden,10,399.23,3992.3,East
+3853,02/04/2026,Jack Sparrow,Sports,9,298.0,2682.0,North
+1383,02/24/2026,frank miller,Home & Garden,6,229.73,1378.3799999999999,South
+2538,03/02/2026,Henry Ford,Electronics,5,244.34,1221.7,East
+1211,2026-03-04,Eve Online,Home & Garden,4,83.47,333.88,East
+2957,2026-01-02,Frank Miller,Apparel,7,97.78,684.46,West
+2638,2026-03-25,Eve Online,Apparel,10,272.16,2721.6000000000004,South
+3619,2026-02-22,David Wilson,Electronics,6,62.04,372.24,north
+4041,2026-01-17,Bob Smith,Toys,4,209.45,837.8,south
+2349,2026-02-01,Jack Sparrow,Electronics,5,185.81,929.05,North
+3403,2026-02-03,Eve Online,Toys,6,231.81,1390.8600000000001,East
+1824,2026-03-03,Bob Smith,Home & Garden,1,314.71,314.71,West
+1680,2026-02-19,,Toys,6,447.21,2683.2599999999998,North
+1180,"Feb 17, 2026",Charlie Brown,Home & Garden,1,461.42,461.42,North
+1253,2026-02-08,Jack Sparrow,,8,255.55,2044.4,South
+3502,03/25/2026,Grace Lee,sport,1,348.48,348.48,North
+1580,03/26/2026,Charlie Brown,Home & Garden,3,419.27,1257.81,West
+1278,2026-03-20,Alice Johnson,Apparel,6,435.01,2610.06,North
+1289,2026-01-25,Henry Ford,Sports,4,235.81,943.24,North
+3012,2026-03-24,Ivy League,Sports,5,268.89,1344.4499999999998,north
+1993,2026-02-18,,Toys,1,188.89,188.89,South
+3236,2026-02-15,bob smith,Electronics,10,117.02,1170.2,East
+3914,"Mar 07, 2026",Alice Johnson,Home & Garden,10,77.67,776.7,East
+1039,2026-02-17,David Wilson,Apparel,8,398.54,3188.32,West
+2390,"Jan 28, 2026",Eve Online,Home & Garden,7,86.88,608.16,West
+2920,2026-03-13,Frank Miller,Electronics,9,177.99,1601.91,West
+1270,2026-03-17,Henry Ford,Toys,8,nan,,North
+3417,2026-01-26,Ivy League,Sports,9,465.14,4186.26,W
+1474,2026-03-11,Henry Ford,,5,251.49,1257.45,North
+3519,2026-01-23,null,Toys,5,315.52,1577.6,South
+1614,2026-02-08,Charlie Brown,Home & Garden,-1,185.29,-185.29,West
+1111,03/01/2026,Eve Online,Toys,9,415.86,3742.7400000000002,East
+2391,2026-03-20,Grace Lee,sport,9,217.3,1955.7,East
+1220,2026-01-05,Alice Johnson,Electronics,1,347.98,347.98,North
+2422,2026-03-14,Henry Ford,Apparel,9,224.03,2016.27,east
+1083,2026-03-04,Frank Miller,Electronics,5,133.48,667.4,west
+1873,"Jan 13, 2026",Charlie Brown,Electronics,9,495.03,4455.2699999999995,West
+3179,2026-02-12,Jack Sparrow,Toys,9,98.66,887.9399999999999,East
+1461,2026-02-27,Eve Online,Home & Garden,3,411.37,1234.1100000000001,South
+1404,2026-02-07,Frank Miller,Sports,10,315.38,3153.8,East
+1551,01/31/2026,Bob Smith,Electronics,2,90.91,181.82,South
+3483,"Jan 17, 2026",Ivy League,Apparel,9,378.78,3409.0199999999995,South
+3374,2026-01-06,Frank Miller,Home & Garden,2,427.57,855.14,West
+3038,2026-02-13,Bob Smith,Home & Garden,1,132.28,132.28,South
+3246,2026-01-22,Alice Johnson,Home & Garden,10,42.32,423.2,North
+1699,2026-02-24,David Wilson,Electronics,2,368.02,736.04,South
+4103,2026-02-07,Bob Smith,Apparel,8,56.86,454.88,south
+3329,2026-03-25,Eve Online,Toys,10,491.64,4916.4,North
+3146,"Mar 19, 2026",David Wilson,Toys,6,457.52,2745.12,East
+1660,02/18/2026,Eve Online,Home & Garden,5,415.32,2076.6,West
+3929,02/19/2026,Charlie Brown,electrncs,3,35.13,105.39000000000001,South
+1650,2026-02-18,david wilson,Toys,9,182.53,1642.77,West
+1708,2026-02-04,henry ford,Toys,10,nan,,North
+2603,01/25/2026,Grace Lee,Sports,3,356.27,1068.81,North
+3715,01/21/2026,Bob Smith,Sports,4,79.78,319.12,N
+3640,2026-01-30,David Wilson,Home & Garden,9,269.06,2421.54,South
+3401,2026-02-28,Frank Miller,Electronics,8,73.98,591.84,East
+2424,2026-03-28,Frank Miller,Toys,10,380.8,3808.0,West
+2216,03/10/2026,jack sparrow,Electronics,4,203.25,813.0,North
+2913,2026-01-10,Ivy League,Electronics,3,209.03,627.09,S
+2924,2026-03-20,Ivy League,Home & Garden,7,320.96,2246.72,E
+4070,02/15/2026,Grace Lee,Home & Garden,9,319.47,2875.2300000000005,East
+4015,2026-03-08,David Wilson,Sports,-1,169.64,-169.64,West
+1314,"Feb 10, 2026",Eve Online,Apparel,3,391.76,1175.28,East
+4064,03/01/2026,Frank Miller,Electronics,5,79.41,397.04999999999995,South
+2427,2026-01-17,Jack Sparrow,Electronics,7,165.02,1155.14,north
+3978,2026-03-05,Bob Smith,Toys,1,248.96,248.96,East
+1153,"Mar 22, 2026",Charlie Brown,Home & Garden,6,233.11,1398.66,East
+2792,2026-02-24,Bob Smith,Home & Garden,6,300.98,1805.88,East
+3161,03/21/2026,Frank Miller,Apparel,8,461.11,3688.88,West
+3371,2026-01-25,frank miller,Electronics,2,332.6,665.2,South
+2105,02/09/2026,frank miller,,5,352.33,1761.6499999999999,East
+1692,2026-02-05,Bob Smith,Home & Garden,3,406.74,1220.22,East
+3003,2026-02-15,Bob Smith,Toys,3,303.86,911.58,North
+1860,2026-03-14,jack sparrow,Sports,7,50.05,350.34999999999997,S
+3840,2026-01-15,Frank Miller,Electronics,7,nan,,South
+1684,2026-02-11,Henry Ford,Home & Garden,6,351.51,2109.06,North
+1273,2026-03-24,Jack Sparrow,Home & Garden,10,435.7,4357.0,West
+3465,2026-03-26,Charlie Brown,Home & Garden,2,216.36,432.72,North
+4055,2026-02-01,Alice Johnson,Apparel,3,357.49,1072.47,south
+3766,2026-01-31,Eve Online,Toys,2,75.99,151.98,North
+1326,03/01/2026,Eve Online,Toys,3,311.0,933.0,East
+1600,2026-03-22,Ivy League,Home & Garden,3,234.82,704.46,North
+3176,2026-01-02,Bob Smith,Toys,4,342.06,1368.24,South
+3916,2026-03-02,null,,4,116.71,466.84,West
+1666,2026-01-31,david wilson,Electronics,5,17.9,89.5,East
+3628,2026-01-10,Frank Miller,Electronics,10,277.38,2773.8,South
+1009,02/17/2026,Ivy League,Sports,8,473.96,3791.68,South
+3641,2026-01-04,Bob Smith,Electronics,2,148.35,296.7,West
+2676,2026-03-25,Jack Sparrow,Sports,1,416.73,416.73,South
+1348,2026-02-24,Henry Ford,Toys,10,35.29,352.9,south
+2626,2026-03-10,Frank Miller,Toys,8,33.9,271.2,West
+1943,2026-01-10,David Wilson,Toys,2,404.65,809.3,north
+3773,2026-03-09,Charlie Brown,Toys,4,172.74,690.96,West
+1871,2026-01-26,Charlie Brown,Toys,2,284.24,568.48,west
+2787,01/31/2026,Bob Smith,Toys,3,494.03,1482.09,South
+3954,2026-02-16,null,Toys,4,457.16,1828.64,North
+3638,2026-02-02,Grace Lee,Toys,9,363.02,3267.18,South
+3218,2026-01-06,Frank Miller,Toys,9,141.21,1270.89,South
+2636,2026-03-04,Henry Ford,Electronics,8,369.21,2953.68,East
+3121,2026-03-26,Bob Smith,Home & Garden,3,326.9,980.6999999999999,East
+3705,2026-02-28,Alice Johnson,Electronics,3,177.89,533.67,West
+1085,"Jan 18, 2026",Frank Miller,Apparel,4,499.99,1999.96,South
+3140,01/09/2026,Ivy League,Home & Garden,3,nan,,N
+2877,2026-01-16,Charlie Brown,Home & Garden,1,471.78,471.78,South
+1186,2026-03-08,Frank Miller,Sports,5,147.13,735.65,South
+2062,03/15/2026,Grace Lee,Sports,-1,131.79,-131.79,West
+3675,"Jan 19, 2026",Grace Lee,,5,367.15,1835.75,west
+1494,"Jan 14, 2026",Ivy League,Home & Garden,5,148.1,740.5,N
+3019,2026-02-13,null,Toys,8,302.11,2416.88,South
+1007,2026-03-04,Eve Online,Apparel,8,11.59,92.72,South
+3548,01/15/2026,Jack Sparrow,Sports,6,437.81,2626.86,South
+4097,2026-01-11,Eve Online,Electronics,5,nan,,South
+2270,"Mar 03, 2026",Frank Miller,,5,336.12,1680.6,North
+3983,2026-02-26,Frank Miller,Toys,5,464.36,2321.8,South
+3960,2026-01-31,Frank Miller,electrncs,6,328.59,1971.54,south
+2834,2026-02-23,Eve Online,Home & Garden,7,189.18,1324.26,west
+1618,01/31/2026,Grace Lee,Electronics,8,310.04,2480.32,East
+2296,2026-03-18,,Home & Garden,8,239.6,1916.8,west
+3956,2026-03-15,Jack Sparrow,Apparel,10,226.98,2269.7999999999997,West
+3946,2026-02-16,grace lee,Home & Garden,1,22.37,22.37,South
+3872,2026-03-17,Jack Sparrow,Sports,1,143.55,143.55,West
+3507,2026-01-20,Alice Johnson,Home & Garden,5,429.67,2148.35,South
+2283,2026-01-27,alice johnson,Sports,8,408.51,3268.08,East
+2413,2026-01-01,Frank Miller,Home & Garden,8,345.35,2762.8,East
+3201,2026-03-16,Ivy League,sport,3,247.67,743.01,North
+3001,2026-02-20,henry ford,,4,264.0,1056.0,West
+1885,2026-01-11,Eve Online,Apparel,8,114.56,916.48,West
+1869,2026-02-28,Henry Ford,Apparel,7,20.06,140.42,East
+3358,"Mar 30, 2026",Eve Online,Apparel,7,390.13,2730.91,West
+3006,2026-01-25,Frank Miller,Apparel,7,465.55,3258.85,South
+3635,2026-01-25,Ivy League,Toys,3,355.18,1065.54,North
+2624,2026-01-30,Bob Smith,Apparel,9,nan,,south
+1356,"Feb 02, 2026",Eve Online,Home & Garden,8,44.01,352.08,South
+2162,2026-02-04,Grace Lee,,4,34.28,137.12,East
+2355,"Feb 07, 2026",Charlie Brown,Apparel,7,74.89,524.23,West
+3517,"Jan 19, 2026",Grace Lee,Toys,1,428.72,428.72,east
+3711,2026-01-06,Eve Online,Apparel,9,242.87,2185.83,South
+2275,2026-02-14,Charlie Brown,Apparel,1,259.6,259.6,West
+2890,2026-03-15,Alice Johnson,,4,39.61,158.44,West
+1579,2026-01-23,,,2,125.24,250.48,South
+3319,03/07/2026,Henry Ford,Apparel,5,113.14,565.7,East
+3873,"Mar 05, 2026",Eve Online,Sports,3,413.26,1239.78,North
+2691,"Feb 13, 2026",eve online,Apparel,4,98.62,394.48,East
+1862,"Mar 09, 2026",David Wilson,electrncs,8,80.73,645.84,North
+2546,"Feb 22, 2026",,Sports,10,nan,,North
+3097,2026-01-24,Grace Lee,Apparel,1,496.59,496.59,West
+3380,2026-03-29,Charlie Brown,Sports,5,439.52,2197.6,West
+3378,2026-01-14,Ivy League,electrncs,1,57.73,57.73,north
+1619,2026-01-02,Frank Miller,Apparel,3,53.13,159.39000000000001,south
+1492,2026-01-04,Jack Sparrow,Home & Garden,8,239.1,1912.8,West
+2116,2026-02-22,jack sparrow,Sports,3,300.78,902.3399999999999,North
+2541,"Feb 10, 2026",Grace Lee,Home & Garden,3,21.24,63.72,South
+4085,2026-03-23,Alice Johnson,Electronics,2,371.66,743.32,South
+3050,2026-03-17,Alice Johnson,Toys,4,149.37,597.48,S
+2757,"Feb 06, 2026",Eve Online,Home & Garden,1,332.51,332.51,E
+3935,2026-02-24,Jack Sparrow,Toys,9,287.54,2587.86,East
+3349,"Feb 05, 2026",charlie brown,Toys,1,285.44,285.44,East
+3652,2026-02-16,David Wilson,Home & Garden,7,175.34,1227.38,West
+3493,2026-02-25,alice johnson,Home & Garden,7,405.46,2838.22,South
+3500,2026-01-19,Henry Ford,Toys,2,53.7,107.4,East
+2581,2026-03-01,david wilson,Home & Garden,-1,93.35,-93.35,E
+4031,03/28/2026,Charlie Brown,Apparel,3,474.27,1422.81,South
+2145,01/13/2026,Jack Sparrow,Home & Garden,4,82.7,330.8,South
+3062,2026-02-04,Henry Ford,Home & Garden,8,102.68,821.44,West
+3704,2026-03-01,charlie brown,Sports,1,304.32,304.32,South
+3469,2026-03-21,Bob Smith,Sports,2,466.36,932.72,West
+2696,2026-01-05,Ivy League,Toys,9,34.17,307.53000000000003,West
+3745,2026-01-21,null,Toys,1,395.89,395.89,South
+3295,2026-01-28,Grace Lee,Apparel,6,56.42,338.52,East
+3506,03/04/2026,Ivy League,Toys,9,18.96,170.64000000000001,West
+3408,03/30/2026,ivy league,Electronics,3,256.85,770.5500000000001,West
+2843,2026-02-24,David Wilson,Toys,1,50.14,50.14,South
+3052,01/11/2026,Frank Miller,Toys,9,450.28,4052.5199999999995,South
+2776,2026-02-04,Jack Sparrow,Apparel,5,121.45,607.25,West
+1685,"Mar 28, 2026",Grace Lee,Electronics,5,340.74,1703.7,east
+1158,2026-02-17,null,Home & Garden,10,36.27,362.70000000000005,West
+2592,2026-02-06,jack sparrow,Apparel,1,116.06,116.06,West
+2723,2026-02-04,Jack Sparrow,Apparel,5,93.7,468.5,East
+1215,2026-02-07,Grace Lee,electrncs,3,496.25,1488.75,South
+2072,2026-03-13,David Wilson,Electronics,3,472.79,1418.3700000000001,North
+1490,2026-02-19,Ivy League,Apparel,6,359.12,2154.7200000000003,South
+2994,2026-03-23,david wilson,Home & Garden,5,433.13,2165.65,West
+2006,2026-02-14,Frank Miller,Sports,4,367.18,1468.72,North
+2091,2026-01-15,Jack Sparrow,Toys,3,223.51,670.53,West
+3503,2026-02-19,Eve Online,Home & Garden,10,215.52,2155.2000000000003,West
+1460,2026-02-24,Bob Smith,Toys,2,69.22,138.44,West
+3314,2026-03-15,Ivy League,Home & Garden,3,129.5,388.5,North
+2417,01/29/2026,Eve Online,Sports,9,325.06,2925.54,South
+1025,2026-01-31,Bob Smith,Home & Garden,7,169.83,1188.8100000000002,East
+3409,01/15/2026,Henry Ford,Sports,7,131.3,919.1000000000001,West
+2113,2026-01-31,Grace Lee,Sports,2,235.1,470.2,East
+2594,2026-03-30,Grace Lee,sport,2,276.18,552.36,North
+2552,"Feb 08, 2026",Frank Miller,Sports,9,459.22,4132.9800000000005,South
+1232,2026-03-24,,Sports,2,nan,,East
+1277,2026-02-17,Ivy League,Toys,7,58.5,409.5,north
+1433,"Jan 10, 2026",alice johnson,Home & Garden,7,193.04,1351.28,North
+1979,2026-02-05,Ivy League,Sports,5,415.73,2078.65,North
+3419,2026-02-01,Ivy League,Toys,1,317.81,317.81,North
+1630,2026-01-10,frank miller,Apparel,6,495.0,2970.0,West
+1392,2026-02-04,Eve Online,Toys,9,104.97,944.73,North
+2127,2026-02-25,David Wilson,Electronics,8,16.86,134.88,West
+2625,2026-03-23,Bob Smith,Sports,9,293.27,2639.43,west
+1515,03/22/2026,David Wilson,Sports,7,365.24,2556.6800000000003,North
+2241,"Mar 25, 2026",Jack Sparrow,Electronics,3,257.77,773.31,South
+3518,2026-01-07,,Sports,1,244.34,244.34,South
+2147,2026-02-28,bob smith,Toys,4,196.76,787.04,South
+2102,2026-03-24,charlie brown,Toys,6,173.66,1041.96,North
+3741,2026-01-04,Grace Lee,Electronics,8,480.1,3840.8,West
+2249,2026-03-08,Alice Johnson,Apparel,3,277.62,832.86,N
+3204,2026-01-12,Alice Johnson,Toys,1,75.35,75.35,west
+1488,2026-03-27,Bob Smith,electrncs,3,399.5,1198.5,South
+1194,2026-01-17,Bob Smith,Home & Garden,1,139.95,139.95,west
+1615,2026-03-19,David Wilson,Toys,7,148.97,1042.79,North
+1643,2026-01-29,Jack Sparrow,Apparel,5,201.68,1008.4000000000001,east
+2082,2026-03-19,Grace Lee,Electronics,9,50.97,458.73,North
+3746,2026-03-01,Eve Online,electrncs,4,269.21,1076.84,West
+1224,2026-01-05,Charlie Brown,Sports,6,448.32,2689.92,East
+1330,2026-02-06,Charlie Brown,Toys,3,301.64,904.92,west
+3207,2026-03-14,Grace Lee,Apparel,2,377.16,754.32,North
+1456,2026-03-12,Ivy League,electrncs,6,137.28,823.6800000000001,North
+1306,2026-01-11,null,Home & Garden,4,167.16,668.64,East
+1972,2026-02-12,Henry Ford,Apparel,9,nan,,W
+1483,2026-02-15,Frank Miller,Home & Garden,1,263.66,263.66,East
+3420,2026-01-05,Charlie Brown,Home & Garden,1,398.56,398.56,North
+1719,2026-02-02,Charlie Brown,Apparel,5,162.44,812.2,South
+3778,2026-02-15,Ivy League,Home & Garden,9,157.42,1416.78,East
+3059,2026-03-06,Ivy League,Apparel,8,427.06,3416.48,West
+3566,"Feb 21, 2026",null,Toys,7,276.78,1937.4599999999998,North
+3102,2026-03-18,Charlie Brown,,10,307.23,3072.3,East
+1032,2026-02-12,Grace Lee,Home & Garden,3,421.85,1265.5500000000002,West
+1664,2026-03-23,Charlie Brown,Apparel,1,225.56,225.56,West
+2524,2026-02-08,Frank Miller,Toys,9,440.11,3960.9900000000002,N
+2759,2026-01-03,Bob Smith,Home & Garden,6,87.12,522.72,South
+2444,01/23/2026,Eve Online,Home & Garden,7,352.53,2467.71,West
+3703,2026-02-20,Eve Online,Electronics,1,104.55,104.55,East
+3684,2026-01-07,David Wilson,sport,2,457.8,915.6,East
+2722,2026-01-27,Eve Online,Toys,10,77.37,773.7,West
+2705,2026-01-21,Grace Lee,Toys,2,380.47,760.94,East
+3952,2026-01-19,Henry Ford,Home & Garden,2,51.82,103.64,e
+3904,2026-01-06,charlie brown,Electronics,3,298.52,895.56,East
+3512,2026-02-05,David Wilson,Apparel,5,467.56,2337.8,East
+1118,2026-02-09,Henry Ford,Apparel,5,167.37,836.85,South
+3277,01/08/2026,,Toys,6,316.41,1898.46,West
+2401,2026-01-07,David Wilson,Electronics,1,361.14,361.14,North
+1739,03/29/2026,David Wilson,Home & Garden,5,347.71,1738.55,east
+3456,2026-02-05,Bob Smith,Toys,1,422.34,422.34,North
+1170,01/03/2026,Eve Online,Sports,7,154.82,1083.74,South
+1540,2026-01-03,Jack Sparrow,Apparel,2,399.23,798.46,East
+1883,2026-03-11,Grace Lee,Sports,4,312.97,1251.88,South
+3064,2026-01-20,Grace Lee,Home & Garden,10,70.31,703.1,West
+3768,2026-03-13,Jack Sparrow,Electronics,5,415.78,2078.8999999999996,west
+4093,2026-03-07,null,Home & Garden,5,462.63,2313.15,East
+1674,"Mar 13, 2026",Henry Ford,Apparel,7,151.75,1062.25,West
+1397,"Feb 27, 2026",Charlie Brown,Home & Garden,2,81.32,162.64,North
+3644,2026-03-18,,Toys,9,382.03,3438.2699999999995,North
+2815,"Feb 04, 2026",Charlie Brown,Toys,9,431.78,3886.0199999999995,East
+3875,"Jan 25, 2026",Charlie Brown,Apparel,5,225.21,1126.05,South
+3100,02/11/2026,frank miller,Toys,1,23.11,23.11,East
+2067,2026-03-27,Henry Ford,Home & Garden,3,384.27,1152.81,West
+3612,02/25/2026,Grace Lee,Electronics,1,244.71,244.71,east
+2673,2026-01-08,Jack Sparrow,Toys,10,257.39,2573.8999999999996,North
+3101,2026-01-05,,,2,356.15,712.3,East
+1117,2026-01-11,Jack Sparrow,Sports,-1,338.22,-338.22,South
+2309,"Jan 16, 2026",Jack Sparrow,Toys,2,352.45,704.9,East
+2548,2026-01-22,Bob Smith,,9,473.97,4265.7300000000005,East
+3274,2026-02-28,null,Sports,9,256.36,2307.2400000000002,South
+3682,2026-03-04,David Wilson,Home & Garden,2,206.9,413.8,North
+1355,2026-03-09,Eve Online,Apparel,8,462.12,3696.96,North
+3806,2026-03-04,ivy league,Apparel,3,90.26,270.78000000000003,West
+4030,2026-02-24,Ivy League,,4,120.8,483.2,West
+1821,2026-01-31,Henry Ford,Apparel,3,151.97,455.90999999999997,East
+3535,"Feb 08, 2026",Alice Johnson,Apparel,9,213.37,1920.33,East
+1539,2026-02-17,Jack Sparrow,sport,2,391.09,782.18,West
+1939,"Mar 15, 2026",,Toys,-1,488.95,-488.95,South
+3373,02/27/2026,David Wilson,Home & Garden,8,378.88,3031.04,East
+2051,2026-03-03,Alice Johnson,Toys,4,359.56,1438.24,E
+3321,2026-03-06,jack sparrow,Electronics,2,282.98,565.96,east
+2827,2026-01-25,Eve Online,Home & Garden,6,407.53,2445.18,East
+1775,2026-01-18,Ivy League,sport,4,390.2,1560.8,South
+2751,2026-01-18,,Apparel,8,86.73,693.84,South
+3774,2026-03-04,Jack Sparrow,Home & Garden,10,53.34,533.4000000000001,East
+2772,2026-02-08,Alice Johnson,Electronics,9,305.25,2747.25,N
+2196,2026-01-07,david wilson,Sports,4,nan,,East
+2878,03/03/2026,bob smith,Home & Garden,8,154.74,1237.92,East
+3016,2026-02-07,Frank Miller,Electronics,9,281.66,2534.94,east
+3005,2026-03-24,,Electronics,5,nan,,West
+1951,"Feb 17, 2026",David Wilson,sport,2,nan,,South
+2482,2026-02-09,Grace Lee,Sports,2,209.19,418.38,West
+1328,2026-01-12,Frank Miller,Apparel,3,105.07,315.21,north
+1648,02/12/2026,Jack Sparrow,Electronics,6,62.75,376.5,South
+3751,2026-03-26,Eve Online,Apparel,4,321.54,1286.16,East
+2123,02/28/2026,Alice Johnson,Sports,3,27.7,83.1,North
+1102,2026-02-25,Frank Miller,Electronics,8,343.25,2746.0,West
+3257,2026-02-28,,Electronics,7,231.2,1618.3999999999999,East
+3770,02/21/2026,Ivy League,Electronics,4,10.02,40.08,North
+2478,2026-02-27,Ivy League,Apparel,2,168.72,337.44,North
+2628,2026-03-27,Bob Smith,Apparel,5,434.53,2172.6499999999996,East
+1872,2026-02-26,Eve Online,Sports,4,431.69,1726.76,east
+2259,02/25/2026,Ivy League,Sports,10,481.35,4813.5,West
+1226,03/27/2026,charlie brown,Apparel,2,444.92,889.84,West
+2997,01/27/2026,alice johnson,Apparel,8,112.43,899.44,South
+4028,2026-02-05,Charlie Brown,Sports,2,90.44,180.88,East
+2519,03/08/2026,Charlie Brown,Sports,8,326.1,2608.8,South
+2378,2026-02-23,Eve Online,Electronics,9,274.84,2473.56,West
+2576,2026-01-29,Eve Online,Home & Garden,2,265.46,530.92,South
+2023,01/26/2026,Henry Ford,Toys,9,256.7,2310.2999999999997,West
+3587,"Jan 02, 2026",David Wilson,Sports,8,355.4,2843.2,West
+2327,02/27/2026,Charlie Brown,Electronics,3,398.53,1195.59,North
+2525,2026-01-27,Frank Miller,Apparel,9,176.57,1589.1299999999999,West
+3681,2026-02-24,Bob Smith,Toys,-1,231.2,-231.2,North
+1912,"Jan 12, 2026",Ivy League,Toys,4,448.84,1795.36,east
+2316,"Feb 22, 2026",David Wilson,Electronics,5,378.8,1894.0,South
+2675,2026-03-29,Alice Johnson,Home & Garden,5,365.39,1826.9499999999998,East
+2746,2026-03-05,Eve Online,Apparel,1,421.55,421.55,South
+1532,2026-01-09,jack sparrow,Sports,10,190.19,1901.9,north
+2736,"Mar 19, 2026",Frank Miller,Toys,7,456.68,3196.76,West
+2629,2026-02-19,Ivy League,Toys,8,139.83,1118.64,West
+1792,2026-03-19,Charlie Brown,Electronics,9,163.61,1472.4900000000002,West
+1430,"Mar 15, 2026",Ivy League,Home & Garden,3,164.62,493.86,West
+2808,2026-02-01,grace lee,,-1,355.02,-355.02,West
+1522,2026-03-26,Jack Sparrow,Home & Garden,5,376.88,1884.4,S
+3688,2026-03-21,Henry Ford,Toys,2,342.79,685.58,North
+2124,2026-03-27,Frank Miller,sport,3,256.64,769.92,north
+1234,"Feb 10, 2026",David Wilson,Home & Garden,6,485.54,2913.2400000000002,West
+1022,2026-03-25,David Wilson,Apparel,5,412.06,2060.3,East
+3222,01/27/2026,Bob Smith,Home & Garden,2,193.46,386.92,South
+1905,2026-01-30,Charlie Brown,Toys,2,389.73,779.46,West
+3679,2026-02-16,Bob Smith,Apparel,7,14.79,103.53,East
+3010,2026-03-30,,Home & Garden,1,489.45,489.45,East
+1928,01/18/2026,Charlie Brown,Toys,6,65.55,393.29999999999995,North
+2948,"Jan 16, 2026",Alice Johnson,Toys,1,336.21,336.21,East
+3265,2026-01-13,Bob Smith,sport,5,208.63,1043.15,West
+1470,2026-02-19,Charlie Brown,Toys,5,53.96,269.8,North
+3448,2026-01-28,Ivy League,Home & Garden,10,266.48,2664.8,West
+2995,2026-01-27,Ivy League,Toys,6,440.46,2642.7599999999998,West
+3671,"Jan 12, 2026",David Wilson,Toys,7,240.7,1684.8999999999999,West
+1197,2026-01-16,Frank Miller,Sports,7,351.63,2461.41,S
+3224,2026-01-08,Frank Miller,Home & Garden,5,495.9,2479.5,East
+2106,"Mar 26, 2026",Alice Johnson,Sports,1,48.68,48.68,West
+3188,2026-03-10,frank miller,Sports,10,423.07,4230.7,South
+1818,2026-03-26,Alice Johnson,Sports,6,280.33,1681.98,South
+3659,2026-03-30,Henry Ford,Home & Garden,4,41.57,166.28,E
+2475,"Jan 07, 2026",henry ford,Toys,1,46.22,46.22,South
+1427,2026-03-26,Grace Lee,Sports,7,370.69,2594.83,West
+2697,2026-03-19,Jack Sparrow,Apparel,5,63.5,317.5,West
+3858,01/16/2026,Charlie Brown,Home & Garden,6,280.66,1683.96,W
+1136,2026-03-22,Ivy League,Home & Garden,8,483.59,3868.72,East
+2642,2026-02-22,Charlie Brown,Electronics,9,305.14,2746.2599999999998,West
+3624,2026-01-04,David Wilson,electrncs,2,375.74,751.48,East
+1632,2026-03-14,Grace Lee,Electronics,9,450.62,4055.58,East
+1667,2026-02-25,Grace Lee,Electronics,5,80.11,400.55,West
+2180,"Mar 26, 2026",charlie brown,Apparel,6,257.84,1547.04,South
+2855,2026-01-01,Jack Sparrow,Sports,7,497.41,3481.8700000000003,South
+1888,2026-03-19,Jack Sparrow,Home & Garden,7,20.04,140.28,East
+3985,2026-03-03,Bob Smith,Electronics,9,403.19,3628.71,North
+3437,2026-01-29,Jack Sparrow,Home & Garden,10,320.93,3209.3,North
+3876,2026-03-27,Bob Smith,Apparel,7,466.88,3268.16,s
+2799,2026-01-07,Alice Johnson,Toys,3,276.94,830.8199999999999,East
+1817,2026-02-25,Jack Sparrow,Home & Garden,9,432.59,3893.31,West
+2111,03/30/2026,,Electronics,8,243.98,1951.84,West
+3256,2026-01-26,Frank Miller,sport,3,489.36,1468.08,East
+3341,2026-01-05,david wilson,Electronics,7,424.89,2974.23,West
+2809,02/04/2026,Ivy League,Toys,10,240.74,2407.4,North
+2884,2026-01-20,David Wilson,Electronics,5,300.11,1500.5500000000002,north
+2264,2026-01-26,Alice Johnson,Electronics,10,409.81,4098.1,North
+1990,"Jan 14, 2026",Henry Ford,Toys,3,46.84,140.52,South
+2464,2026-03-29,Charlie Brown,Home & Garden,9,39.68,357.12,South
+2739,01/14/2026,Alice Johnson,Apparel,6,407.6,2445.6000000000004,West
+3787,2026-01-24,Jack Sparrow,Toys,3,296.63,889.89,East
+1353,02/27/2026,ivy league,,6,278.33,1669.98,South
+1849,"Feb 19, 2026",Charlie Brown,Apparel,3,272.75,818.25,South
+3828,03/13/2026,null,Toys,1,148.78,148.78,South
+2035,2026-02-12,Frank Miller,Home & Garden,-1,423.32,-423.32,East
+2489,2026-01-12,Bob Smith,electrncs,6,336.84,2021.04,South
+2494,2026-02-23,null,Apparel,10,290.36,2903.6000000000004,E
+2228,"Mar 01, 2026",Henry Ford,Electronics,1,463.85,463.85,West
+3307,2026-03-24,Henry Ford,Sports,7,238.75,1671.25,East
+4022,2026-02-12,Frank Miller,sport,3,415.78,1247.34,west
+2045,2026-02-26,Bob Smith,Toys,1,42.83,42.83,West
+3455,"Feb 23, 2026",David Wilson,electrncs,2,242.93,485.86,North
+1052,2026-02-19,Alice Johnson,Home & Garden,10,294.16,2941.6000000000004,East
+2011,2026-01-04,Eve Online,Home & Garden,10,327.2,3272.0,South
+4079,2026-01-19,Eve Online,Sports,1,399.12,399.12,South
+1159,2026-03-23,Charlie Brown,Electronics,4,153.12,612.48,North
+1659,2026-03-02,Bob Smith,Sports,9,122.96,1106.6399999999999,South
+2587,2026-03-15,Eve Online,Home & Garden,5,468.02,2340.1,East
+2589,2026-02-06,David Wilson,Apparel,4,276.79,1107.16,North
+2479,03/24/2026,Charlie Brown,Home & Garden,1,89.17,89.17,West
+2469,2026-01-21,Grace Lee,Electronics,-1,389.76,-389.76,West
+3591,2026-02-27,Frank Miller,Home & Garden,10,290.76,2907.6,West
+2298,2026-03-10,Charlie Brown,Apparel,3,285.69,857.0699999999999,North
+3839,01/09/2026,David Wilson,Sports,6,232.66,1395.96,North
+3078,2026-03-29,Grace Lee,Home & Garden,9,368.65,3317.85,North
+2304,2026-01-18,Charlie Brown,Apparel,2,383.17,766.34,North
+2076,2026-03-23,Charlie Brown,Home & Garden,5,459.23,2296.15,East
+3921,01/28/2026,jack sparrow,Sports,2,408.1,816.2,West
+1436,02/17/2026,Eve Online,Toys,6,336.1,2016.6000000000001,South
+2693,2026-03-12,Eve Online,electrncs,8,470.16,3761.28,East
+3368,01/03/2026,Charlie Brown,Sports,9,221.28,1991.52,north
+2588,2026-02-12,Bob Smith,Toys,3,424.76,1274.28,West
+2050,2026-02-27,Bob Smith,Sports,10,142.5,1425.0,West
+2590,2026-01-29,bob smith,Home & Garden,7,444.02,3108.14,East
+1631,03/29/2026,,Electronics,9,366.83,3301.47,East
+1973,"Feb 21, 2026",David Wilson,Home & Garden,4,243.67,974.68,east
+2238,2026-03-20,Bob Smith,Apparel,1,447.72,447.72,North
+3342,2026-02-12,Frank Miller,Electronics,5,97.44,487.2,West
+3783,2026-02-17,Grace Lee,sport,9,114.19,1027.71,north
+3555,2026-01-08,Henry Ford,Toys,6,16.59,99.53999999999999,West
+2950,"Feb 27, 2026",frank miller,Electronics,6,250.29,1501.74,West
+3158,2026-01-23,Eve Online,Electronics,3,214.95,644.8499999999999,West
+3231,2026-01-16,Charlie Brown,Sports,7,31.61,221.26999999999998,North
+3832,"Mar 04, 2026",frank miller,electrncs,-1,101.52,-101.52,East
+2497,2026-03-24,Eve Online,Home & Garden,8,431.24,3449.92,West
+1449,"Mar 09, 2026",Jack Sparrow,electrncs,8,401.5,3212.0,North
+3369,2026-03-03,Alice Johnson,Electronics,1,154.68,154.68,North
+1161,01/12/2026,David Wilson,Sports,10,320.06,3200.6,east
+3422,2026-02-23,,Toys,3,316.83,950.49,South
+2680,2026-03-22,Ivy League,Electronics,7,31.71,221.97,West
+2089,2026-01-09,Frank Miller,,7,17.2,120.39999999999999,South
+2551,03/17/2026,Charlie Brown,Apparel,3,300.14,900.42,West
+1357,02/12/2026,Bob Smith,Electronics,2,289.96,579.92,North
+2146,2026-03-24,David Wilson,Home & Garden,3,121.05,363.15,s
+3130,2026-01-13,Alice Johnson,Sports,6,38.77,232.62,South
+3092,01/08/2026,jack sparrow,Toys,2,328.89,657.78,south
+2313,03/27/2026,Jack Sparrow,electrncs,5,275.68,1378.4,East
+3015,2026-02-21,Bob Smith,Home & Garden,10,30.1,301.0,East
+1187,2026-01-20,Ivy League,sport,7,393.14,2751.98,North
+4063,2026-02-07,Alice Johnson,Sports,3,451.51,1354.53,East
+2098,2026-02-25,Grace Lee,Toys,7,178.86,1252.02,South
+2381,2026-01-09,Charlie Brown,Apparel,2,57.16,114.32,West
+3014,2026-02-22,charlie brown,Sports,7,466.58,3266.06,South
+1413,2026-03-12,Ivy League,sport,8,82.39,659.12,East
+1941,2026-02-02,null,Toys,8,121.51,972.08,East
+1801,2026-03-22,Henry Ford,Electronics,6,130.65,783.9000000000001,north
+3750,2026-02-10,,Electronics,1,231.48,231.48,North
+3816,2026-01-22,David Wilson,Home & Garden,5,213.34,1066.7,North
+1546,03/04/2026,Jack Sparrow,Sports,3,165.02,495.06000000000006,West
+1256,"Mar 21, 2026",Henry Ford,Apparel,9,442.2,3979.7999999999997,North
+1200,2026-02-22,Jack Sparrow,sport,7,411.02,2877.14,North
+3235,"Mar 15, 2026",Jack Sparrow,Toys,10,122.51,1225.1000000000001,South
+1647,"Feb 18, 2026",Henry Ford,Home & Garden,4,61.66,246.64,South
+2767,2026-01-22,Eve Online,Electronics,2,262.68,525.36,South
+1140,03/05/2026,null,Apparel,7,280.82,1965.74,West
+3804,2026-02-24,Frank Miller,,4,999999,3999996.0,West
+3048,2026-03-25,Ivy League,Home & Garden,2,436.73,873.46,East
+3955,"Feb 05, 2026",grace lee,Sports,10,350.58,3505.7999999999997,West
+1024,2026-01-12,,Sports,1,357.3,357.3,East
+2088,2026-02-15,Henry Ford,Toys,6,25.01,150.06,North
+1578,2026-02-07,Henry Ford,Apparel,7,304.85,2133.9500000000003,West
+3694,2026-03-24,Alice Johnson,Sports,8,407.89,3263.12,North
+3959,2026-02-13,Henry Ford,Home & Garden,1,nan,,north
+1112,"Mar 12, 2026",Alice Johnson,Toys,5,483.86,2419.3,West
+3311,2026-01-08,Grace Lee,Electronics,3,434.49,1303.47,North
+4108,2026-03-04,Bob Smith,Electronics,6,390.5,2343.0,West
+1056,2026-03-09,Alice Johnson,electrncs,1,153.75,153.75,East
+2309,"Jan 16, 2026",Jack Sparrow,Toys,2,352.45,704.9,East
+1695,2026-01-17,Bob Smith,Electronics,8,93.65,749.2,West
+3241,"Feb 02, 2026",Ivy League,Home & Garden,8,398.62,3188.96,West
+2227,02/20/2026,Jack Sparrow,electrncs,3,45.01,135.03,South
+2999,"Mar 18, 2026",Grace Lee,Apparel,4,117.02,468.08,North
+1276,2026-03-21,eve online,Sports,7,106.07,742.49,West
+3991,2026-02-05,,Home & Garden,8,301.37,2410.96,East
+3367,2026-01-13,Frank Miller,Electronics,7,333.66,2335.6200000000003,South
+2833,"Feb 21, 2026",Charlie Brown,Toys,1,206.11,206.11,South
+1682,2026-03-14,Grace Lee,Electronics,9,309.5,2785.5,West
+2749,2026-01-15,,Toys,9,301.01,2709.09,North
+1021,"Jan 16, 2026",David Wilson,Sports,7,22.15,155.04999999999998,South
+3527,2026-01-01,Bob Smith,Toys,3,301.62,904.86,North
+2137,"Feb 27, 2026",Eve Online,Sports,2,467.23,934.46,West
+3767,2026-03-22,Jack Sparrow,,5,142.99,714.95,W
+3334,2026-03-24,Frank Miller,Sports,10,478.09,4780.9,East
+2724,2026-01-20,Frank Miller,Toys,3,452.02,1356.06,West
+1942,2026-03-13,Ivy League,Apparel,4,371.63,1486.52,South
+2036,01/12/2026,Ivy League,electrncs,4,23.06,92.24,North
+3490,01/07/2026,,Electronics,6,374.35,2246.1000000000004,East
+2346,01/19/2026,Bob Smith,Apparel,10,466.16,4661.6,South
+3871,2026-02-02,Eve Online,Apparel,6,257.12,1542.72,W
+1839,"Mar 29, 2026",Eve Online,Toys,10,398.97,3989.7000000000003,East
+3784,2026-03-04,bob smith,Toys,5,445.79,2228.9500000000003,North
+1930,2026-02-27,Henry Ford,electrncs,6,208.93,1253.58,West
+3384,2026-03-16,Eve Online,Apparel,2,235.14,470.28,South
+1115,2026-01-24,Eve Online,Sports,5,355.4,1777.0,East
+2863,2026-03-23,Jack Sparrow,Toys,2,398.41,796.82,West
+3558,2026-01-05,,Home & Garden,4,211.62,846.48,West
+1162,2026-01-29,Ivy League,Electronics,7,460.2,3221.4,South
+3933,2026-01-29,Grace Lee,Sports,3,57.33,171.99,South
+1902,"Jan 17, 2026",Henry Ford,Electronics,8,407.73,3261.84,North
+3819,"Mar 26, 2026",Ivy League,Apparel,9,414.64,3731.7599999999998,East
+3890,2026-01-24,Alice Johnson,Electronics,5,999999,4999995.0,East
+4090,2026-03-13,Grace Lee,Toys,10,432.0,4320.0,east
+2970,03/09/2026,Henry Ford,Electronics,1,316.63,316.63,South
+1603,2026-03-17,Eve Online,Home & Garden,5,420.86,2104.3,E
+1081,2026-01-28,Bob Smith,,8,294.36,2354.88,West
+2972,2026-03-26,Eve Online,Home & Garden,5,142.9,714.5,west
+2714,2026-01-14,Jack Sparrow,Sports,5,195.75,978.75,East
+3546,01/07/2026,Charlie Brown,electrncs,4,234.26,937.04,West
+3808,2026-03-21,Charlie Brown,Toys,2,142.09,284.18,West
+2717,"Jan 31, 2026",Ivy League,Electronics,4,487.47,1949.88,East
+1714,2026-02-28,Grace Lee,Home & Garden,4,383.95,1535.8,North
+2946,03/13/2026,David Wilson,Toys,9,224.63,2021.67,West
+1398,2026-03-21,Alice Johnson,,4,482.49,1929.96,South
+3454,2026-02-12,Charlie Brown,Apparel,10,111.46,1114.6,North
+2239,2026-03-22,frank miller,Electronics,4,337.95,1351.8,North
+2610,2026-02-02,eve online,Electronics,2,161.38,322.76,E
+2251,2026-01-02,henry ford,Sports,2,102.86,205.72,West
+1694,2026-02-17,frank miller,Sports,8,357.35,2858.8,East
+1581,2026-03-13,grace lee,Home & Garden,2,334.75,669.5,North
+1863,2026-01-12,Bob Smith,Electronics,8,476.0,3808.0,East
+3867,"Jan 03, 2026",Alice Johnson,Electronics,6,212.04,1272.24,South
+2771,2026-03-01,Charlie Brown,Apparel,2,12.11,24.22,East
+3667,02/02/2026,Bob Smith,Home & Garden,9,341.33,3071.97,South
+1665,"Jan 31, 2026",Henry Ford,Sports,5,137.17,685.8499999999999,East
+3194,2026-01-17,Charlie Brown,Apparel,10,377.88,3778.8,West
+1882,2026-01-06,Bob Smith,Home & Garden,9,272.26,2450.34,north
+2605,2026-03-09,Frank Miller,Toys,3,318.52,955.56,West
+2017,2026-02-14,Ivy League,Sports,7,36.02,252.14000000000001,North
+1557,2026-01-16,Grace Lee,Electronics,4,64.23,256.92,east
+2960,"Feb 08, 2026",Jack Sparrow,Apparel,1,71.22,71.22,W
+2043,2026-03-21,Grace Lee,Toys,4,327.53,1310.12,West
+2207,2026-01-03,Frank Miller,electrncs,9,405.04,3645.36,South
+1976,2026-02-14,Ivy League,Home & Garden,9,393.93,3545.37,South
+1475,2026-01-19,Jack Sparrow,Toys,2,nan,,South
+2510,2026-03-04,grace lee,Sports,2,50.73,101.46,West
+3990,2026-02-07,jack sparrow,Sports,9,187.47,1687.23,South
+3293,01/14/2026,david wilson,electrncs,9,485.36,4368.24,South
+2708,2026-02-03,Frank Miller,Home & Garden,8,35.22,281.76,South
+2845,2026-03-04,Eve Online,electrncs,5,65.37,326.85,West
+1266,2026-03-12,grace lee,Toys,10,38.16,381.59999999999997,East
+4021,"Feb 05, 2026",grace lee,sport,-1,198.83,-198.83,North
+2140,02/19/2026,Eve Online,Home & Garden,1,65.09,65.09,West
+3111,2026-03-08,Frank Miller,Sports,5,148.38,741.9,East
+3046,2026-03-14,Henry Ford,Home & Garden,1,13.77,13.77,North
+2909,2026-02-17,Ivy League,electrncs,1,459.97,459.97,South
+3211,2026-02-13,Eve Online,Electronics,9,123.82,1114.3799999999999,East
+3660,2026-03-11,Eve Online,Apparel,6,218.12,1308.72,South
+1656,2026-01-06,bob smith,Toys,4,212.4,849.6,North
+3564,"Jan 20, 2026",Henry Ford,Sports,9,389.57,3506.13,N
+2307,"Feb 15, 2026",Alice Johnson,sport,7,462.69,3238.83,North
+3567,2026-01-16,alice johnson,Home & Garden,6,94.21,565.26,South
+1998,2026-03-17,Jack Sparrow,Electronics,8,309.11,2472.88,West
+1164,03/17/2026,Bob Smith,Apparel,2,399.88,799.76,East
+3834,2026-02-09,Alice Johnson,Toys,2,418.24,836.48,S
+3809,2026-01-15,Charlie Brown,Electronics,1,57.29,57.29,North
+2784,2026-03-21,Alice Johnson,Electronics,7,46.16,323.12,East
+2237,2026-01-05,,Sports,8,99.04,792.32,West
+3151,"Feb 11, 2026",Jack Sparrow,Sports,4,337.43,1349.72,North
+3320,2026-03-04,bob smith,Home & Garden,4,416.45,1665.8,West
+3556,01/09/2026,Bob Smith,Sports,1,251.38,251.38,north
+3482,"Feb 06, 2026",Alice Johnson,Sports,7,487.43,3412.01,East
+1995,"Feb 08, 2026",jack sparrow,electrncs,4,220.68,882.72,East
+3186,2026-03-25,Bob Smith,Home & Garden,7,370.08,2590.56,East
+2134,02/26/2026,Eve Online,Home & Garden,6,483.86,2903.16,South
+1908,2026-03-22,Jack Sparrow,electrncs,3,447.51,1342.53,North
+3530,"Feb 18, 2026",Alice Johnson,Sports,8,114.42,915.36,north
+2303,2026-01-16,Bob Smith,Toys,4,417.28,1669.12,North
+2982,02/24/2026,David Wilson,Apparel,9,56.48,508.32,East
+2627,2026-01-26,Jack Sparrow,Apparel,4,61.43,245.72,South
+2522,02/18/2026,Bob Smith,sport,1,427.39,427.39,West
+1835,"Jan 03, 2026",Frank Miller,Apparel,-1,189.2,-189.2,South
+1358,2026-02-25,henry ford,Apparel,7,423.58,2965.06,West
+1138,2026-02-16,Alice Johnson,Electronics,1,18.2,18.2,West
+1299,2026-02-28,Frank Miller,Home & Garden,6,212.05,1272.3000000000002,East
+2556,2026-03-04,Henry Ford,Toys,6,323.33,1939.98,W
+2003,2026-02-25,Jack Sparrow,Sports,6,269.57,1617.42,South
+1382,"Feb 14, 2026",Jack Sparrow,Sports,3,486.87,1460.6100000000001,E
+2041,"Jan 31, 2026",Jack Sparrow,Electronics,2,34.78,69.56,north
+1761,2026-02-26,Charlie Brown,,3,59.44,178.32,East
+2439,2026-01-07,Charlie Brown,Toys,8,117.13,937.04,East
+2377,2026-01-12,Alice Johnson,Sports,3,49.9,149.7,South
+2577,2026-01-16,null,Apparel,2,342.32,684.64,West
+1946,2026-03-12,eve online,Apparel,2,418.47,836.94,South
+3390,2026-02-28,Charlie Brown,Apparel,10,165.28,1652.8,South
+2402,2026-02-13,David Wilson,Sports,7,444.48,3111.36,North
+1820,2026-03-07,Bob Smith,Electronics,1,460.88,460.88,North
+1364,"Mar 23, 2026",David Wilson,Electronics,6,40.98,245.88,South
+3721,03/22/2026,null,Toys,1,368.37,368.37,East
+2932,2026-02-15,null,Sports,1,83.31,83.31,North
+3352,2026-03-26,alice johnson,Electronics,7,346.98,2428.86,West
+1067,2026-01-17,alice johnson,Sports,6,397.09,2382.54,North
+2301,2026-02-08,david wilson,Sports,6,392.28,2353.68,North
+3156,"Jan 30, 2026",Eve Online,Sports,9,224.46,2020.14,West
+2936,2026-02-10,Frank Miller,Toys,1,149.93,149.93,North
+2523,03/11/2026,Bob Smith,Sports,-1,314.6,-314.6,south
+3685,2026-02-21,Alice Johnson,Home & Garden,4,297.95,1191.8,North
+4092,"Feb 01, 2026",Charlie Brown,Toys,7,411.38,2879.66,North
+1058,2026-02-11,Henry Ford,Home & Garden,7,nan,,S
+1076,2026-02-28,David Wilson,Home & Garden,3,384.44,1153.32,South
+1796,02/28/2026,Charlie Brown,Sports,8,367.05,2936.4,North
+3416,2026-01-16,Jack Sparrow,Sports,2,119.12,238.24,E
+3248,01/05/2026,Bob Smith,Electronics,7,247.91,1735.37,South
+3043,03/29/2026,,Electronics,1,219.77,219.77,South
+1785,2026-02-01,Grace Lee,Electronics,5,185.71,928.5500000000001,West
+2731,2026-03-26,Henry Ford,Electronics,7,378.81,2651.67,east
+3693,"Feb 22, 2026",Ivy League,sport,5,999999,4999995.0,W
+1123,2026-01-29,David Wilson,Sports,8,85.06,680.48,South
+3217,02/15/2026,Alice Johnson,Sports,4,282.01,1128.04,South
+4021,"Feb 05, 2026",grace lee,sport,-1,198.83,-198.83,North
+3962,02/17/2026,Ivy League,Toys,3,25.98,77.94,South
+3169,01/11/2026,Grace Lee,Sports,7,467.79,3274.53,East
+4081,03/19/2026,Eve Online,Home & Garden,10,282.37,2823.7,West
+1541,2026-01-18,Alice Johnson,Apparel,2,264.26,528.52,West
+1244,2026-03-07,David Wilson,Apparel,4,273.5,1094.0,North
+1910,2026-03-24,Charlie Brown,Apparel,6,476.34,2858.04,West
+3172,2026-03-03,frank miller,Apparel,5,409.6,2048.0,South
+2850,2026-03-29,Ivy League,Home & Garden,3,47.42,142.26,south
+3309,03/05/2026,Alice Johnson,sport,1,359.53,359.53,North
+2841,2026-02-16,Bob Smith,Electronics,5,38.53,192.65,West
+2257,2026-03-27,Eve Online,Toys,5,244.7,1223.5,West
+3495,2026-03-14,Frank Miller,Apparel,8,499.46,3995.68,East
+1362,2026-01-07,charlie brown,Apparel,8,454.52,3636.16,North
+3037,"Jan 21, 2026",David Wilson,sport,1,190.15,190.15,West
+2178,03/20/2026,Alice Johnson,Electronics,3,479.23,1437.69,West
+1556,"Feb 19, 2026",Grace Lee,Electronics,1,86.26,86.26,West
+3122,2026-03-17,Bob Smith,Apparel,6,337.36,2024.16,North
+1442,"Mar 09, 2026",Alice Johnson,Sports,3,328.37,985.11,West
+2399,2026-01-18,Bob Smith,Home & Garden,2,217.41,434.82,North
+3973,"Jan 12, 2026",Grace Lee,Home & Garden,6,302.51,1815.06,South
+3884,2026-03-15,Alice Johnson,Sports,8,10.91,87.28,North
+2457,2026-03-12,Eve Online,Sports,1,208.08,208.08,South
+2900,2026-03-18,Alice Johnson,Sports,2,55.43,110.86,North
+2648,2026-02-28,Charlie Brown,Apparel,6,84.82,508.91999999999996,E
+2054,2026-02-07,null,Toys,7,144.86,1014.0200000000001,South
+3999,"Feb 10, 2026",,Electronics,6,297.09,1782.54,North
+2463,2026-02-23,Frank Miller,Sports,4,184.54,738.16,West
+1929,2026-03-15,Ivy League,Electronics,9,332.37,2991.33,East
+2415,2026-01-07,Frank Miller,Home & Garden,2,85.41,170.82,East
+3372,2026-01-23,Grace Lee,Toys,9,417.77,3759.93,West
+1575,"Mar 08, 2026",Bob Smith,Apparel,2,120.02,240.04,South
+2829,02/06/2026,Charlie Brown,Apparel,3,474.0,1422.0,North
+3928,"Feb 01, 2026",Bob Smith,Apparel,5,320.98,1604.9,West
+3374,2026-01-06,Frank Miller,Home & Garden,2,427.57,855.14,West
+3442,2026-03-27,David Wilson,Toys,9,nan,,West
+1125,2026-03-11,Bob Smith,Toys,1,232.18,232.18,West
+2502,2026-02-27,Grace Lee,Apparel,8,430.63,3445.04,South
+2450,"Mar 13, 2026",Grace Lee,Toys,6,295.5,1773.0,East
+2442,2026-01-21,Grace Lee,Apparel,7,96.58,676.06,East
+3011,2026-01-16,Charlie Brown,,4,55.77,223.08,east
+1913,2026-02-15,Grace Lee,Home & Garden,3,409.73,1229.19,West
+2810,2026-03-10,Eve Online,Home & Garden,1,169.73,169.73,South
+3606,01/14/2026,henry ford,electrncs,8,428.32,3426.56,East
+1832,02/03/2026,Ivy League,electrncs,5,nan,,East
+2591,2026-01-29,Bob Smith,Home & Garden,5,260.57,1302.85,South
+3468,2026-01-31,Henry Ford,Home & Garden,-1,169.13,-169.13,West
+1006,2026-01-11,Charlie Brown,Apparel,7,196.99,1378.93,north
+3980,"Jan 25, 2026",Henry Ford,Sports,6,499.62,2997.7200000000003,north
+3487,2026-01-02,David Wilson,Home & Garden,9,264.2,2377.7999999999997,East
+1678,"Jan 04, 2026",Ivy League,Toys,1,249.3,249.3,South
+2943,2026-02-20,David Wilson,Sports,3,424.1,1272.3000000000002,East
+2403,2026-01-24,Alice Johnson,Home & Garden,3,315.71,947.1299999999999,east
+2635,2026-03-22,Bob Smith,Electronics,6,256.17,1537.02,north
+2141,2026-01-15,Henry Ford,Apparel,3,292.88,878.64,West
+3041,2026-01-04,Charlie Brown,Toys,9,140.96,1268.64,North
+3719,"Jan 12, 2026",Henry Ford,Home & Garden,3,236.46,709.38,East
+3607,01/12/2026,,Electronics,8,73.98,591.84,West
+1359,2026-02-04,Eve Online,Apparel,2,189.02,378.04,North
+3070,2026-02-06,Frank Miller,Apparel,7,999999,6999993.0,East
+2064,02/01/2026,Eve Online,Sports,5,164.23,821.15,north
+3894,2026-01-30,,,4,nan,,West
+2179,03/12/2026,Bob Smith,Apparel,6,414.17,2485.02,West
+3242,2026-01-18,Jack Sparrow,Apparel,3,112.42,337.26,East
+2474,2026-01-22,Eve Online,Sports,7,418.28,2927.96,W
+2823,02/02/2026,Eve Online,Toys,3,138.62,415.86,West
+2889,02/06/2026,david wilson,Electronics,1,419.27,419.27,West
+2053,"Feb 28, 2026",Eve Online,Toys,7,277.93,1945.51,West
+3021,01/17/2026,,Apparel,10,369.78,3697.7999999999997,East
+3120,01/08/2026,null,Electronics,2,300.02,600.04,North
+1374,2026-03-15,Grace Lee,Sports,6,154.94,929.64,South
+3658,"Feb 23, 2026",Bob Smith,Electronics,7,393.67,2755.69,South
+3467,2026-01-08,ivy league,Home & Garden,1,119.91,119.91,West
+4087,2026-03-06,Jack Sparrow,Electronics,6,393.89,2363.34,North
+2130,2026-01-25,Grace Lee,Sports,9,350.76,3156.84,East
+2461,2026-01-16,Jack Sparrow,Home & Garden,7,342.84,2399.8799999999997,East
+3324,2026-02-24,Alice Johnson,Sports,-1,301.16,-301.16,West
+2819,2026-01-06,Jack Sparrow,Toys,6,258.08,1548.48,West
+2528,2026-01-11,Jack Sparrow,Apparel,8,184.56,1476.48,west
+2431,03/03/2026,Bob Smith,Toys,3,nan,,North
+3968,2026-02-07,Henry Ford,Home & Garden,-1,307.69,-307.69,North
+1222,2026-01-29,,Apparel,8,172.0,1376.0,South
+2150,01/18/2026,Frank Miller,Apparel,7,99.69,697.8299999999999,north
+1048,2026-03-07,Charlie Brown,Home & Garden,8,151.23,1209.84,West
+1573,01/02/2026,Alice Johnson,electrncs,2,109.14,218.28,East
+2236,"Mar 03, 2026",Henry Ford,sport,6,431.78,2590.68,North
+2380,2026-02-28,Alice Johnson,Toys,1,489.73,489.73,South
+4033,2026-01-20,Jack Sparrow,Home & Garden,4,407.27,1629.08,East
+2998,2026-01-31,Charlie Brown,Apparel,9,122.93,1106.3700000000001,East
+2856,2026-03-28,Jack Sparrow,Electronics,3,421.75,1265.25,North
+3282,2026-01-19,Henry Ford,Apparel,6,137.71,826.26,N
+3466,2026-02-15,Eve Online,Apparel,3,144.63,433.89,West
+1267,2026-02-19,David Wilson,Toys,1,nan,,South
+2104,"Jan 09, 2026",Henry Ford,Toys,2,304.5,609.0,West
+3305,2026-03-01,Henry Ford,Toys,6,227.08,1362.48,West
+3343,2026-02-08,Charlie Brown,Apparel,3,371.74,1115.22,North
+2935,2026-03-28,David Wilson,Apparel,10,187.9,1879.0,East
+1386,2026-01-20,ivy league,Apparel,9,203.27,1829.43,North
+2701,2026-02-28,frank miller,Toys,9,415.5,3739.5,South
+2628,2026-03-27,Bob Smith,Apparel,5,434.53,2172.6499999999996,East
+1628,2026-03-30,Charlie Brown,,3,101.8,305.4,North
+3714,2026-03-20,David Wilson,Electronics,8,42.85,342.8,West
+3501,2026-02-05,Jack Sparrow,Electronics,4,63.34,253.36,East
+1770,2026-01-13,Charlie Brown,Sports,2,374.16,748.32,South
+2563,2026-03-29,David Wilson,Sports,10,nan,,West
+3760,2026-03-23,Henry Ford,Apparel,4,140.32,561.28,West
+1562,02/04/2026,David Wilson,Home & Garden,3,30.04,90.12,North
+1209,2026-03-16,Henry Ford,Sports,10,402.42,4024.2000000000003,South
+1909,2026-01-11,Eve Online,Toys,10,149.38,1493.8,North
+2289,2026-02-26,Grace Lee,Toys,9,182.68,1644.1200000000001,West
+2996,2026-02-16,Frank Miller,Sports,4,367.4,1469.6,South
+2866,"Mar 15, 2026",Frank Miller,Apparel,6,446.45,2678.7,South
+2842,2026-01-06,Bob Smith,electrncs,10,463.33,4633.3,N
+3497,2026-01-24,Alice Johnson,electrncs,5,433.41,2167.05,south
+1201,2026-03-29,Jack Sparrow,Toys,2,475.13,950.26,S
+1104,2026-03-04,Jack Sparrow,Sports,10,363.11,3631.1000000000004,s
+1958,"Feb 23, 2026",Henry Ford,Sports,7,361.91,2533.3700000000003,South
+2793,"Jan 17, 2026",Jack Sparrow,Electronics,1,359.49,359.49,South
+3088,2026-03-08,,sport,6,428.69,2572.14,North
+3702,"Jan 23, 2026",ivy league,Sports,10,355.17,3551.7000000000003,East
+1331,2026-01-30,eve online,sport,6,394.62,2367.7200000000003,North
+2136,2026-03-15,Charlie Brown,Home & Garden,10,196.83,1968.3000000000002,east
+2107,2026-03-01,Henry Ford,Home & Garden,8,58.95,471.6,north
+1935,2026-03-06,Eve Online,Apparel,3,111.32,333.96,South
+3459,2026-03-11,Jack Sparrow,Toys,6,89.98,539.88,West
+2774,2026-03-28,Henry Ford,Electronics,8,248.28,1986.24,North
+3532,2026-02-09,frank miller,electrncs,4,177.28,709.12,East
+1593,2026-01-09,Bob Smith,Apparel,4,206.75,827.0,West
+1419,2026-03-07,Ivy League,Apparel,6,452.55,2715.3,east
+3686,2026-03-03,Alice Johnson,Toys,3,395.7,1187.1,South
+1989,2026-02-26,charlie brown,Apparel,9,31.07,279.63,East
+2347,02/25/2026,Charlie Brown,Apparel,9,85.42,768.78,North
+2681,2026-03-03,Alice Johnson,Home & Garden,8,59.86,478.88,north
+3897,03/15/2026,Eve Online,,10,110.38,1103.8,North
+3155,2026-02-11,Henry Ford,Home & Garden,2,417.47,834.94,West
+2710,2026-01-21,Frank Miller,Home & Garden,4,294.19,1176.76,North
+1726,01/12/2026,Jack Sparrow,Home & Garden,10,261.88,2618.8,East
+3478,2026-01-14,Henry Ford,Sports,5,98.15,490.75,West
+4052,2026-02-06,Jack Sparrow,Sports,5,212.24,1061.2,South
+2366,2026-03-24,,Toys,4,157.25,629.0,North
+1173,03/03/2026,Bob Smith,Home & Garden,4,38.37,153.48,West
+1858,2026-02-22,Frank Miller,Apparel,10,206.87,2068.7,South
+1519,"Feb 07, 2026",Charlie Brown,Sports,5,387.92,1939.6000000000001,West
+1987,2026-01-17,Grace Lee,electrncs,9,464.31,4178.79,West
+3150,"Jan 26, 2026",Henry Ford,Toys,5,225.79,1128.95,north
+3649,2026-01-27,grace lee,Electronics,7,27.57,192.99,South
+2952,2026-03-18,Frank Miller,Toys,9,332.47,2992.2300000000005,west
+3492,2026-01-10,Eve Online,Apparel,3,156.29,468.87,East
+2132,"Mar 11, 2026",Eve Online,Apparel,6,336.69,2020.1399999999999,S
+3036,2026-03-19,Grace Lee,Toys,1,444.48,444.48,North
+4004,2026-02-25,Jack Sparrow,Toys,7,299.29,2095.03,North
+1455,02/07/2026,Charlie Brown,Toys,4,55.48,221.92,east
+1583,2026-03-22,Henry Ford,Toys,10,255.92,2559.2,East
+1018,2026-01-14,Bob Smith,Toys,5,148.06,740.3,South
+1000,2026-03-04,Eve Online,Sports,3,370.87,1112.6100000000001,south
+3174,02/21/2026,Bob Smith,Home & Garden,1,79.16,79.16,South
+2356,2026-01-19,Eve Online,Home & Garden,4,169.77,679.08,East
+1906,"Feb 17, 2026",Henry Ford,Apparel,7,220.75,1545.25,South
+2517,2026-01-13,Eve Online,Apparel,1,nan,,East
+3826,2026-01-23,Alice Johnson,Apparel,1,368.55,368.55,North
+2727,2026-03-22,David Wilson,Apparel,9,89.15,802.35,East
+1396,2026-03-17,Grace Lee,electrncs,2,26.07,52.14,south
+2574,"Jan 17, 2026",David Wilson,Home & Garden,9,460.68,4146.12,south
+1214,02/10/2026,Frank Miller,Home & Garden,10,154.09,1540.9,East
+1182,2026-03-16,Charlie Brown,electrncs,8,238.37,1906.96,South
+3866,2026-02-03,Ivy League,Sports,6,374.84,2249.04,W
+2812,2026-02-21,Alice Johnson,Electronics,3,98.95,296.85,E
+1855,2026-01-02,David Wilson,Apparel,5,21.05,105.25,East
+1552,2026-02-20,Ivy League,Electronics,1,311.98,311.98,West
+1816,2026-02-09,Frank Miller,sport,7,442.97,3100.79,West
+2572,2026-01-12,Henry Ford,Apparel,1,298.69,298.69,S
+2367,2026-02-12,,Home & Garden,3,155.46,466.38,South
+2800,2026-01-07,,Home & Garden,2,345.37,690.74,East
+3280,"Mar 29, 2026",David Wilson,sport,-1,87.39,-87.39,North
+3429,2026-02-05,Alice Johnson,Toys,2,238.46,476.92,west
+2386,2026-01-09,Grace Lee,Home & Garden,10,277.06,2770.6,North
+3665,01/06/2026,Grace Lee,Home & Garden,5,363.22,1816.1000000000001,West
+1317,2026-02-27,Alice Johnson,Toys,8,233.88,1871.04,N
+1703,2026-03-07,Grace Lee,Sports,7,193.36,1353.52,South
+2968,2026-01-31,Charlie Brown,sport,4,170.2,680.8,E
+1340,03/08/2026,Grace Lee,Home & Garden,1,54.36,54.36,west
+2830,2026-03-30,Bob Smith,Home & Garden,3,28.95,86.85,North
+1601,"Mar 29, 2026",Bob Smith,Electronics,1,311.97,311.97,north
+3912,2026-03-17,David Wilson,Home & Garden,1,163.06,163.06,South
+1891,2026-01-18,Henry Ford,Apparel,4,18.42,73.68,South
+1403,"Feb 09, 2026",Ivy League,Home & Garden,8,62.94,503.52,south
+1554,"Feb 06, 2026",Frank Miller,Sports,5,156.6,783.0,North
+2159,2026-03-17,grace lee,,10,323.64,3236.3999999999996,East
+2213,2026-02-08,Frank Miller,Apparel,6,90.77,544.62,West
+1880,02/17/2026,Jack Sparrow,Apparel,3,134.82,404.46,East
+2325,2026-03-19,Grace Lee,Sports,9,140.4,1263.6000000000001,North
+3096,2026-02-03,null,Apparel,7,380.59,2664.1299999999997,South
+1997,2026-03-02,Henry Ford,Electronics,2,184.9,369.8,West
+1700,03/20/2026,Jack Sparrow,Apparel,-1,11.31,-11.31,South
+3700,"Jan 19, 2026",Henry Ford,Apparel,1,404.21,404.21,West
+2712,2026-03-15,Jack Sparrow,Toys,3,194.36,583.08,West
+2847,2026-02-03,Bob Smith,Apparel,10,332.08,3320.7999999999997,East
+2875,2026-02-06,Grace Lee,Toys,8,351.45,2811.6,East
+3796,2026-03-14,Frank Miller,Home & Garden,2,459.36,918.72,West
+2455,2026-01-09,bob smith,Home & Garden,7,245.88,1721.1599999999999,South
+2314,01/15/2026,Frank Miller,Home & Garden,2,312.91,625.82,N
+1141,"Feb 21, 2026",David Wilson,Sports,5,32.82,164.1,west
+2447,01/17/2026,alice johnson,Sports,3,343.22,1029.66,South
+1866,03/17/2026,Henry Ford,Sports,2,15.04,30.08,West
+3800,2026-01-10,David Wilson,Apparel,1,138.99,138.99,east
